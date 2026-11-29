@@ -1,70 +1,69 @@
 {
   "type": "FishingIntelligence",
   "region": "choctawhatchee_bay",
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "SW 0 to 5 mph",
-    "windDir": "SW",
-    "tide": "High tide ~6:33 PM · Low tide ~6:06 AM · Sunrise 6:21 AM",
+    "wind": "S 5 to 20 mph",
+    "windDir": "S",
+    "tide": "High tide ~7:23 PM · Low tide ~6:47 AM · Sunrise 6:22 AM",
     "tideEvents": [
       {
         "type": "H",
-        "time": "6:33 PM"
+        "time": "7:23 PM"
       },
       {
         "type": "L",
-        "time": "6:06 AM"
+        "time": "6:47 AM"
       }
     ],
     "waterTemp": 67,
     "sky": "Cloudy",
-    "stormChance": 0,
+    "stormChance": 85,
     "pressure": {
-      "hpa": 1019.9,
-      "inHg": 30.12,
+      "hpa": 1016.2,
+      "inHg": 30.01,
       "direction": "falling",
-      "changeHpa3h": -0.8
+      "changeHpa3h": -1.5
     }
   },
   "currentReport": {
     "kind": "current_regional_report",
-    "date": "2026-11-28",
-    "displayDate": "November 28, 2026",
-    "summary": "Redfish and speckled trout are the top inshore targets on Choctawhatchee Bay right now, with water temperature at 67°F. Reds have been active around bait schools, shorelines, and where baitfish are funneling into creeks and rivers — finding concentrations of bait has been the key to locating feeding fish. Speckled trout are becoming an increasingly reliable target as cooler temperatures settle in; look for them around deeper bayou holes, creek mouths, and transitions between shallow flats and deeper water, with northeast winds and tides playing a bigger role in bite timing. November is also a transitional month for flounder, as mature fish begin staging near the passes and moving offshore to spawn — inshore flounder opportunity is winding down but still worth targeting near East Pass and the Mid-Bay Bridge early in the week. The most recent reports with specific Choctawhatchee Bay inshore content are approximately one week old.",
-    "attribution": "FishingBooker (Choctawhatchee Bay and Florida reports, November 2026); Great Days Outdoors Northwest Florida Fishing Report (November 20–26, 2026) · Auto-refreshed via Claude API",
+    "date": "2026-11-29",
+    "displayDate": "November 29, 2026",
+    "summary": "The most recent angler reports from Choctawhatchee Bay (within the past week of November 29, 2026) point to redfish as the standout inshore catch, with fish being found around dock lights, bridges, and the bay's deeper cuts. A trip from roughly November 22 logged two solid keeper redfish under the bridge after working dock lights, and a mid-November Destin charter reported catching several reds along with speckled trout on the same outing. Water temperature as of today is 67°F, which is consistent with cooler-water species like sheepshead beginning to work bridge pilings and jetties — a pattern typical for late November in this bay system. No specific flounder or black drum reports surfaced in this week's data, though both are seasonally plausible given current temperatures. The freshest guide-level write-ups are running about one to two weeks behind; Half Hitch's most recent Destin fishing report is dated November 16 but its body content was not accessible for this summary.",
+    "attribution": "FishingBooker (fishingbooker.com/reports/destination/us/choctawhatchee-bay) — November 2026 angler catch feed · Auto-refreshed via Claude API",
     "sourceIds": [
       "fishingbooker-bay",
-      "report-aHR0cHM6Ly9maXNoaW",
-      "report-aHR0cHM6Ly9ncmVhdG"
+      "report-aHR0cHM6Ly9maXNoaW"
     ],
     "species": [
       "spotted_seatrout",
       "redfish",
-      "gulf_flounder"
+      "sheepshead"
     ],
     "conditions": {
-      "wind": "SW 0 to 5 mph",
-      "windDir": "SW",
-      "tide": "High tide ~6:33 PM · Low tide ~6:06 AM · Sunrise 6:21 AM",
+      "wind": "S 5 to 20 mph",
+      "windDir": "S",
+      "tide": "High tide ~7:23 PM · Low tide ~6:47 AM · Sunrise 6:22 AM",
       "tideEvents": [
         {
           "type": "H",
-          "time": "6:33 PM"
+          "time": "7:23 PM"
         },
         {
           "type": "L",
-          "time": "6:06 AM"
+          "time": "6:47 AM"
         }
       ],
       "waterTemp": 67,
       "sky": "Cloudy",
-      "stormChance": 0,
+      "stormChance": 85,
       "pressure": {
-        "hpa": 1019.9,
-        "inHg": 30.12,
+        "hpa": 1016.2,
+        "inHg": 30.01,
         "direction": "falling",
-        "changeHpa3h": -0.8
+        "changeHpa3h": -1.5
       }
     }
   },
@@ -86,8 +85,8 @@
         "gulf_flounder"
       ],
       "conditions": {
-        "wind": "WSW 0 to 5 mph",
-        "windDir": "WSW",
+        "wind": "SW 0 to 5 mph",
+        "windDir": "SW",
         "tide": "High tide ~6:33 PM · Low tide ~6:06 AM · Sunrise 6:21 AM",
         "tideEvents": [
           {
@@ -103,10 +102,10 @@
         "sky": "Cloudy",
         "stormChance": 0,
         "pressure": {
-          "hpa": 1018.5,
-          "inHg": 30.08,
+          "hpa": 1019.9,
+          "inHg": 30.12,
           "direction": "falling",
-          "changeHpa3h": -2.6
+          "changeHpa3h": -0.8
         }
       }
     },
@@ -328,7 +327,7 @@
       "label": "Speckled trout",
       "current": true,
       "reportCount": 9,
-      "lastReported": "2026-11-28",
+      "lastReported": "2026-11-29",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -336,16 +335,16 @@
       "label": "Redfish",
       "current": true,
       "reportCount": 10,
-      "lastReported": "2026-11-28",
+      "lastReported": "2026-11-29",
       "evidenceLevel": "current_regional_report"
     },
     {
       "key": "gulf_flounder",
       "label": "Flounder",
-      "current": true,
-      "reportCount": 5,
+      "current": false,
+      "reportCount": 4,
       "lastReported": "2026-11-28",
-      "evidenceLevel": "current_regional_report"
+      "evidenceLevel": "archived_regional_report"
     },
     {
       "key": "black_drum",
@@ -358,10 +357,10 @@
     {
       "key": "sheepshead",
       "label": "Sheepshead",
-      "current": false,
-      "reportCount": 1,
-      "lastReported": "2026-07-01",
-      "evidenceLevel": "archived_regional_report"
+      "current": true,
+      "reportCount": 2,
+      "lastReported": "2026-11-29",
+      "evidenceLevel": "current_regional_report"
     }
   ],
   "profiles": {
@@ -484,14 +483,6 @@
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
-      "id": "report-aHR0cHM6Ly9ncmVhdG",
-      "label": "Northwest Florida Fishing Report for November 20 – 26, 2026",
-      "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-november-20-26-2026/",
-      "kind": "regional_report",
-      "reportDate": "2026-11-20",
-      "note": "Exact source page preserved by the daily bite-report research."
-    },
-    {
       "id": "report-aHR0cHM6Ly9jYXB0YW",
       "label": "Choctawhatchee Bay Fishing Reports (August 2026)",
       "url": "https://captainexperiences.com/fishing-reports/locations/regions/choctawhatchee-bay",
@@ -505,6 +496,14 @@
       "url": "https://halfhitch.com/blog/destin-fishing-report-7-13-26",
       "kind": "regional_report",
       "reportDate": "2026-07-13",
+      "note": "Exact source page preserved by the daily bite-report research."
+    },
+    {
+      "id": "report-aHR0cHM6Ly9ncmVhdG",
+      "label": "Northwest Florida Fishing Report for November 20 – 26, 2026",
+      "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-november-20-26-2026/",
+      "kind": "regional_report",
+      "reportDate": "2026-11-20",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
