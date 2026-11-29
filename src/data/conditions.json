@@ -3,7 +3,7 @@
   "wind": {
     "speed": 20,
     "dir": "S",
-    "description": "S 5 to 20 mph"
+    "description": "S 15 to 20 mph"
   },
   "weather": "Showers And Thunderstorms · High 72°F",
   "tide": "High tide ~7:23 PM · Low tide ~6:47 AM · Sunrise 6:22 AM",
@@ -24,7 +24,7 @@
   "moonPhase": "Waning Gibbous (~71% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "11/29/2026, 2:26:48 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "11/29/2026, 10:54:35 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most recent angler reports from Choctawhatchee Bay (within the past week of November 29, 2026) point to redfish as the standout inshore catch, with fish being found around dock lights, bridges, and the bay's deeper cuts. A trip from roughly November 22 logged two solid keeper redfish under the bridge after working dock lights, and a mid-November Destin charter reported catching several reds along with speckled trout on the same outing. Water temperature as of today is 67°F, which is consistent with cooler-water species like sheepshead beginning to work bridge pilings and jetties — a pattern typical for late November in this bay system. No specific flounder or black drum reports surfaced in this week's data, though both are seasonally plausible given current temperatures. The freshest guide-level write-ups are running about one to two weeks behind; Half Hitch's most recent Destin fishing report is dated November 16 but its body content was not accessible for this summary.",
   "localBiteSource": "FishingBooker (fishingbooker.com/reports/destination/us/choctawhatchee-bay) — November 2026 angler catch feed · Auto-refreshed via Claude API",
   "localBiteUpdated": "November 29, 2026",
@@ -41,14 +41,14 @@
     }
   ],
   "previousDay": {
-    "date": "Saturday, November 28, 2026",
+    "date": "Sunday, November 29, 2026",
     "wind": {
-      "dir": "SW",
-      "speed": 5
+      "dir": "S",
+      "speed": 20
     },
-    "high": 63,
-    "stormChance": 0,
-    "tide": "High tide ~6:33 PM · Low tide ~6:06 AM · Sunrise 6:21 AM",
+    "high": 72,
+    "stormChance": 85,
+    "tide": "High tide ~7:23 PM · Low tide ~6:47 AM · Sunrise 6:22 AM",
     "waterTemp": 67
   },
   "openMeteo": [
@@ -84,13 +84,13 @@
       "label": "Today",
       "high": 72,
       "low": null,
-      "wind": "S 5 to 20 mph",
+      "wind": "S 15 to 20 mph",
       "windSpeed": 20,
       "windDir": "S",
       "storms": 85,
       "headline": "Showers And Thunderstorms",
       "fishingScore": 3.6,
-      "aiCall": "A chance of rain showers between 7am and noon, then showers and thunderstorms. Cloudy. High near 72, with temperatures falling to around 69 in the afternoon. South wind 5 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+      "aiCall": "A chance of rain showers before noon, then showers and thunderstorms. Mostly cloudy. High near 72, with temperatures falling to around 69 in the afternoon. South wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
       "emoji": "⛈️",
       "tideEvents": [
         {
@@ -142,7 +142,7 @@
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 63.",
+      "aiCall": "Sunny, with a high near 63. Northeast wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -164,10 +164,10 @@
   "dateISO": "2026-11-29",
   "waterTemp": 67,
   "pressure": {
-    "hpa": 1016.2,
+    "hpa": 1016.4,
     "inHg": 30.01,
-    "direction": "falling",
-    "changeHpa3h": -1.5
+    "direction": "steady",
+    "changeHpa3h": 0.3
   },
   "speciesSignals": [
     {
@@ -188,8 +188,8 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": false,
-      "reportCount": 4,
-      "lastReported": "2026-11-28"
+      "reportCount": 3,
+      "lastReported": "2026-07-28"
     },
     {
       "key": "black_drum",
@@ -202,7 +202,7 @@
       "key": "sheepshead",
       "label": "Sheepshead",
       "current": true,
-      "reportCount": 2,
+      "reportCount": 3,
       "lastReported": "2026-11-29"
     }
   ],
