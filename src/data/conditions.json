@@ -1,43 +1,43 @@
 {
-  "date": "Sunday, November 29, 2026",
+  "date": "Monday, November 30, 2026",
   "wind": {
-    "speed": 20,
-    "dir": "S",
-    "description": "S 15 to 20 mph"
+    "speed": 10,
+    "dir": "N",
+    "description": "N 5 to 10 mph"
   },
-  "weather": "Showers And Thunderstorms · High 72°F",
-  "tide": "High tide ~7:23 PM · Low tide ~6:47 AM · Sunrise 6:22 AM",
+  "weather": "Partly Sunny · High 58°F",
+  "tide": "High tide ~8:09 PM · Low tide ~7:14 AM · Sunrise 6:23 AM",
   "tideEvents": [
     {
       "type": "H",
-      "time": "7:23 PM"
+      "time": "8:09 PM"
     },
     {
       "type": "L",
-      "time": "6:47 AM"
+      "time": "7:14 AM"
     }
   ],
-  "sunrise": "6:22 AM",
+  "sunrise": "6:23 AM",
   "sunset": "4:43 PM",
   "stormWindow": "before 3PM",
-  "stormChance": 85,
-  "moonPhase": "Waning Gibbous (~71% illuminated) — moderate tidal push",
+  "stormChance": 0,
+  "moonPhase": "Last Quarter (~61% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
-  "sky": "Cloudy",
-  "lastUpdated": "11/29/2026, 10:54:35 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
-  "localBiteReport": "The most recent angler reports from Choctawhatchee Bay (within the past week of November 29, 2026) point to redfish as the standout inshore catch, with fish being found around dock lights, bridges, and the bay's deeper cuts. A trip from roughly November 22 logged two solid keeper redfish under the bridge after working dock lights, and a mid-November Destin charter reported catching several reds along with speckled trout on the same outing. Water temperature as of today is 67°F, which is consistent with cooler-water species like sheepshead beginning to work bridge pilings and jetties — a pattern typical for late November in this bay system. No specific flounder or black drum reports surfaced in this week's data, though both are seasonally plausible given current temperatures. The freshest guide-level write-ups are running about one to two weeks behind; Half Hitch's most recent Destin fishing report is dated November 16 but its body content was not accessible for this summary.",
-  "localBiteSource": "FishingBooker (fishingbooker.com/reports/destination/us/choctawhatchee-bay) — November 2026 angler catch feed · Auto-refreshed via Claude API",
-  "localBiteUpdated": "November 29, 2026",
+  "sky": "Bright sun",
+  "lastUpdated": "11/30/2026, 2:26:07 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "localBiteReport": "Reports from Choctawhatchee Bay guides and charter anglers in mid-to-late November 2026 show a decent inshore bite, though the quality of fish has been a bit inconsistent. Redfish remain the most reliably reported catch, with anglers landing them around bay bridges and structure on live shrimp. Florida's flounder season has already closed (it ended October 31), so that target is off the table for now; sheepshead are beginning to show up around bridges and pilings and are expected to become more concentrated over the next few weeks as water temperatures drop further — with water temp currently measured at 67°F. Speckled trout should be holding in deeper bayous and grass flat edges in these conditions.",
+  "localBiteSource": "captainexperiences.com (Choctawhatchee Bay reports page), fishingbooker.com (Choctawhatchee Bay reports feed) · Auto-refreshed via Claude API",
+  "localBiteUpdated": "November 30, 2026",
   "localBiteEvidence": [
+    {
+      "title": "Choctawhatchee Bay Fishing Reports (November 2026)",
+      "url": "https://captainexperiences.com/fishing-reports/locations/regions/choctawhatchee-bay",
+      "reportDate": "2026-11-16"
+    },
     {
       "title": "Daily Choctawhatchee Bay Fishing Reports (November 2026)",
       "url": "https://fishingbooker.com/reports/destination/us/choctawhatchee-bay",
-      "reportDate": "2026-11-22"
-    },
-    {
-      "title": "Daily Destin Fishing Reports (November 2026)",
-      "url": "https://fishingbooker.com/reports/destination/us/FL/destin",
-      "reportDate": "2026-11-08"
+      "reportDate": null
     }
   ],
   "previousDay": {
@@ -53,61 +53,35 @@
   },
   "openMeteo": [
     {
-      "high": 73,
-      "low": 51,
-      "stormChance": 65,
-      "windSpeed": 17,
-      "windDir": "S",
-      "summary": "Light rain"
-    },
-    {
-      "high": 56,
-      "low": 48,
-      "stormChance": 2,
+      "high": 65,
+      "low": 47,
+      "stormChance": 1,
       "windSpeed": 10,
       "windDir": "N",
       "summary": "Overcast"
     },
     {
-      "high": 67,
-      "low": 45,
+      "high": 63,
+      "low": 43,
+      "stormChance": 0,
+      "windSpeed": 6,
+      "windDir": "NE",
+      "summary": "Clear"
+    },
+    {
+      "high": 72,
+      "low": 49,
       "stormChance": 0,
       "windSpeed": 5,
-      "windDir": "NE",
-      "summary": "Partly cloudy"
+      "windDir": "E",
+      "summary": "Overcast"
     }
   ],
   "forecast": [
     {
-      "day": "Sun, Nov 29",
-      "dateISO": "2026-11-29",
-      "label": "Today",
-      "high": 72,
-      "low": null,
-      "wind": "S 15 to 20 mph",
-      "windSpeed": 20,
-      "windDir": "S",
-      "storms": 85,
-      "headline": "Showers And Thunderstorms",
-      "fishingScore": 3.6,
-      "aiCall": "A chance of rain showers before noon, then showers and thunderstorms. Mostly cloudy. High near 72, with temperatures falling to around 69 in the afternoon. South wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-      "emoji": "⛈️",
-      "tideEvents": [
-        {
-          "type": "H",
-          "time": "7:23 PM"
-        },
-        {
-          "type": "L",
-          "time": "6:47 AM"
-        }
-      ],
-      "moonPhase": "Waning Gibbous (~71% illuminated) — moderate tidal push"
-    },
-    {
       "day": "Mon, Nov 30",
       "dateISO": "2026-11-30",
-      "label": "Tomorrow",
+      "label": "Today",
       "high": 58,
       "low": null,
       "wind": "N 5 to 10 mph",
@@ -116,7 +90,7 @@
       "storms": 0,
       "headline": "Partly Sunny",
       "fishingScore": 9,
-      "aiCall": "Partly sunny. High near 58, with temperatures falling to around 52 in the afternoon. North wind 5 to 10 mph.",
+      "aiCall": "Partly sunny. High near 58, with temperatures falling to around 54 in the afternoon. North wind 5 to 10 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -133,8 +107,8 @@
     {
       "day": "Tue, Dec 1",
       "dateISO": "2026-12-01",
-      "label": "Tuesday",
-      "high": 63,
+      "label": "Tomorrow",
+      "high": 64,
       "low": null,
       "wind": "NE 0 to 5 mph",
       "windSpeed": 5,
@@ -142,7 +116,7 @@
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 63. Northeast wind 0 to 5 mph.",
+      "aiCall": "Sunny. High near 64, with temperatures falling to around 58 in the afternoon. Northeast wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -159,15 +133,41 @@
         }
       ],
       "moonPhase": "Last Quarter (~44% illuminated) — moderate tidal push"
+    },
+    {
+      "day": "Wed, Dec 2",
+      "dateISO": "2026-12-02",
+      "label": "Wednesday",
+      "high": 68,
+      "low": null,
+      "wind": "E 0 to 5 mph",
+      "windSpeed": 5,
+      "windDir": "E",
+      "storms": 0,
+      "headline": "Sunny",
+      "fishingScore": 9,
+      "aiCall": "Sunny, with a high near 68.",
+      "emoji": "☀️",
+      "tideEvents": [
+        {
+          "type": "L",
+          "time": "5:21 AM"
+        },
+        {
+          "type": "H",
+          "time": "1:19 PM"
+        }
+      ],
+      "moonPhase": "Last Quarter (~34% illuminated) — moderate tidal push"
     }
   ],
-  "dateISO": "2026-11-29",
+  "dateISO": "2026-11-30",
   "waterTemp": 67,
   "pressure": {
-    "hpa": 1016.4,
-    "inHg": 30.01,
-    "direction": "steady",
-    "changeHpa3h": 0.3
+    "hpa": 1016.6,
+    "inHg": 30.02,
+    "direction": "rising",
+    "changeHpa3h": 3.5
   },
   "speciesSignals": [
     {
@@ -175,21 +175,21 @@
       "label": "Speckled trout",
       "current": true,
       "reportCount": 9,
-      "lastReported": "2026-11-29"
+      "lastReported": "2026-11-30"
     },
     {
       "key": "redfish",
       "label": "Redfish",
       "current": true,
       "reportCount": 10,
-      "lastReported": "2026-11-29"
+      "lastReported": "2026-11-30"
     },
     {
       "key": "gulf_flounder",
       "label": "Flounder",
-      "current": false,
-      "reportCount": 3,
-      "lastReported": "2026-07-28"
+      "current": true,
+      "reportCount": 4,
+      "lastReported": "2026-11-30"
     },
     {
       "key": "black_drum",
@@ -203,32 +203,32 @@
       "label": "Sheepshead",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-11-29"
+      "lastReported": "2026-11-30"
     }
   ],
   "solunar": {
     "majors": [
       {
         "type": "overhead",
-        "peak": "4:15 AM",
-        "window": "3:15 AM–5:15 AM"
+        "peak": "5:05 AM",
+        "window": "4:05 AM–6:05 AM"
       },
       {
         "type": "underfoot",
-        "peak": "4:45 PM",
-        "window": "3:45 PM–5:45 PM"
+        "peak": "5:35 PM",
+        "window": "4:35 PM–6:35 PM"
       }
     ],
     "minors": [
       {
         "type": "moonset",
-        "peak": "11:10 AM",
-        "window": "10:40 AM–11:40 AM"
+        "peak": "11:45 AM",
+        "window": "11:15 AM–12:15 PM"
       },
       {
         "type": "moonrise",
-        "peak": "10:30 PM",
-        "window": "10:00 PM–11:00 PM"
+        "peak": "11:30 PM",
+        "window": "11:00 PM–12:00 AM"
       }
     ]
   }
