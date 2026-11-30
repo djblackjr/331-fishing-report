@@ -4,7 +4,7 @@
   "generatedAt": "2026-11-30",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "N 5 to 10 mph",
+    "wind": "N 5 mph",
     "windDir": "N",
     "tide": "High tide ~8:09 PM · Low tide ~7:14 AM · Sunrise 6:23 AM",
     "tideEvents": [
@@ -21,10 +21,10 @@
     "sky": "Bright sun",
     "stormChance": 0,
     "pressure": {
-      "hpa": 1016.6,
-      "inHg": 30.02,
-      "direction": "rising",
-      "changeHpa3h": 3.5
+      "hpa": 1018.5,
+      "inHg": 30.08,
+      "direction": "falling",
+      "changeHpa3h": -0.8
     }
   },
   "currentReport": {
@@ -45,7 +45,7 @@
       "sheepshead"
     ],
     "conditions": {
-      "wind": "N 5 to 10 mph",
+      "wind": "N 5 mph",
       "windDir": "N",
       "tide": "High tide ~8:09 PM · Low tide ~7:14 AM · Sunrise 6:23 AM",
       "tideEvents": [
@@ -62,51 +62,53 @@
       "sky": "Bright sun",
       "stormChance": 0,
       "pressure": {
-        "hpa": 1016.6,
-        "inHg": 30.02,
-        "direction": "rising",
-        "changeHpa3h": 3.5
+        "hpa": 1018.5,
+        "inHg": 30.08,
+        "direction": "falling",
+        "changeHpa3h": -0.8
       }
     }
   },
   "archivedReports": [
     {
       "kind": "archived_app_snapshot",
-      "date": "2026-11-29",
-      "displayDate": "November 29, 2026",
-      "summary": "The most recent angler reports from Choctawhatchee Bay (within the past week of November 29, 2026) point to redfish as the standout inshore catch, with fish being found around dock lights, bridges, and the bay's deeper cuts. A trip from roughly November 22 logged two solid keeper redfish under the bridge after working dock lights, and a mid-November Destin charter reported catching several reds along with speckled trout on the same outing. Water temperature as of today is 67°F, which is consistent with cooler-water species like sheepshead beginning to work bridge pilings and jetties — a pattern typical for late November in this bay system. No specific flounder or black drum reports surfaced in this week's data, though both are seasonally plausible given current temperatures. The freshest guide-level write-ups are running about one to two weeks behind; Half Hitch's most recent Destin fishing report is dated November 16 but its body content was not accessible for this summary.",
-      "attribution": "FishingBooker (fishingbooker.com/reports/destination/us/choctawhatchee-bay) — November 2026 angler catch feed · Auto-refreshed via Claude API",
+      "date": "2026-11-30",
+      "displayDate": "November 30, 2026",
+      "summary": "Reports from Choctawhatchee Bay guides and charter anglers in mid-to-late November 2026 show a decent inshore bite, though the quality of fish has been a bit inconsistent. Redfish remain the most reliably reported catch, with anglers landing them around bay bridges and structure on live shrimp. Florida's flounder season has already closed (it ended October 31), so that target is off the table for now; sheepshead are beginning to show up around bridges and pilings and are expected to become more concentrated over the next few weeks as water temperatures drop further — with water temp currently measured at 67°F. Speckled trout should be holding in deeper bayous and grass flat edges in these conditions.",
+      "attribution": "captainexperiences.com (Choctawhatchee Bay reports page), fishingbooker.com (Choctawhatchee Bay reports feed) · Auto-refreshed via Claude API",
       "sourceIds": [
+        "captain-experiences-destin",
         "fishingbooker-bay",
-        "report-aHR0cHM6Ly9maXNoaW"
+        "report-aHR0cHM6Ly9jYXB0YW"
       ],
       "species": [
         "spotted_seatrout",
         "redfish",
+        "gulf_flounder",
         "sheepshead"
       ],
       "conditions": {
-        "wind": "S 15 to 20 mph",
-        "windDir": "S",
-        "tide": "High tide ~7:23 PM · Low tide ~6:47 AM · Sunrise 6:22 AM",
+        "wind": "N 5 to 10 mph",
+        "windDir": "N",
+        "tide": "High tide ~8:09 PM · Low tide ~7:14 AM · Sunrise 6:23 AM",
         "tideEvents": [
           {
             "type": "H",
-            "time": "7:23 PM"
+            "time": "8:09 PM"
           },
           {
             "type": "L",
-            "time": "6:47 AM"
+            "time": "7:14 AM"
           }
         ],
         "waterTemp": 67,
-        "sky": "Cloudy",
-        "stormChance": 85,
+        "sky": "Bright sun",
+        "stormChance": 0,
         "pressure": {
-          "hpa": 1016.4,
-          "inHg": 30.01,
-          "direction": "steady",
-          "changeHpa3h": 0.3
+          "hpa": 1016.6,
+          "inHg": 30.02,
+          "direction": "rising",
+          "changeHpa3h": 3.5
         }
       }
     },
@@ -343,7 +345,7 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": true,
-      "reportCount": 4,
+      "reportCount": 5,
       "lastReported": "2026-11-30",
       "evidenceLevel": "current_regional_report"
     },
@@ -470,10 +472,10 @@
   "sources": [
     {
       "id": "report-aHR0cHM6Ly9jYXB0YW",
-      "label": "Choctawhatchee Bay Fishing Reports (August 2026)",
+      "label": "Choctawhatchee Bay Fishing Reports (November 2026)",
       "url": "https://captainexperiences.com/fishing-reports/locations/regions/choctawhatchee-bay",
       "kind": "regional_report",
-      "reportDate": "2026-08-06",
+      "reportDate": "2026-11-16",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
@@ -489,14 +491,6 @@
       "url": "https://halfhitch.com/blog/destin-fishing-report-7-13-26",
       "kind": "regional_report",
       "reportDate": "2026-07-13",
-      "note": "Exact source page preserved by the daily bite-report research."
-    },
-    {
-      "id": "report-aHR0cHM6Ly9maXNoaW",
-      "label": "Daily Destin Fishing Reports (November 2026)",
-      "url": "https://fishingbooker.com/reports/destination/us/FL/destin",
-      "kind": "regional_report",
-      "reportDate": "2026-11-08",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {

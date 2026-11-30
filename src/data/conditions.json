@@ -1,9 +1,9 @@
 {
   "date": "Monday, November 30, 2026",
   "wind": {
-    "speed": 10,
+    "speed": 5,
     "dir": "N",
-    "description": "N 5 to 10 mph"
+    "description": "N 5 mph"
   },
   "weather": "Partly Sunny · High 58°F",
   "tide": "High tide ~8:09 PM · Low tide ~7:14 AM · Sunrise 6:23 AM",
@@ -24,7 +24,7 @@
   "moonPhase": "Last Quarter (~61% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "11/30/2026, 2:26:07 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "11/30/2026, 3:19:04 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "Reports from Choctawhatchee Bay guides and charter anglers in mid-to-late November 2026 show a decent inshore bite, though the quality of fish has been a bit inconsistent. Redfish remain the most reliably reported catch, with anglers landing them around bay bridges and structure on live shrimp. Florida's flounder season has already closed (it ended October 31), so that target is off the table for now; sheepshead are beginning to show up around bridges and pilings and are expected to become more concentrated over the next few weeks as water temperatures drop further — with water temp currently measured at 67°F. Speckled trout should be holding in deeper bayous and grass flat edges in these conditions.",
   "localBiteSource": "captainexperiences.com (Choctawhatchee Bay reports page), fishingbooker.com (Choctawhatchee Bay reports feed) · Auto-refreshed via Claude API",
   "localBiteUpdated": "November 30, 2026",
@@ -41,28 +41,28 @@
     }
   ],
   "previousDay": {
-    "date": "Sunday, November 29, 2026",
+    "date": "Monday, November 30, 2026",
     "wind": {
-      "dir": "S",
-      "speed": 20
+      "dir": "N",
+      "speed": 10
     },
-    "high": 72,
-    "stormChance": 85,
-    "tide": "High tide ~7:23 PM · Low tide ~6:47 AM · Sunrise 6:22 AM",
+    "high": 58,
+    "stormChance": 0,
+    "tide": "High tide ~8:09 PM · Low tide ~7:14 AM · Sunrise 6:23 AM",
     "waterTemp": 67
   },
   "openMeteo": [
     {
       "high": 65,
-      "low": 47,
+      "low": 49,
       "stormChance": 1,
-      "windSpeed": 10,
+      "windSpeed": 11,
       "windDir": "N",
       "summary": "Overcast"
     },
     {
-      "high": 63,
-      "low": 43,
+      "high": 64,
+      "low": 45,
       "stormChance": 0,
       "windSpeed": 6,
       "windDir": "NE",
@@ -70,11 +70,11 @@
     },
     {
       "high": 72,
-      "low": 49,
+      "low": 45,
       "stormChance": 0,
-      "windSpeed": 5,
-      "windDir": "E",
-      "summary": "Overcast"
+      "windSpeed": 6,
+      "windDir": "NE",
+      "summary": "Fog"
     }
   ],
   "forecast": [
@@ -84,13 +84,13 @@
       "label": "Today",
       "high": 58,
       "low": null,
-      "wind": "N 5 to 10 mph",
-      "windSpeed": 10,
+      "wind": "N 5 mph",
+      "windSpeed": 5,
       "windDir": "N",
       "storms": 0,
       "headline": "Partly Sunny",
       "fishingScore": 9,
-      "aiCall": "Partly sunny. High near 58, with temperatures falling to around 54 in the afternoon. North wind 5 to 10 mph.",
+      "aiCall": "Partly sunny. High near 58, with temperatures falling to around 53 in the afternoon. North wind around 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -138,15 +138,15 @@
       "day": "Wed, Dec 2",
       "dateISO": "2026-12-02",
       "label": "Wednesday",
-      "high": 68,
+      "high": 67,
       "low": null,
-      "wind": "E 0 to 5 mph",
+      "wind": "ENE 0 to 5 mph",
       "windSpeed": 5,
-      "windDir": "E",
+      "windDir": "ENE",
       "storms": 0,
-      "headline": "Sunny",
+      "headline": "Mostly Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 68.",
+      "aiCall": "Mostly sunny, with a high near 67. East northeast wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -164,10 +164,10 @@
   "dateISO": "2026-11-30",
   "waterTemp": 67,
   "pressure": {
-    "hpa": 1016.6,
-    "inHg": 30.02,
-    "direction": "rising",
-    "changeHpa3h": 3.5
+    "hpa": 1018.5,
+    "inHg": 30.08,
+    "direction": "falling",
+    "changeHpa3h": -0.8
   },
   "speciesSignals": [
     {
@@ -188,7 +188,7 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": true,
-      "reportCount": 4,
+      "reportCount": 5,
       "lastReported": "2026-11-30"
     },
     {
