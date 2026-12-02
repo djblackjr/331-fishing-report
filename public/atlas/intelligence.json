@@ -4,9 +4,9 @@
   "generatedAt": "2026-12-01",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "NNE 0 to 5 mph",
-    "windDir": "NNE",
-    "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:23 AM",
+    "wind": "ENE 0 to 5 mph",
+    "windDir": "ENE",
+    "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:24 AM",
     "tideEvents": [
       {
         "type": "H",
@@ -25,10 +25,10 @@
     "sky": "Bright sun",
     "stormChance": 0,
     "pressure": {
-      "hpa": 1020.5,
-      "inHg": 30.14,
+      "hpa": 1021,
+      "inHg": 30.15,
       "direction": "falling",
-      "changeHpa3h": -0.8
+      "changeHpa3h": -0.9
     }
   },
   "currentReport": {
@@ -48,9 +48,9 @@
       "black_drum"
     ],
     "conditions": {
-      "wind": "NNE 0 to 5 mph",
-      "windDir": "NNE",
-      "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:23 AM",
+      "wind": "ENE 0 to 5 mph",
+      "windDir": "ENE",
+      "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:24 AM",
       "tideEvents": [
         {
           "type": "H",
@@ -69,51 +69,54 @@
       "sky": "Bright sun",
       "stormChance": 0,
       "pressure": {
-        "hpa": 1020.5,
-        "inHg": 30.14,
+        "hpa": 1021,
+        "inHg": 30.15,
         "direction": "falling",
-        "changeHpa3h": -0.8
+        "changeHpa3h": -0.9
       }
     }
   },
   "archivedReports": [
     {
       "kind": "archived_app_snapshot",
-      "date": "2026-11-30",
-      "displayDate": "November 30, 2026",
-      "summary": "Reports from Choctawhatchee Bay guides and charter anglers in mid-to-late November 2026 show a decent inshore bite, though the quality of fish has been a bit inconsistent. Redfish remain the most reliably reported catch, with anglers landing them around bay bridges and structure on live shrimp. Florida's flounder season has already closed (it ended October 31), so that target is off the table for now; sheepshead are beginning to show up around bridges and pilings and are expected to become more concentrated over the next few weeks as water temperatures drop further — with water temp currently measured at 67°F. Speckled trout should be holding in deeper bayous and grass flat edges in these conditions.",
-      "attribution": "captainexperiences.com (Choctawhatchee Bay reports page), fishingbooker.com (Choctawhatchee Bay reports feed) · Auto-refreshed via Claude API",
+      "date": "2026-12-01",
+      "displayDate": "December 1, 2026",
+      "summary": "The most current inshore report for Choctawhatchee Bay (week of November 27–December 3, 2026) comes from Capt. Blake Nelson via Great Days Outdoors, and it paints a classic late-fall pattern: redfish, speckled trout, black drum, and pompano are concentrated around deeper docks and protected bayous throughout the bay system, with the Choctawhatchee's numerous side bayous (Joe's, Rocky, Boggy, Buck, Mack, Indian, and Jones) highlighted as productive spots sheltered from prevailing wind. Redfish are also still feeding on extremely shallow flats, offering sight-fishing opportunities for stealthy anglers willing to wade or pole quietly. Flounder are worth noting as a timely target: Florida's recreational flounder season reopened December 1, and local guides expect action both inside Destin Harbor and on nearshore Gulf structure — some flounder have already migrated offshore near Santa Rosa Beach but inshore opportunities remain. Water temperature at the bay as of today is 67°F. The Half Hitch Tackle Destin report blog shows their most recent post is dated November 16, 2026 — roughly two weeks old — and was not fully accessible for specific details, so treat any Half Hitch specifics for this period as slightly stale.",
+      "attribution": "Great Days Outdoors (Northwest Florida Fishing Report, Capt. Blake Nelson / Last Cast Charters) · Auto-refreshed via Claude API",
       "sourceIds": [
-        "captain-experiences-destin",
-        "fishingbooker-bay",
-        "report-aHR0cHM6Ly9jYXB0YW"
+        "report-aHR0cHM6Ly9ncmVhdG",
+        "halfhitch-destin"
       ],
       "species": [
         "spotted_seatrout",
         "redfish",
         "gulf_flounder",
-        "sheepshead"
+        "black_drum"
       ],
       "conditions": {
-        "wind": "N 5 mph",
-        "windDir": "N",
-        "tide": "High tide ~8:09 PM · Low tide ~7:14 AM · Sunrise 6:23 AM",
+        "wind": "NNE 0 to 5 mph",
+        "windDir": "NNE",
+        "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:23 AM",
         "tideEvents": [
           {
             "type": "H",
-            "time": "8:09 PM"
+            "time": "8:48 PM"
           },
           {
             "type": "L",
-            "time": "7:14 AM"
+            "time": "7:12 AM"
+          },
+          {
+            "type": "H",
+            "time": "5:47 PM"
           }
         ],
         "waterTemp": 67,
         "sky": "Bright sun",
         "stormChance": 0,
         "pressure": {
-          "hpa": 1018.5,
-          "inHg": 30.08,
+          "hpa": 1020.5,
+          "inHg": 30.14,
           "direction": "falling",
           "changeHpa3h": -0.8
         }
@@ -360,7 +363,7 @@
       "key": "black_drum",
       "label": "Black drum",
       "current": true,
-      "reportCount": 2,
+      "reportCount": 3,
       "lastReported": "2026-12-01",
       "evidenceLevel": "current_regional_report"
     },
@@ -368,8 +371,8 @@
       "key": "sheepshead",
       "label": "Sheepshead",
       "current": false,
-      "reportCount": 2,
-      "lastReported": "2026-11-30",
+      "reportCount": 1,
+      "lastReported": "2026-07-01",
       "evidenceLevel": "archived_regional_report"
     }
   ],
@@ -494,10 +497,10 @@
     },
     {
       "id": "report-aHR0cHM6Ly9jYXB0YW",
-      "label": "Choctawhatchee Bay Fishing Reports (November 2026)",
+      "label": "Choctawhatchee Bay Fishing Reports (August 2026)",
       "url": "https://captainexperiences.com/fishing-reports/locations/regions/choctawhatchee-bay",
       "kind": "regional_report",
-      "reportDate": "2026-11-16",
+      "reportDate": "2026-08-06",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {

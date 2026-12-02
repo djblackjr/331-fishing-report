@@ -2,11 +2,11 @@
   "date": "Tuesday, December 1, 2026",
   "wind": {
     "speed": 5,
-    "dir": "NNE",
-    "description": "NNE 0 to 5 mph"
+    "dir": "ENE",
+    "description": "ENE 0 to 5 mph"
   },
-  "weather": "Sunny · High 65°F",
-  "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:23 AM",
+  "weather": "Areas Of Fog then Mostly Sunny · High 69°F",
+  "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:24 AM",
   "tideEvents": [
     {
       "type": "H",
@@ -21,14 +21,14 @@
       "time": "5:47 PM"
     }
   ],
-  "sunrise": "6:23 AM",
+  "sunrise": "6:24 AM",
   "sunset": "4:43 PM",
-  "stormWindow": "before 3PM",
+  "stormWindow": "before 8AM",
   "stormChance": 0,
-  "moonPhase": "Last Quarter (~44% illuminated) — moderate tidal push",
+  "moonPhase": "Last Quarter (~34% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "12/1/2026, 2:26:30 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/1/2026, 11:42:15 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current inshore report for Choctawhatchee Bay (week of November 27–December 3, 2026) comes from Capt. Blake Nelson via Great Days Outdoors, and it paints a classic late-fall pattern: redfish, speckled trout, black drum, and pompano are concentrated around deeper docks and protected bayous throughout the bay system, with the Choctawhatchee's numerous side bayous (Joe's, Rocky, Boggy, Buck, Mack, Indian, and Jones) highlighted as productive spots sheltered from prevailing wind. Redfish are also still feeding on extremely shallow flats, offering sight-fishing opportunities for stealthy anglers willing to wade or pole quietly. Flounder are worth noting as a timely target: Florida's recreational flounder season reopened December 1, and local guides expect action both inside Destin Harbor and on nearshore Gulf structure — some flounder have already migrated offshore near Santa Rosa Beach but inshore opportunities remain. Water temperature at the bay as of today is 67°F. The Half Hitch Tackle Destin report blog shows their most recent post is dated November 16, 2026 — roughly two weeks old — and was not fully accessible for specific details, so treat any Half Hitch specifics for this period as slightly stale.",
   "localBiteSource": "Great Days Outdoors (Northwest Florida Fishing Report, Capt. Blake Nelson / Last Cast Charters) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 1, 2026",
@@ -45,86 +45,56 @@
     }
   ],
   "previousDay": {
-    "date": "Monday, November 30, 2026",
+    "date": "Tuesday, December 1, 2026",
     "wind": {
-      "dir": "N",
+      "dir": "NNE",
       "speed": 5
     },
-    "high": 58,
+    "high": 65,
     "stormChance": 0,
-    "tide": "High tide ~8:09 PM · Low tide ~7:14 AM · Sunrise 6:23 AM",
+    "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:23 AM",
     "waterTemp": 67
   },
   "openMeteo": [
     {
-      "high": 64,
+      "high": 68,
       "low": 43,
-      "stormChance": 0,
-      "windSpeed": 6,
-      "windDir": "NE",
-      "summary": "Clear"
-    },
-    {
-      "high": 64,
-      "low": 44,
       "stormChance": 0,
       "windSpeed": 7,
       "windDir": "NE",
+      "summary": "Mostly clear"
+    },
+    {
+      "high": 68,
+      "low": 44,
+      "stormChance": 0,
+      "windSpeed": 6,
+      "windDir": "NE",
       "summary": "Overcast"
     },
     {
-      "high": 72,
-      "low": 57,
-      "stormChance": 7,
-      "windSpeed": 6,
+      "high": 71,
+      "low": 53,
+      "stormChance": 4,
+      "windSpeed": 8,
       "windDir": "E",
-      "summary": "Overcast"
+      "summary": "Drizzle"
     }
   ],
   "forecast": [
     {
-      "day": "Tue, Dec 1",
-      "dateISO": "2026-12-01",
-      "label": "Today",
-      "high": 65,
-      "low": null,
-      "wind": "NNE 0 to 5 mph",
-      "windSpeed": 5,
-      "windDir": "NNE",
-      "storms": 0,
-      "headline": "Sunny",
-      "fishingScore": 9,
-      "aiCall": "Sunny. High near 65, with temperatures falling to around 59 in the afternoon. North northeast wind 0 to 5 mph.",
-      "emoji": "☀️",
-      "tideEvents": [
-        {
-          "type": "H",
-          "time": "8:48 PM"
-        },
-        {
-          "type": "L",
-          "time": "7:12 AM"
-        },
-        {
-          "type": "H",
-          "time": "5:47 PM"
-        }
-      ],
-      "moonPhase": "Last Quarter (~44% illuminated) — moderate tidal push"
-    },
-    {
       "day": "Wed, Dec 2",
       "dateISO": "2026-12-02",
-      "label": "Tomorrow",
-      "high": 68,
+      "label": "Today",
+      "high": 69,
       "low": null,
       "wind": "ENE 0 to 5 mph",
       "windSpeed": 5,
       "windDir": "ENE",
       "storms": 0,
-      "headline": "Areas Of Fog then Sunny",
+      "headline": "Areas Of Fog then Mostly Sunny",
       "fishingScore": 9,
-      "aiCall": "Areas of fog before 8am. Sunny. High near 68, with temperatures falling to around 62 in the afternoon. East northeast wind 0 to 5 mph.",
+      "aiCall": "Areas of fog before 8am. Mostly sunny. High near 69, with temperatures falling to around 63 in the afternoon. East northeast wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -141,16 +111,16 @@
     {
       "day": "Thu, Dec 3",
       "dateISO": "2026-12-03",
-      "label": "Thursday",
-      "high": 71,
+      "label": "Tomorrow",
+      "high": 72,
       "low": null,
-      "wind": "ESE 5 to 10 mph",
-      "windSpeed": 10,
-      "windDir": "ESE",
-      "storms": 4,
-      "headline": "Patchy Fog then Mostly Cloudy",
+      "wind": "E 5 mph",
+      "windSpeed": 5,
+      "windDir": "E",
+      "storms": 5,
+      "headline": "Patchy Fog then Cloudy",
       "fishingScore": 8.8,
-      "aiCall": "Patchy fog before 8am. Mostly cloudy, with a high near 71.",
+      "aiCall": "Patchy fog before 7am. Cloudy. High near 72, with temperatures falling to around 69 in the afternoon. East wind around 5 mph.",
       "emoji": "⛅",
       "tideEvents": [
         {
@@ -163,15 +133,32 @@
         }
       ],
       "moonPhase": "Waning Crescent (~24% illuminated) — moderate tidal push"
+    },
+    {
+      "day": "Fri, Dec 4",
+      "dateISO": "2026-12-04",
+      "label": "Friday",
+      "high": 75,
+      "low": null,
+      "wind": "SSE 5 to 10 mph",
+      "windSpeed": 10,
+      "windDir": "SSE",
+      "storms": 82,
+      "headline": "Showers And Thunderstorms",
+      "fishingScore": 5.2,
+      "aiCall": "Showers and thunderstorms. Mostly cloudy, with a high near 75. Chance of precipitation is 80%.",
+      "emoji": "⛈️",
+      "tideEvents": [],
+      "moonPhase": "Waning Crescent (~16% illuminated) — strong tidal push (spring tide)"
     }
   ],
   "dateISO": "2026-12-01",
   "waterTemp": 67,
   "pressure": {
-    "hpa": 1020.5,
-    "inHg": 30.14,
+    "hpa": 1021,
+    "inHg": 30.15,
     "direction": "falling",
-    "changeHpa3h": -0.8
+    "changeHpa3h": -0.9
   },
   "speciesSignals": [
     {
@@ -199,15 +186,15 @@
       "key": "black_drum",
       "label": "Black drum",
       "current": true,
-      "reportCount": 2,
+      "reportCount": 3,
       "lastReported": "2026-12-01"
     },
     {
       "key": "sheepshead",
       "label": "Sheepshead",
       "current": false,
-      "reportCount": 2,
-      "lastReported": "2026-11-30"
+      "reportCount": 1,
+      "lastReported": "2026-07-01"
     }
   ],
   "solunar": {
