@@ -24,7 +24,7 @@
   "moonPhase": "Waning Crescent (~24% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "12/3/2026, 2:26:18 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/3/2026, 4:09:56 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current report available (November 27–December 3, 2026, roughly one week old) describes a classic late-fall transition on Choctawhatchee Bay: redfish, speckled trout, black drum, and pompano are grouping up around deeper docks and protected bayous — with spots like Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou specifically called out as productive. At the same time, some redfish are still willing to push onto extremely shallow flats on low tides, creating sight-fishing opportunities. Water temperature at this location is 67°F. Half Hitch Tackle's most recent Destin report (November 16, 2026 — about 2.5 weeks old) is confirmed published but its body text was not accessible; based on the blog index it covers bay and inshore fishing consistent with the mid-fall pattern.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (Capt. Blake Nelson, Last Cast Charters); Half Hitch Destin Fishing Reports (blog index confirmation only) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 3, 2026",
@@ -41,14 +41,14 @@
     }
   ],
   "previousDay": {
-    "date": "Tuesday, December 1, 2026",
+    "date": "Thursday, December 3, 2026",
     "wind": {
-      "dir": "ENE",
-      "speed": 5
+      "dir": "E",
+      "speed": 10
     },
-    "high": 69,
-    "stormChance": 0,
-    "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:24 AM",
+    "high": 74,
+    "stormChance": 4,
+    "tide": "High tide ~12:58 PM · Low tide ~10:22 PM · Sunrise 6:25 AM",
     "waterTemp": 67
   },
   "openMeteo": [
@@ -184,8 +184,8 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": false,
-      "reportCount": 4,
-      "lastReported": "2026-12-01"
+      "reportCount": 3,
+      "lastReported": "2026-07-28"
     },
     {
       "key": "black_drum",
