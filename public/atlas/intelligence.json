@@ -1,78 +1,70 @@
 {
   "type": "FishingIntelligence",
   "region": "choctawhatchee_bay",
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-03",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "ENE 0 to 5 mph",
-    "windDir": "ENE",
-    "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:24 AM",
+    "wind": "E 5 to 10 mph",
+    "windDir": "E",
+    "tide": "High tide ~12:58 PM · Low tide ~10:22 PM · Sunrise 6:25 AM",
     "tideEvents": [
       {
-        "type": "H",
-        "time": "8:48 PM"
-      },
-      {
         "type": "L",
-        "time": "7:12 AM"
+        "time": "10:22 PM"
       },
       {
         "type": "H",
-        "time": "5:47 PM"
+        "time": "12:58 PM"
       }
     ],
     "waterTemp": 67,
-    "sky": "Bright sun",
-    "stormChance": 0,
+    "sky": "Cloudy",
+    "stormChance": 4,
     "pressure": {
-      "hpa": 1021,
+      "hpa": 1021.1,
       "inHg": 30.15,
       "direction": "falling",
-      "changeHpa3h": -0.9
+      "changeHpa3h": -1.1
     }
   },
   "currentReport": {
     "kind": "current_regional_report",
-    "date": "2026-12-01",
-    "displayDate": "December 1, 2026",
-    "summary": "The most current inshore report for Choctawhatchee Bay (week of November 27–December 3, 2026) comes from Capt. Blake Nelson via Great Days Outdoors, and it paints a classic late-fall pattern: redfish, speckled trout, black drum, and pompano are concentrated around deeper docks and protected bayous throughout the bay system, with the Choctawhatchee's numerous side bayous (Joe's, Rocky, Boggy, Buck, Mack, Indian, and Jones) highlighted as productive spots sheltered from prevailing wind. Redfish are also still feeding on extremely shallow flats, offering sight-fishing opportunities for stealthy anglers willing to wade or pole quietly. Flounder are worth noting as a timely target: Florida's recreational flounder season reopened December 1, and local guides expect action both inside Destin Harbor and on nearshore Gulf structure — some flounder have already migrated offshore near Santa Rosa Beach but inshore opportunities remain. Water temperature at the bay as of today is 67°F. The Half Hitch Tackle Destin report blog shows their most recent post is dated November 16, 2026 — roughly two weeks old — and was not fully accessible for specific details, so treat any Half Hitch specifics for this period as slightly stale.",
-    "attribution": "Great Days Outdoors (Northwest Florida Fishing Report, Capt. Blake Nelson / Last Cast Charters) · Auto-refreshed via Claude API",
+    "date": "2026-12-03",
+    "displayDate": "December 3, 2026",
+    "summary": "The most current report available (November 27–December 3, 2026, roughly one week old) describes a classic late-fall transition on Choctawhatchee Bay: redfish, speckled trout, black drum, and pompano are grouping up around deeper docks and protected bayous — with spots like Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou specifically called out as productive. At the same time, some redfish are still willing to push onto extremely shallow flats on low tides, creating sight-fishing opportunities. Water temperature at this location is 67°F. Half Hitch Tackle's most recent Destin report (November 16, 2026 — about 2.5 weeks old) is confirmed published but its body text was not accessible; based on the blog index it covers bay and inshore fishing consistent with the mid-fall pattern.",
+    "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (Capt. Blake Nelson, Last Cast Charters); Half Hitch Destin Fishing Reports (blog index confirmation only) · Auto-refreshed via Claude API",
     "sourceIds": [
+      "halfhitch-destin",
       "report-aHR0cHM6Ly9ncmVhdG",
-      "halfhitch-destin"
+      "report-aHR0cHM6Ly9oYWxmaG"
     ],
     "species": [
       "spotted_seatrout",
       "redfish",
-      "gulf_flounder",
       "black_drum"
     ],
     "conditions": {
-      "wind": "ENE 0 to 5 mph",
-      "windDir": "ENE",
-      "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:24 AM",
+      "wind": "E 5 to 10 mph",
+      "windDir": "E",
+      "tide": "High tide ~12:58 PM · Low tide ~10:22 PM · Sunrise 6:25 AM",
       "tideEvents": [
         {
-          "type": "H",
-          "time": "8:48 PM"
-        },
-        {
           "type": "L",
-          "time": "7:12 AM"
+          "time": "10:22 PM"
         },
         {
           "type": "H",
-          "time": "5:47 PM"
+          "time": "12:58 PM"
         }
       ],
       "waterTemp": 67,
-      "sky": "Bright sun",
-      "stormChance": 0,
+      "sky": "Cloudy",
+      "stormChance": 4,
       "pressure": {
-        "hpa": 1021,
+        "hpa": 1021.1,
         "inHg": 30.15,
         "direction": "falling",
-        "changeHpa3h": -0.9
+        "changeHpa3h": -1.1
       }
     }
   },
@@ -94,9 +86,9 @@
         "black_drum"
       ],
       "conditions": {
-        "wind": "NNE 0 to 5 mph",
-        "windDir": "NNE",
-        "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:23 AM",
+        "wind": "ENE 0 to 5 mph",
+        "windDir": "ENE",
+        "tide": "High tide ~8:48 PM · Low tide ~7:12 AM · Sunrise 6:24 AM",
         "tideEvents": [
           {
             "type": "H",
@@ -115,10 +107,10 @@
         "sky": "Bright sun",
         "stormChance": 0,
         "pressure": {
-          "hpa": 1020.5,
-          "inHg": 30.14,
+          "hpa": 1021,
+          "inHg": 30.15,
           "direction": "falling",
-          "changeHpa3h": -0.8
+          "changeHpa3h": -0.9
         }
       }
     },
@@ -340,7 +332,7 @@
       "label": "Speckled trout",
       "current": true,
       "reportCount": 9,
-      "lastReported": "2026-12-01",
+      "lastReported": "2026-12-03",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -348,23 +340,23 @@
       "label": "Redfish",
       "current": true,
       "reportCount": 10,
-      "lastReported": "2026-12-01",
+      "lastReported": "2026-12-03",
       "evidenceLevel": "current_regional_report"
     },
     {
       "key": "gulf_flounder",
       "label": "Flounder",
-      "current": true,
-      "reportCount": 5,
+      "current": false,
+      "reportCount": 4,
       "lastReported": "2026-12-01",
-      "evidenceLevel": "current_regional_report"
+      "evidenceLevel": "archived_regional_report"
     },
     {
       "key": "black_drum",
       "label": "Black drum",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-12-01",
+      "lastReported": "2026-12-03",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -489,11 +481,12 @@
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
-      "id": "halfhitch-destin",
-      "label": "Half Hitch — Destin fishing reports",
-      "url": "https://halfhitch.com/blog/category/destin-fishing-reports",
+      "id": "report-aHR0cHM6Ly9oYWxmaG",
+      "label": "Destin Fishing Report 7-13-26",
+      "url": "https://halfhitch.com/blog/destin-fishing-report-7-13-26",
       "kind": "regional_report",
-      "note": "Dated reports from a local Destin tackle shop."
+      "reportDate": "2026-07-13",
+      "note": "Exact source page preserved by the daily bite-report research."
     },
     {
       "id": "report-aHR0cHM6Ly9jYXB0YW",
@@ -511,12 +504,11 @@
       "note": "Dated charter and angler reports for Choctawhatchee Bay."
     },
     {
-      "id": "report-aHR0cHM6Ly9oYWxmaG",
-      "label": "Destin Fishing Report 7-13-26",
-      "url": "https://halfhitch.com/blog/destin-fishing-report-7-13-26",
+      "id": "halfhitch-destin",
+      "label": "Half Hitch — Destin fishing reports",
+      "url": "https://halfhitch.com/blog/category/destin-fishing-reports",
       "kind": "regional_report",
-      "reportDate": "2026-07-13",
-      "note": "Exact source page preserved by the daily bite-report research."
+      "note": "Dated reports from a local Destin tackle shop."
     },
     {
       "id": "captain-experiences-destin",
