@@ -5,7 +5,7 @@
     "dir": "SSE",
     "description": "SSE 5 to 10 mph"
   },
-  "weather": "Areas Of Fog · High 74°F",
+  "weather": "Chance Rain Showers · High 74°F",
   "tide": "High tide ~1:11 PM · Low tide ~11:00 PM · Sunrise 6:26 AM",
   "tideEvents": [
     {
@@ -23,8 +23,8 @@
   "stormChance": 38,
   "moonPhase": "Waning Crescent (~16% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
-  "sky": "Bright sun",
-  "lastUpdated": "12/4/2026, 2:26:34 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "sky": "Cloudy",
+  "lastUpdated": "12/4/2026, 10:55:31 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current available report for Choctawhatchee Bay (covering the week of November 27–December 3, 2026, published roughly one week ago) describes a classic late-fall inshore transition. Redfish, speckled trout, black drum, and pompano are grouping up around deeper docks and protected bayous throughout the bay — including Joe's Bayou, Indian Bayou, Boggy Bayou, Rocky Bayou, and several others — as cooler water temperatures (measured at 67°F at this location) push fish off the open flats and into more sheltered structure. Sight fishing for redfish on extremely shallow flats is still producing, with some anglers finding tailing fish during low tides, and larger redfish and black drum are responding well to natural baits fished on bottom rigs. Captain Blake Nelson of Last Cast Charters notes that less stealthy approaches work fine around the deeper dock bite, making it accessible for a range of anglers. No current flounder or sheepshead data was available in this report, though both are historically active on this bay in December.",
   "localBiteSource": "Great Days Outdoors – Northwest Florida Fishing Report (Capt. Blake Nelson / Last Cast Charters) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 4, 2026",
@@ -36,40 +36,40 @@
     }
   ],
   "previousDay": {
-    "date": "Thursday, December 3, 2026",
+    "date": "Friday, December 4, 2026",
     "wind": {
-      "dir": "E",
+      "dir": "SSE",
       "speed": 10
     },
     "high": 74,
-    "stormChance": 4,
-    "tide": "High tide ~12:58 PM · Low tide ~10:22 PM · Sunrise 6:25 AM",
+    "stormChance": 38,
+    "tide": "High tide ~1:11 PM · Low tide ~11:00 PM · Sunrise 6:26 AM",
     "waterTemp": 67
   },
   "openMeteo": [
     {
-      "high": 69,
-      "low": 55,
-      "stormChance": 8,
-      "windSpeed": 8,
-      "windDir": "E",
-      "summary": "Fog"
-    },
-    {
       "high": 76,
-      "low": 67,
-      "stormChance": 47,
-      "windSpeed": 11,
+      "low": 66,
+      "stormChance": 19,
+      "windSpeed": 14,
       "windDir": "SE",
-      "summary": "Fog"
+      "summary": "Rain showers"
     },
     {
-      "high": 81,
-      "low": 69,
-      "stormChance": 19,
+      "high": 78,
+      "low": 70,
+      "stormChance": 23,
       "windSpeed": 7,
+      "windDir": "SE",
+      "summary": "Violent rain showers"
+    },
+    {
+      "high": 79,
+      "low": 69,
+      "stormChance": 86,
+      "windSpeed": 14,
       "windDir": "S",
-      "summary": "Light drizzle"
+      "summary": "Drizzle"
     }
   ],
   "forecast": [
@@ -83,10 +83,10 @@
       "windSpeed": 10,
       "windDir": "SSE",
       "storms": 38,
-      "headline": "Areas Of Fog",
+      "headline": "Chance Rain Showers",
       "fishingScore": 7.5,
-      "aiCall": "Areas of fog before 9am, then areas of fog and a chance of rain showers. Partly sunny. High near 74, with temperatures falling to around 70 in the afternoon. South southeast wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-      "emoji": "☀️",
+      "aiCall": "A chance of rain showers. Partly sunny. High near 74, with temperatures falling to around 70 in the afternoon. South southeast wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+      "emoji": "🌧️",
       "tideEvents": [
         {
           "type": "L",
@@ -111,7 +111,7 @@
       "storms": 18,
       "headline": "Areas Of Fog then Mostly Sunny",
       "fishingScore": 8.3,
-      "aiCall": "Areas of fog and a slight chance of rain showers before noon. Mostly sunny. High near 76, with temperatures falling to around 71 in the afternoon. South southeast wind 0 to 5 mph. Chance of precipitation is 20%.",
+      "aiCall": "Areas of fog and a slight chance of rain showers before noon. Mostly sunny. High near 76, with temperatures falling to around 71 in the afternoon. South southeast wind 0 to 5 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -137,7 +137,7 @@
       "storms": 50,
       "headline": "Mostly Cloudy then Chance Showers And Thunderstorms",
       "fishingScore": 6,
-      "aiCall": "A chance of showers and thunderstorms after noon. Mostly cloudy, with a high near 74. Chance of precipitation is 50%.",
+      "aiCall": "A chance of showers and thunderstorms after noon. Mostly cloudy, with a high near 74. South southeast wind 5 to 15 mph. Chance of precipitation is 50%.",
       "emoji": "⛈️",
       "tideEvents": [
         {
@@ -155,10 +155,10 @@
   "dateISO": "2026-12-04",
   "waterTemp": 67,
   "pressure": {
-    "hpa": 1021.1,
-    "inHg": 30.15,
-    "direction": "falling",
-    "changeHpa3h": -1.1
+    "hpa": 1020.5,
+    "inHg": 30.14,
+    "direction": "steady",
+    "changeHpa3h": 0
   },
   "speciesSignals": [
     {

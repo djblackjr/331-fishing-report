@@ -18,13 +18,13 @@
       }
     ],
     "waterTemp": 67,
-    "sky": "Bright sun",
+    "sky": "Cloudy",
     "stormChance": 38,
     "pressure": {
-      "hpa": 1021.1,
-      "inHg": 30.15,
-      "direction": "falling",
-      "changeHpa3h": -1.1
+      "hpa": 1020.5,
+      "inHg": 30.14,
+      "direction": "steady",
+      "changeHpa3h": 0
     }
   },
   "currentReport": {
@@ -56,27 +56,25 @@
         }
       ],
       "waterTemp": 67,
-      "sky": "Bright sun",
+      "sky": "Cloudy",
       "stormChance": 38,
       "pressure": {
-        "hpa": 1021.1,
-        "inHg": 30.15,
-        "direction": "falling",
-        "changeHpa3h": -1.1
+        "hpa": 1020.5,
+        "inHg": 30.14,
+        "direction": "steady",
+        "changeHpa3h": 0
       }
     }
   },
   "archivedReports": [
     {
       "kind": "archived_app_snapshot",
-      "date": "2026-12-03",
-      "displayDate": "December 3, 2026",
-      "summary": "The most current report available (November 27–December 3, 2026, roughly one week old) describes a classic late-fall transition on Choctawhatchee Bay: redfish, speckled trout, black drum, and pompano are grouping up around deeper docks and protected bayous — with spots like Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou specifically called out as productive. At the same time, some redfish are still willing to push onto extremely shallow flats on low tides, creating sight-fishing opportunities. Water temperature at this location is 67°F. Half Hitch Tackle's most recent Destin report (November 16, 2026 — about 2.5 weeks old) is confirmed published but its body text was not accessible; based on the blog index it covers bay and inshore fishing consistent with the mid-fall pattern.",
-      "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (Capt. Blake Nelson, Last Cast Charters); Half Hitch Destin Fishing Reports (blog index confirmation only) · Auto-refreshed via Claude API",
+      "date": "2026-12-04",
+      "displayDate": "December 4, 2026",
+      "summary": "The most current available report for Choctawhatchee Bay (covering the week of November 27–December 3, 2026, published roughly one week ago) describes a classic late-fall inshore transition. Redfish, speckled trout, black drum, and pompano are grouping up around deeper docks and protected bayous throughout the bay — including Joe's Bayou, Indian Bayou, Boggy Bayou, Rocky Bayou, and several others — as cooler water temperatures (measured at 67°F at this location) push fish off the open flats and into more sheltered structure. Sight fishing for redfish on extremely shallow flats is still producing, with some anglers finding tailing fish during low tides, and larger redfish and black drum are responding well to natural baits fished on bottom rigs. Captain Blake Nelson of Last Cast Charters notes that less stealthy approaches work fine around the deeper dock bite, making it accessible for a range of anglers. No current flounder or sheepshead data was available in this report, though both are historically active on this bay in December.",
+      "attribution": "Great Days Outdoors – Northwest Florida Fishing Report (Capt. Blake Nelson / Last Cast Charters) · Auto-refreshed via Claude API",
       "sourceIds": [
-        "halfhitch-destin",
-        "report-aHR0cHM6Ly9ncmVhdG",
-        "report-aHR0cHM6Ly9oYWxmaG"
+        "report-aHR0cHM6Ly9ncmVhdG"
       ],
       "species": [
         "spotted_seatrout",
@@ -84,22 +82,22 @@
         "black_drum"
       ],
       "conditions": {
-        "wind": "E 5 to 10 mph",
-        "windDir": "E",
-        "tide": "High tide ~12:58 PM · Low tide ~10:22 PM · Sunrise 6:25 AM",
+        "wind": "SSE 5 to 10 mph",
+        "windDir": "SSE",
+        "tide": "High tide ~1:11 PM · Low tide ~11:00 PM · Sunrise 6:26 AM",
         "tideEvents": [
           {
             "type": "L",
-            "time": "10:22 PM"
+            "time": "11:00 PM"
           },
           {
             "type": "H",
-            "time": "12:58 PM"
+            "time": "1:11 PM"
           }
         ],
         "waterTemp": 67,
-        "sky": "Cloudy",
-        "stormChance": 4,
+        "sky": "Bright sun",
+        "stormChance": 38,
         "pressure": {
           "hpa": 1021.1,
           "inHg": 30.15,
@@ -491,10 +489,10 @@
     },
     {
       "id": "report-aHR0cHM6Ly9oYWxmaG",
-      "label": "Destin Fishing Report 11-16-26",
-      "url": "https://halfhitch.com/blog/destin-fishing-report-11-16-26",
+      "label": "Destin Fishing Report 7-13-26",
+      "url": "https://halfhitch.com/blog/destin-fishing-report-7-13-26",
       "kind": "regional_report",
-      "reportDate": "2026-11-16",
+      "reportDate": "2026-07-13",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
