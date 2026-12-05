@@ -1,38 +1,38 @@
 {
   "type": "FishingIntelligence",
   "region": "choctawhatchee_bay",
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "SSE 5 to 10 mph",
-    "windDir": "SSE",
-    "tide": "High tide ~1:11 PM · Low tide ~11:00 PM · Sunrise 6:26 AM",
+    "wind": "SE 0 to 5 mph",
+    "windDir": "SE",
+    "tide": "High tide ~1:35 PM · Low tide ~11:43 PM · Sunrise 6:27 AM",
     "tideEvents": [
       {
         "type": "L",
-        "time": "11:00 PM"
+        "time": "11:43 PM"
       },
       {
         "type": "H",
-        "time": "1:11 PM"
+        "time": "1:35 PM"
       }
     ],
-    "waterTemp": 67,
+    "waterTemp": 68,
     "sky": "Cloudy",
-    "stormChance": 38,
+    "stormChance": 20,
     "pressure": {
-      "hpa": 1020.5,
-      "inHg": 30.14,
-      "direction": "steady",
-      "changeHpa3h": 0
+      "hpa": 1019.8,
+      "inHg": 30.11,
+      "direction": "falling",
+      "changeHpa3h": -1.2
     }
   },
   "currentReport": {
     "kind": "current_regional_report",
-    "date": "2026-12-04",
-    "displayDate": "December 4, 2026",
-    "summary": "The most current available report for Choctawhatchee Bay (covering the week of November 27–December 3, 2026, published roughly one week ago) describes a classic late-fall inshore transition. Redfish, speckled trout, black drum, and pompano are grouping up around deeper docks and protected bayous throughout the bay — including Joe's Bayou, Indian Bayou, Boggy Bayou, Rocky Bayou, and several others — as cooler water temperatures (measured at 67°F at this location) push fish off the open flats and into more sheltered structure. Sight fishing for redfish on extremely shallow flats is still producing, with some anglers finding tailing fish during low tides, and larger redfish and black drum are responding well to natural baits fished on bottom rigs. Captain Blake Nelson of Last Cast Charters notes that less stealthy approaches work fine around the deeper dock bite, making it accessible for a range of anglers. No current flounder or sheepshead data was available in this report, though both are historically active on this bay in December.",
-    "attribution": "Great Days Outdoors – Northwest Florida Fishing Report (Capt. Blake Nelson / Last Cast Charters) · Auto-refreshed via Claude API",
+    "date": "2026-12-05",
+    "displayDate": "December 5, 2026",
+    "summary": "The most recent readable reports covering Choctawhatchee Bay inshore fishing are from the week of November 27–December 3, 2026 (about one week old) and December 4–10, 2026 (this week), both from Great Days Outdoors. Capt. Blake Nelson of Last Cast Charters reports a classic late-fall split bite on the bay: redfish, speckled trout, black drum, and pompano are congregating around deeper docks and protected bayous such as Joe's Bayou, Indian Bayou, Boggy Bayou, and others, with docks sitting in 7–10 feet of water producing well. Redfish are also still willing to feed on extremely shallow flats, though the fish spook more easily in cold, clear winter water and require stealthy approaches. The December 4 report adds that slot redfish and smaller black drum are providing consistent opportunities for anglers looking to keep fish, alongside an impressive late-season pompano run along the beaches. Water temperature at this location is 68°F as of today.",
+    "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
     "sourceIds": [
       "report-aHR0cHM6Ly9ncmVhdG"
     ],
@@ -42,27 +42,27 @@
       "black_drum"
     ],
     "conditions": {
-      "wind": "SSE 5 to 10 mph",
-      "windDir": "SSE",
-      "tide": "High tide ~1:11 PM · Low tide ~11:00 PM · Sunrise 6:26 AM",
+      "wind": "SE 0 to 5 mph",
+      "windDir": "SE",
+      "tide": "High tide ~1:35 PM · Low tide ~11:43 PM · Sunrise 6:27 AM",
       "tideEvents": [
         {
           "type": "L",
-          "time": "11:00 PM"
+          "time": "11:43 PM"
         },
         {
           "type": "H",
-          "time": "1:11 PM"
+          "time": "1:35 PM"
         }
       ],
-      "waterTemp": 67,
+      "waterTemp": 68,
       "sky": "Cloudy",
-      "stormChance": 38,
+      "stormChance": 20,
       "pressure": {
-        "hpa": 1020.5,
-        "inHg": 30.14,
-        "direction": "steady",
-        "changeHpa3h": 0
+        "hpa": 1019.8,
+        "inHg": 30.11,
+        "direction": "falling",
+        "changeHpa3h": -1.2
       }
     }
   },
@@ -96,13 +96,13 @@
           }
         ],
         "waterTemp": 67,
-        "sky": "Bright sun",
+        "sky": "Cloudy",
         "stormChance": 38,
         "pressure": {
-          "hpa": 1021.1,
-          "inHg": 30.15,
-          "direction": "falling",
-          "changeHpa3h": -1.1
+          "hpa": 1020.5,
+          "inHg": 30.14,
+          "direction": "steady",
+          "changeHpa3h": 0
         }
       }
     },
@@ -324,7 +324,7 @@
       "label": "Speckled trout",
       "current": true,
       "reportCount": 9,
-      "lastReported": "2026-12-04",
+      "lastReported": "2026-12-05",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -332,7 +332,7 @@
       "label": "Redfish",
       "current": true,
       "reportCount": 10,
-      "lastReported": "2026-12-04",
+      "lastReported": "2026-12-05",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -348,7 +348,7 @@
       "label": "Black drum",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-12-04",
+      "lastReported": "2026-12-05",
       "evidenceLevel": "current_regional_report"
     },
     {
