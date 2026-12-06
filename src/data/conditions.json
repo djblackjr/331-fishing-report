@@ -1,33 +1,33 @@
 {
-  "date": "Saturday, December 5, 2026",
+  "date": "Sunday, December 6, 2026",
   "wind": {
-    "speed": 5,
+    "speed": 15,
     "dir": "SSE",
-    "description": "SSE 0 to 5 mph"
+    "description": "SSE 5 to 15 mph"
   },
-  "weather": "Patchy Drizzle then Slight Chance Rain Showers · High 78°F",
-  "tide": "High tide ~1:35 PM · Low tide ~11:43 PM · Sunrise 6:27 AM",
+  "weather": "Areas Of Fog then Chance Showers And Thunderstorms · High 77°F",
+  "tide": "High tide ~2:06 PM · Low tide ~12:30 AM · Sunrise 6:27 AM",
   "tideEvents": [
     {
       "type": "L",
-      "time": "11:43 PM"
+      "time": "12:30 AM"
     },
     {
       "type": "H",
-      "time": "1:35 PM"
+      "time": "2:06 PM"
     }
   ],
   "sunrise": "6:27 AM",
   "sunset": "4:43 PM",
-  "stormWindow": "before 3PM",
-  "stormChance": 20,
-  "moonPhase": "Waning Crescent (~9% illuminated) — strong tidal push (spring tide)",
+  "stormWindow": "before 10AM",
+  "stormChance": 34,
+  "moonPhase": "New Moon (~4% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "12/5/2026, 11:07:05 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
-  "localBiteReport": "The most recent readable reports covering Choctawhatchee Bay inshore fishing are from the week of November 27–December 3, 2026 (about one week old) and December 4–10, 2026 (this week), both from Great Days Outdoors. Capt. Blake Nelson of Last Cast Charters reports a classic late-fall split bite on the bay: redfish, speckled trout, black drum, and pompano are congregating around deeper docks and protected bayous such as Joe's Bayou, Indian Bayou, Boggy Bayou, and others, with docks sitting in 7–10 feet of water producing well. Redfish are also still willing to feed on extremely shallow flats, though the fish spook more easily in cold, clear winter water and require stealthy approaches. The December 4 report adds that slot redfish and smaller black drum are providing consistent opportunities for anglers looking to keep fish, alongside an impressive late-season pompano run along the beaches. Water temperature at this location is 68°F as of today.",
-  "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
-  "localBiteUpdated": "December 5, 2026",
+  "lastUpdated": "12/6/2026, 2:25:58 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "localBiteReport": "The most current readable report covering Choctawhatchee Bay inshore (week of November 27–December 3, 2026, per Great Days Outdoors/Last Cast Charters Capt. Blake Nelson) puts redfish, speckled trout, black drum, and pompano concentrated around deeper docks and the many protected bayous ringing the bay — Joe's, Indian, Buck, Mack, Rocky, and Boggy Bayous among them. Redfish are pulling double duty: some fish are holding near deeper dock structure while others are still tailing on extremely shallow flats, though winter-skinny water makes stealthy approaches critical. Florida's inshore flounder season reopened December 1, adding another viable target along dock edges and channel drops at 69°F water temperature. The Great Days Outdoors December 4–10 episode (published Dec 4) focuses on the surf pompano run and offshore conditions and does not add new bay-specific inshore detail beyond the prior week's report. Note: the most recent Half Hitch Destin report visible on their blog is dated November 16, 2026 — roughly three weeks old — and its bay content could not be retrieved; it is not reflected here.",
+  "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (Capt. Blake Nelson, Last Cast Charters) · Auto-refreshed via Claude API",
+  "localBiteUpdated": "December 6, 2026",
   "localBiteEvidence": [
     {
       "title": "Northwest Florida Fishing Report for November 27 – December 3, 2026",
@@ -43,80 +43,54 @@
   "previousDay": {
     "date": "Saturday, December 5, 2026",
     "wind": {
-      "dir": "SE",
+      "dir": "SSE",
       "speed": 5
     },
     "high": 78,
     "stormChance": 20,
     "tide": "High tide ~1:35 PM · Low tide ~11:43 PM · Sunrise 6:27 AM",
-    "waterTemp": 68
+    "waterTemp": 69
   },
   "openMeteo": [
     {
-      "high": 78,
-      "low": 69,
-      "stormChance": 10,
-      "windSpeed": 6,
-      "windDir": "S",
-      "summary": "Fog"
-    },
-    {
       "high": 77,
-      "low": 67,
-      "stormChance": 59,
-      "windSpeed": 16,
+      "low": 69,
+      "stormChance": 56,
+      "windSpeed": 15,
       "windDir": "S",
       "summary": "Fog"
     },
     {
-      "high": 79,
-      "low": 65,
-      "stormChance": 73,
-      "windSpeed": 14,
-      "windDir": "SW",
-      "summary": "Drizzle"
+      "high": 74,
+      "low": 54,
+      "stormChance": 56,
+      "windSpeed": 15,
+      "windDir": "NW",
+      "summary": "Rain showers"
+    },
+    {
+      "high": 73,
+      "low": 52,
+      "stormChance": 3,
+      "windSpeed": 6,
+      "windDir": "N",
+      "summary": "Overcast"
     }
   ],
   "forecast": [
     {
-      "day": "Sat, Dec 5",
-      "dateISO": "2026-12-05",
-      "label": "Today",
-      "high": 78,
-      "low": null,
-      "wind": "SSE 0 to 5 mph",
-      "windSpeed": 5,
-      "windDir": "SSE",
-      "storms": 20,
-      "headline": "Patchy Drizzle then Slight Chance Rain Showers",
-      "fishingScore": 8.2,
-      "aiCall": "Patchy drizzle before 3pm, then a slight chance of rain showers between 3pm and 5pm, then patchy drizzle. Mostly sunny. High near 78, with temperatures falling to around 73 in the afternoon. South southeast wind 0 to 5 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-      "emoji": "🌧️",
-      "tideEvents": [
-        {
-          "type": "L",
-          "time": "11:43 PM"
-        },
-        {
-          "type": "H",
-          "time": "1:35 PM"
-        }
-      ],
-      "moonPhase": "Waning Crescent (~9% illuminated) — strong tidal push (spring tide)"
-    },
-    {
       "day": "Sun, Dec 6",
       "dateISO": "2026-12-06",
-      "label": "Tomorrow",
-      "high": 76,
+      "label": "Today",
+      "high": 77,
       "low": null,
       "wind": "SSE 5 to 15 mph",
       "windSpeed": 15,
       "windDir": "SSE",
-      "storms": 40,
-      "headline": "Chance Showers And Thunderstorms",
-      "fishingScore": 6.4,
-      "aiCall": "Areas of fog before 9am, then a slight chance of rain showers between 9am and noon, then a chance of showers and thunderstorms. Partly sunny. High near 76, with temperatures falling to around 73 in the afternoon. South southeast wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+      "storms": 34,
+      "headline": "Areas Of Fog then Chance Showers And Thunderstorms",
+      "fishingScore": 6.6,
+      "aiCall": "Areas of fog before 10am, then a slight chance of rain showers between noon and 1pm, then a chance of showers and thunderstorms. Partly sunny. High near 77, with temperatures falling to around 74 in the afternoon. South southeast wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
       "emoji": "⛈️",
       "tideEvents": [
         {
@@ -133,17 +107,17 @@
     {
       "day": "Mon, Dec 7",
       "dateISO": "2026-12-07",
-      "label": "Monday",
-      "high": 72,
+      "label": "Tomorrow",
+      "high": 71,
       "low": null,
       "wind": "WNW 5 mph",
       "windSpeed": 5,
       "windDir": "WNW",
-      "storms": 59,
-      "headline": "Showers And Thunderstorms Likely",
-      "fishingScore": 6.1,
-      "aiCall": "Showers and thunderstorms likely. Mostly cloudy, with a high near 72. West northwest wind around 5 mph. Chance of precipitation is 60%.",
-      "emoji": "⛈️",
+      "storms": 61,
+      "headline": "Patchy Fog",
+      "fishingScore": 6.6,
+      "aiCall": "Patchy fog and showers and thunderstorms likely before 3pm. Mostly cloudy. High near 71, with temperatures falling to around 64 in the afternoon. West northwest wind around 5 mph. Chance of precipitation is 60%.",
+      "emoji": "☀️",
       "tideEvents": [
         {
           "type": "L",
@@ -155,15 +129,41 @@
         }
       ],
       "moonPhase": "New Moon (~1% illuminated) — strong tidal push (spring tide)"
+    },
+    {
+      "day": "Tue, Dec 8",
+      "dateISO": "2026-12-08",
+      "label": "Tuesday",
+      "high": 66,
+      "low": null,
+      "wind": "N 0 to 5 mph",
+      "windSpeed": 5,
+      "windDir": "N",
+      "storms": 1,
+      "headline": "Mostly Sunny",
+      "fishingScore": 9,
+      "aiCall": "Mostly sunny, with a high near 66.",
+      "emoji": "☀️",
+      "tideEvents": [
+        {
+          "type": "L",
+          "time": "2:17 AM"
+        },
+        {
+          "type": "H",
+          "time": "3:25 PM"
+        }
+      ],
+      "moonPhase": "New Moon (~0% illuminated) — strong tidal push (spring tide)"
     }
   ],
-  "dateISO": "2026-12-05",
+  "dateISO": "2026-12-06",
   "waterTemp": 69,
   "pressure": {
-    "hpa": 1019.4,
-    "inHg": 30.1,
+    "hpa": 1016,
+    "inHg": 30,
     "direction": "falling",
-    "changeHpa3h": -2.3
+    "changeHpa3h": -1.9
   },
   "speciesSignals": [
     {
@@ -171,28 +171,28 @@
       "label": "Speckled trout",
       "current": true,
       "reportCount": 9,
-      "lastReported": "2026-12-05"
+      "lastReported": "2026-12-06"
     },
     {
       "key": "redfish",
       "label": "Redfish",
       "current": true,
       "reportCount": 10,
-      "lastReported": "2026-12-05"
+      "lastReported": "2026-12-06"
     },
     {
       "key": "gulf_flounder",
       "label": "Flounder",
-      "current": false,
-      "reportCount": 3,
-      "lastReported": "2026-07-28"
+      "current": true,
+      "reportCount": 4,
+      "lastReported": "2026-12-06"
     },
     {
       "key": "black_drum",
       "label": "Black drum",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-12-05"
+      "lastReported": "2026-12-06"
     },
     {
       "key": "sheepshead",
@@ -206,25 +206,25 @@
     "majors": [
       {
         "type": "overhead",
-        "peak": "8:50 AM",
-        "window": "7:50 AM–9:50 AM"
+        "peak": "9:35 AM",
+        "window": "8:35 AM–10:35 AM"
       },
       {
         "type": "underfoot",
-        "peak": "9:15 PM",
-        "window": "8:15 PM–10:15 PM"
+        "peak": "10:05 PM",
+        "window": "9:05 PM–11:05 PM"
       }
     ],
     "minors": [
       {
         "type": "moonrise",
-        "peak": "3:30 AM",
-        "window": "3:00 AM–4:00 AM"
+        "peak": "4:25 AM",
+        "window": "3:55 AM–4:55 AM"
       },
       {
         "type": "moonset",
-        "peak": "2:15 PM",
-        "window": "1:45 PM–2:45 PM"
+        "peak": "2:50 PM",
+        "window": "2:20 PM–3:20 PM"
       }
     ]
   }
