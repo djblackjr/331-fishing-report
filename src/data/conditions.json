@@ -1,11 +1,11 @@
 {
   "date": "Monday, December 7, 2026",
   "wind": {
-    "speed": 10,
+    "speed": 5,
     "dir": "NNW",
-    "description": "NNW 5 to 10 mph"
+    "description": "NNW 5 mph"
   },
-  "weather": "Chance Rain Showers · High 71°F",
+  "weather": "Mostly Sunny · High 71°F",
   "tide": "High tide ~2:43 PM · Low tide ~1:22 AM · Sunrise 6:28 AM",
   "tideEvents": [
     {
@@ -20,11 +20,11 @@
   "sunrise": "6:28 AM",
   "sunset": "4:43 PM",
   "stormWindow": "before 1PM",
-  "stormChance": 35,
+  "stormChance": 0,
   "moonPhase": "New Moon (~1% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
-  "sky": "Cloudy",
-  "lastUpdated": "12/7/2026, 2:26:04 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "sky": "Bright sun",
+  "lastUpdated": "12/7/2026, 3:47:58 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current inshore report for Choctawhatchee Bay, covering the week of November 27–December 3 (about 10 days ago), comes from Capt. Blake Nelson of Last Cast Charters via Great Days Outdoors. As the late-fall transition sets in with water at 69°F, redfish, speckled trout, black drum, and pompano are concentrating around deeper docks and protected bayous throughout the bay — including Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou. Redfish are pulling double duty: schooling under docks in deeper water and also tailing on extremely shallow flats during low daytime tides, making sight fishing a real option right now. A December overview from Panhandle Fishing Charters (posted December 2) adds sheepshead and flounder to the mix, with bridge structures and deeper channels noted as prime holding spots as water temps cool. These reports are approximately one to two weeks old — no reports dated this current week (Dec 7) were found.",
   "localBiteSource": "Great Days Outdoors (greatdaysoutdoors.com); Panhandle Fishing Charters / destinfloridaboatcharters.com · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 7, 2026",
@@ -41,40 +41,40 @@
     }
   ],
   "previousDay": {
-    "date": "Sunday, December 6, 2026",
+    "date": "Monday, December 7, 2026",
     "wind": {
-      "dir": "S",
-      "speed": 15
+      "dir": "NNW",
+      "speed": 10
     },
-    "high": 77,
-    "stormChance": 34,
-    "tide": "High tide ~2:06 PM · Low tide ~12:30 AM · Sunrise 6:27 AM · Sunrise 6:27 AM",
+    "high": 71,
+    "stormChance": 35,
+    "tide": "High tide ~2:43 PM · Low tide ~1:22 AM · Sunrise 6:28 AM",
     "waterTemp": 69
   },
   "openMeteo": [
     {
       "high": 75,
-      "low": 54,
-      "stormChance": 57,
-      "windSpeed": 12,
+      "low": 55,
+      "stormChance": 83,
+      "windSpeed": 14,
       "windDir": "NW",
-      "summary": "Heavy drizzle"
+      "summary": "Rain"
     },
     {
-      "high": 61,
-      "low": 51,
-      "stormChance": 0,
+      "high": 62,
+      "low": 50,
+      "stormChance": 2,
       "windSpeed": 7,
       "windDir": "N",
       "summary": "Overcast"
     },
     {
       "high": 62,
-      "low": 53,
-      "stormChance": 73,
-      "windSpeed": 10,
+      "low": 52,
+      "stormChance": 78,
+      "windSpeed": 8,
       "windDir": "N",
-      "summary": "Rain showers"
+      "summary": "Heavy rain"
     }
   ],
   "forecast": [
@@ -84,14 +84,14 @@
       "label": "Today",
       "high": 71,
       "low": null,
-      "wind": "NNW 5 to 10 mph",
-      "windSpeed": 10,
+      "wind": "NNW 5 mph",
+      "windSpeed": 5,
       "windDir": "NNW",
-      "storms": 35,
-      "headline": "Chance Rain Showers",
-      "fishingScore": 7.6,
-      "aiCall": "A chance of rain showers before 1pm. Mostly cloudy. High near 71, with temperatures falling to around 64 in the afternoon. North northwest wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-      "emoji": "🌧️",
+      "storms": 0,
+      "headline": "Mostly Sunny",
+      "fishingScore": 9,
+      "aiCall": "Mostly sunny. High near 71, with temperatures falling to around 64 in the afternoon. North northwest wind around 5 mph.",
+      "emoji": "☀️",
       "tideEvents": [
         {
           "type": "L",
@@ -108,15 +108,15 @@
       "day": "Tue, Dec 8",
       "dateISO": "2026-12-08",
       "label": "Tomorrow",
-      "high": 66,
+      "high": 65,
       "low": null,
       "wind": "N 0 to 5 mph",
       "windSpeed": 5,
       "windDir": "N",
       "storms": 0,
-      "headline": "Sunny",
+      "headline": "Mostly Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny. High near 66, with temperatures falling to around 61 in the afternoon. North wind 0 to 5 mph.",
+      "aiCall": "Mostly sunny. High near 65, with temperatures falling to around 60 in the afternoon. North wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -134,15 +134,15 @@
       "day": "Wed, Dec 9",
       "dateISO": "2026-12-09",
       "label": "Wednesday",
-      "high": 63,
+      "high": 62,
       "low": null,
-      "wind": "NE 0 to 5 mph",
+      "wind": "NNE 0 to 5 mph",
       "windSpeed": 5,
-      "windDir": "NE",
+      "windDir": "NNE",
       "storms": 68,
       "headline": "Rain Showers Likely",
       "fishingScore": 6.3,
-      "aiCall": "Rain showers likely. Mostly cloudy, with a high near 63. Chance of precipitation is 70%.",
+      "aiCall": "Rain showers likely. Cloudy, with a high near 62. North northeast wind 0 to 5 mph. Chance of precipitation is 70%.",
       "emoji": "🌧️",
       "tideEvents": [
         {
@@ -160,10 +160,10 @@
   "dateISO": "2026-12-07",
   "waterTemp": 69,
   "pressure": {
-    "hpa": 1013.2,
-    "inHg": 29.92,
-    "direction": "steady",
-    "changeHpa3h": 0.1
+    "hpa": 1016,
+    "inHg": 30,
+    "direction": "falling",
+    "changeHpa3h": -0.7
   },
   "speciesSignals": [
     {
@@ -198,7 +198,7 @@
       "key": "sheepshead",
       "label": "Sheepshead",
       "current": true,
-      "reportCount": 2,
+      "reportCount": 3,
       "lastReported": "2026-12-07"
     }
   ],
