@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-09",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "N 0 to 5 mph",
-    "windDir": "N",
+    "wind": "NNE 5 mph",
+    "windDir": "NNE",
     "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:30 AM",
     "tideEvents": [
       {
@@ -19,12 +19,12 @@
     ],
     "waterTemp": 68,
     "sky": "Cloudy",
-    "stormChance": 72,
+    "stormChance": 93,
     "pressure": {
-      "hpa": 1019.3,
-      "inHg": 30.1,
-      "direction": "falling",
-      "changeHpa3h": -1.6
+      "hpa": 1018.6,
+      "inHg": 30.08,
+      "direction": "steady",
+      "changeHpa3h": 0.3
     }
   },
   "currentReport": {
@@ -45,8 +45,8 @@
       "sheepshead"
     ],
     "conditions": {
-      "wind": "N 0 to 5 mph",
-      "windDir": "N",
+      "wind": "NNE 5 mph",
+      "windDir": "NNE",
       "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:30 AM",
       "tideEvents": [
         {
@@ -60,22 +60,22 @@
       ],
       "waterTemp": 68,
       "sky": "Cloudy",
-      "stormChance": 72,
+      "stormChance": 93,
       "pressure": {
-        "hpa": 1019.3,
-        "inHg": 30.1,
-        "direction": "falling",
-        "changeHpa3h": -1.6
+        "hpa": 1018.6,
+        "inHg": 30.08,
+        "direction": "steady",
+        "changeHpa3h": 0.3
       }
     }
   },
   "archivedReports": [
     {
       "kind": "archived_app_snapshot",
-      "date": "2026-12-08",
-      "displayDate": "December 8, 2026",
-      "summary": "Reports from the week of November 27–December 3 describe a classic late-fall/early-winter pattern on Choctawhatchee Bay, with redfish, speckled trout, black drum, and pompano moving toward deeper docks and protected bayous as water temperatures drop (measured at 69°F on-site today). Local guide Capt. Blake Nelson with Last Cast Charters has been concentrating on dock fishing in the bay's numerous bayous — including Rocky, Boggy, Indian, and Joe's Bayou — where multiple species are holding in good numbers. Shallow-flat sight fishing for redfish remains viable on warmer afternoons, while natural baits such as cut mullet are producing large redfish and black drum. A December charter service overview for the bay also confirms redfish, black drum, sheepshead, and speckled trout as the primary inshore targets this month, with deeper channels and bridge structure noted as reliable holding spots. These reports are approximately one week old as of today.",
-      "attribution": "Great Days Outdoors (Northwest Florida Fishing Report, Nov 27–Dec 3 2026); Destin Florida Boat Charters (December 2026 Destin Fishing Report, Dec 2 2026) · Auto-refreshed via Claude API",
+      "date": "2026-12-09",
+      "displayDate": "December 9, 2026",
+      "summary": "The most current readable reports are from late November/early December 2026, roughly one to two weeks old. A Nov 27–Dec 3 report from Capt. Blake Nelson (Last Cast Charters) via Great Days Outdoors describes a late-fall transition on Choctawhatchee Bay, with redfish, speckled trout, black drum, and pompano consolidating around deeper docks and protected bayous including Joe's Bayou, Indian Bayou, Boggy Bayou, and Rocky Bayou. With water temp at 68°F, trout and black drum are holding deeper while redfish are still willing to feed on exposed shallow flats during low tides — stealthy presentations are less critical in deeper dock scenarios. Florida's recreational flounder season reopened December 1, adding a new inshore target; a nearby Destin charter source notes redfish, black drum, sheepshead, and trout as the primary December bay species, with sheepshead keying on bridge pilings, docks, and structure on live shrimp and fiddler crabs.",
+      "attribution": "Great Days Outdoors (Northwest Florida Fishing Report, Capt. Blake Nelson / Last Cast Charters); Destin Florida Boat Charters (December 2026 fishing report) · Auto-refreshed via Claude API",
       "sourceIds": [
         "report-aHR0cHM6Ly9ncmVhdG",
         "report-aHR0cHM6Ly9kZXN0aW"
@@ -83,31 +83,32 @@
       "species": [
         "spotted_seatrout",
         "redfish",
+        "gulf_flounder",
         "black_drum",
         "sheepshead"
       ],
       "conditions": {
-        "wind": " 0 mph",
-        "windDir": "E",
-        "tide": "High tide ~3:25 PM · Low tide ~2:17 AM · Sunrise 6:29 AM",
+        "wind": "N 0 to 5 mph",
+        "windDir": "N",
+        "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:30 AM",
         "tideEvents": [
           {
             "type": "L",
-            "time": "2:17 AM"
+            "time": "3:08 AM"
           },
           {
             "type": "H",
-            "time": "3:25 PM"
+            "time": "4:10 PM"
           }
         ],
-        "waterTemp": 69,
-        "sky": "Bright sun",
-        "stormChance": 0,
+        "waterTemp": 68,
+        "sky": "Cloudy",
+        "stormChance": 72,
         "pressure": {
-          "hpa": 1020.5,
-          "inHg": 30.14,
+          "hpa": 1019.3,
+          "inHg": 30.1,
           "direction": "falling",
-          "changeHpa3h": -1.5
+          "changeHpa3h": -1.6
         }
       }
     },
@@ -344,7 +345,7 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": true,
-      "reportCount": 4,
+      "reportCount": 5,
       "lastReported": "2026-12-09",
       "evidenceLevel": "current_regional_report"
     },
@@ -471,7 +472,7 @@
   "sources": [
     {
       "id": "report-aHR0cHM6Ly9ncmVhdG",
-      "label": "Northwest Florida Fishing Report for November 27 - December 3, 2026",
+      "label": "Northwest Florida Fishing Report for November 27 – December 3, 2026",
       "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-november-27-december-3-2026/",
       "kind": "regional_report",
       "reportDate": "2026-11-27",

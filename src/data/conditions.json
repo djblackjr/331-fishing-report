@@ -2,10 +2,10 @@
   "date": "Wednesday, December 9, 2026",
   "wind": {
     "speed": 5,
-    "dir": "N",
-    "description": "N 0 to 5 mph"
+    "dir": "NNE",
+    "description": "NNE 5 mph"
   },
-  "weather": "Rain Showers Likely · High 63°F",
+  "weather": "Rain Showers · High 63°F",
   "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:30 AM",
   "tideEvents": [
     {
@@ -20,11 +20,11 @@
   "sunrise": "6:30 AM",
   "sunset": "4:43 PM",
   "stormWindow": "after 10AM",
-  "stormChance": 72,
+  "stormChance": 93,
   "moonPhase": "New Moon (~2% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "12/9/2026, 2:26:00 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/9/2026, 5:23:01 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current readable reports are from late November/early December 2026, roughly one to two weeks old. A Nov 27–Dec 3 report from Capt. Blake Nelson (Last Cast Charters) via Great Days Outdoors describes a late-fall transition on Choctawhatchee Bay, with redfish, speckled trout, black drum, and pompano consolidating around deeper docks and protected bayous including Joe's Bayou, Indian Bayou, Boggy Bayou, and Rocky Bayou. With water temp at 68°F, trout and black drum are holding deeper while redfish are still willing to feed on exposed shallow flats during low tides — stealthy presentations are less critical in deeper dock scenarios. Florida's recreational flounder season reopened December 1, adding a new inshore target; a nearby Destin charter source notes redfish, black drum, sheepshead, and trout as the primary December bay species, with sheepshead keying on bridge pilings, docks, and structure on live shrimp and fiddler crabs.",
   "localBiteSource": "Great Days Outdoors (Northwest Florida Fishing Report, Capt. Blake Nelson / Last Cast Charters); Destin Florida Boat Charters (December 2026 fishing report) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 9, 2026",
@@ -41,39 +41,39 @@
     }
   ],
   "previousDay": {
-    "date": "Tuesday, December 8, 2026",
+    "date": "Wednesday, December 9, 2026",
     "wind": {
-      "dir": "E",
-      "speed": 0
+      "dir": "N",
+      "speed": 5
     },
-    "high": 65,
-    "stormChance": 0,
-    "tide": "High tide ~3:25 PM · Low tide ~2:17 AM · Sunrise 6:29 AM",
-    "waterTemp": 69
+    "high": 63,
+    "stormChance": 72,
+    "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:30 AM",
+    "waterTemp": 68
   },
   "openMeteo": [
     {
-      "high": 62,
-      "low": 49,
-      "stormChance": 73,
-      "windSpeed": 8,
-      "windDir": "N",
-      "summary": "Rain"
+      "high": 63,
+      "low": 50,
+      "stormChance": 97,
+      "windSpeed": 11,
+      "windDir": "NE",
+      "summary": "Heavy rain"
     },
     {
-      "high": 61,
-      "low": 47,
-      "stormChance": 8,
-      "windSpeed": 15,
+      "high": 60,
+      "low": 46,
+      "stormChance": 17,
+      "windSpeed": 11,
       "windDir": "NW",
-      "summary": "Light drizzle"
+      "summary": "Overcast"
     },
     {
-      "high": 61,
-      "low": 42,
+      "high": 60,
+      "low": 41,
       "stormChance": 0,
-      "windSpeed": 7,
-      "windDir": "N",
+      "windSpeed": 10,
+      "windDir": "NW",
       "summary": "Clear"
     }
   ],
@@ -84,13 +84,13 @@
       "label": "Today",
       "high": 63,
       "low": null,
-      "wind": "N 0 to 5 mph",
+      "wind": "NNE 5 mph",
       "windSpeed": 5,
-      "windDir": "N",
-      "storms": 72,
-      "headline": "Rain Showers Likely",
-      "fishingScore": 6.1,
-      "aiCall": "Rain showers likely after 10am. Mostly cloudy. High near 63, with temperatures falling to around 57 in the afternoon. North wind 0 to 5 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+      "windDir": "NNE",
+      "storms": 93,
+      "headline": "Rain Showers",
+      "fishingScore": 5.3,
+      "aiCall": "Rain showers. Cloudy. High near 63, with temperatures falling to around 57 in the afternoon. North northeast wind around 5 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
       "emoji": "🌧️",
       "tideEvents": [
         {
@@ -134,15 +134,15 @@
       "day": "Fri, Dec 11",
       "dateISO": "2026-12-11",
       "label": "Friday",
-      "high": 56,
+      "high": 57,
       "low": null,
-      "wind": "NNW 0 to 10 mph",
-      "windSpeed": 10,
+      "wind": "NNW 0 to 5 mph",
+      "windSpeed": 5,
       "windDir": "NNW",
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 56.",
+      "aiCall": "Sunny, with a high near 57. North northwest wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -160,10 +160,10 @@
   "dateISO": "2026-12-09",
   "waterTemp": 68,
   "pressure": {
-    "hpa": 1019.3,
-    "inHg": 30.1,
-    "direction": "falling",
-    "changeHpa3h": -1.6
+    "hpa": 1018.6,
+    "inHg": 30.08,
+    "direction": "steady",
+    "changeHpa3h": 0.3
   },
   "speciesSignals": [
     {
@@ -184,7 +184,7 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": true,
-      "reportCount": 4,
+      "reportCount": 5,
       "lastReported": "2026-12-09"
     },
     {
