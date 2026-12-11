@@ -1,12 +1,12 @@
 {
   "date": "Thursday, December 10, 2026",
   "wind": {
-    "speed": 15,
-    "dir": "WNW",
-    "description": "WNW 5 to 15 mph"
+    "speed": 5,
+    "dir": "N",
+    "description": "N 0 to 5 mph"
   },
-  "weather": "Partly Sunny · High 61°F",
-  "tide": "High tide ~4:52 PM · Low tide ~3:52 AM · Sunrise 6:30 AM",
+  "weather": "Sunny · High 57°F",
+  "tide": "High tide ~4:52 PM · Low tide ~3:52 AM · Sunrise 6:31 AM",
   "tideEvents": [
     {
       "type": "L",
@@ -17,14 +17,14 @@
       "time": "4:52 PM"
     }
   ],
-  "sunrise": "6:30 AM",
+  "sunrise": "6:31 AM",
   "sunset": "4:44 PM",
   "stormWindow": "after 10AM",
-  "stormChance": 1,
-  "moonPhase": "Waxing Crescent (~5% illuminated) — strong tidal push (spring tide)",
+  "stormChance": 0,
+  "moonPhase": "Waxing Crescent (~11% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "12/10/2026, 2:26:11 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/10/2026, 7:28:03 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "Reports from late November through early December 2026 indicate a classic late-fall/early-winter pattern in Choctawhatchee Bay. Redfish, speckled trout, black drum, and sheepshead are the primary targets, with fish consolidating around deeper docks, bridge pilings, and the many protected bayous surrounding the bay — including Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou — as water temps cool (measured at 68°F today). Florida's recreational flounder season reopened December 1, adding another viable target around nearshore Gulf structure and harbor docks. The most specific Choctawhatchee Bay inshore report (from Capt. Blake Nelson of Last Cast Charters, covering Nov 27–Dec 3) notes redfish are still feeding on shallow flats during extremely low daytime tides, while cut mullet and blue crab chunks have been the go-to bay baits for redfish and black drum; the Half Hitch Destin report (most recent dated 11-16-26, roughly 3.5 weeks old) is the latest available from that local shop and does not include a December-specific bay update. Note: the most detailed Choctawhatchee Bay-specific inshore content is from the week of Nov 27–Dec 3; no source reviewed had a bay-specific inshore report dated this current week (Dec 4–10).",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com); Destin Florida Boat Charters December 2026 report (destinfloridaboatcharters.com); Half Hitch Destin Fishing Reports index (halfhitch.com) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 10, 2026",
@@ -51,37 +51,37 @@
     }
   ],
   "previousDay": {
-    "date": "Wednesday, December 9, 2026",
+    "date": "Thursday, December 10, 2026",
     "wind": {
-      "dir": "NNE",
-      "speed": 5
+      "dir": "WNW",
+      "speed": 15
     },
-    "high": 63,
-    "stormChance": 93,
-    "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:30 AM",
+    "high": 61,
+    "stormChance": 1,
+    "tide": "High tide ~4:52 PM · Low tide ~3:52 AM · Sunrise 6:30 AM",
     "waterTemp": 68
   },
   "openMeteo": [
     {
-      "high": 59,
-      "low": 47,
+      "high": 62,
+      "low": 49,
       "stormChance": 28,
       "windSpeed": 12,
       "windDir": "NW",
       "summary": "Overcast"
     },
     {
-      "high": 54,
-      "low": 41,
+      "high": 55,
+      "low": 42,
       "stormChance": 0,
-      "windSpeed": 9,
+      "windSpeed": 10,
       "windDir": "N",
       "summary": "Clear"
     },
     {
-      "high": 62,
-      "low": 42,
-      "stormChance": 18,
+      "high": 63,
+      "low": 38,
+      "stormChance": 15,
       "windSpeed": 11,
       "windDir": "E",
       "summary": "Light drizzle"
@@ -89,44 +89,18 @@
   ],
   "forecast": [
     {
-      "day": "Thu, Dec 10",
-      "dateISO": "2026-12-10",
-      "label": "Today",
-      "high": 61,
-      "low": null,
-      "wind": "WNW 5 to 15 mph",
-      "windSpeed": 15,
-      "windDir": "WNW",
-      "storms": 1,
-      "headline": "Partly Sunny",
-      "fishingScore": 8.5,
-      "aiCall": "Partly sunny. High near 61, with temperatures falling to around 56 in the afternoon. West northwest wind 5 to 15 mph, with gusts as high as 30 mph.",
-      "emoji": "☀️",
-      "tideEvents": [
-        {
-          "type": "L",
-          "time": "3:52 AM"
-        },
-        {
-          "type": "H",
-          "time": "4:52 PM"
-        }
-      ],
-      "moonPhase": "Waxing Crescent (~5% illuminated) — strong tidal push (spring tide)"
-    },
-    {
       "day": "Fri, Dec 11",
       "dateISO": "2026-12-11",
-      "label": "Tomorrow",
+      "label": "Today",
       "high": 57,
       "low": null,
-      "wind": "NNW 0 to 5 mph",
+      "wind": "N 0 to 5 mph",
       "windSpeed": 5,
-      "windDir": "NNW",
+      "windDir": "N",
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny. High near 57, with temperatures falling to around 51 in the afternoon. North northwest wind 0 to 5 mph.",
+      "aiCall": "Sunny. High near 57, with temperatures falling to around 51 in the afternoon. North wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -143,8 +117,8 @@
     {
       "day": "Sat, Dec 12",
       "dateISO": "2026-12-12",
-      "label": "Saturday",
-      "high": 59,
+      "label": "Tomorrow",
+      "high": 60,
       "low": null,
       "wind": "E 5 to 10 mph",
       "windSpeed": 10,
@@ -152,7 +126,7 @@
       "storms": 5,
       "headline": "Areas Of Frost then Partly Sunny",
       "fishingScore": 8.8,
-      "aiCall": "Areas of frost before 8am. Partly sunny, with a high near 59.",
+      "aiCall": "Areas of frost before 8am. Partly sunny. High near 60, with temperatures falling to around 56 in the afternoon. East wind 5 to 10 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -161,15 +135,32 @@
         }
       ],
       "moonPhase": "Waxing Crescent (~19% illuminated) — strong tidal push (spring tide)"
+    },
+    {
+      "day": "Sun, Dec 13",
+      "dateISO": "2026-12-13",
+      "label": "Sunday",
+      "high": 66,
+      "low": null,
+      "wind": "ESE 10 to 15 mph",
+      "windSpeed": 15,
+      "windDir": "ESE",
+      "storms": 91,
+      "headline": "Showers And Thunderstorms",
+      "fishingScore": 4.4,
+      "aiCall": "Showers and thunderstorms. Cloudy, with a high near 66. Chance of precipitation is 90%.",
+      "emoji": "⛈️",
+      "tideEvents": [],
+      "moonPhase": "Waxing Crescent (~27% illuminated) — moderate tidal push"
     }
   ],
   "dateISO": "2026-12-10",
-  "waterTemp": 68,
+  "waterTemp": 69,
   "pressure": {
-    "hpa": 1015.7,
-    "inHg": 29.99,
-    "direction": "falling",
-    "changeHpa3h": -1
+    "hpa": 1018.1,
+    "inHg": 30.06,
+    "direction": "rising",
+    "changeHpa3h": 2.7
   },
   "speciesSignals": [
     {
