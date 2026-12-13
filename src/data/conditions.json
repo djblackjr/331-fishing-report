@@ -1,11 +1,11 @@
 {
   "date": "Sunday, December 13, 2026",
   "wind": {
-    "speed": 15,
-    "dir": "ESE",
-    "description": "ESE 10 to 15 mph"
+    "speed": 20,
+    "dir": "E",
+    "description": "E 20 mph"
   },
-  "weather": "Rain Showers · High 67°F",
+  "weather": "Chance Showers And Thunderstorms · High 67°F",
   "tide": "High tide ~6:02 PM · Low tide ~5:17 AM · Sunrise 6:32 AM",
   "tideEvents": [
     {
@@ -20,11 +20,11 @@
   "sunrise": "6:32 AM",
   "sunset": "4:44 PM",
   "stormWindow": "after 10AM",
-  "stormChance": 98,
+  "stormChance": 44,
   "moonPhase": "Waxing Crescent (~27% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "12/13/2026, 2:26:08 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/13/2026, 5:43:29 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most recent directly readable Choctawhatchee Bay inshore report (week of November 27–December 3, 2026, roughly two weeks old) comes from Capt. Blake Nelson of Last Cast Charters via Great Days Outdoors. Blake describes a split late-fall pattern: redfish, speckled trout, black drum, and pompano are stacking around deeper docks — particularly those sitting in 7–10 feet — and in the protected bayous surrounding the bay (Joe's Bayou, Indian Bayou, Rocky Bayou, Boggy Bayou, and others). Simultaneously, redfish are still willing to feed on extremely shallow flats when tides allow access, with NOAA real-time water-level data being Blake's preferred tool for finding fishable flats in winter. Water temperature at this location as of today is 67°F. The December 4–10 report from the same outlet covered surf pompano and offshore conditions but did not include a fresh Choctawhatchee Bay bay-specific segment, so the November 27–December 3 report remains the most current bay intel available.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 13, 2026",
@@ -41,15 +41,15 @@
     }
   ],
   "previousDay": {
-    "date": "Saturday, December 12, 2026",
+    "date": "Sunday, December 13, 2026",
     "wind": {
       "dir": "ESE",
-      "speed": 5
+      "speed": 15
     },
-    "high": 60,
-    "stormChance": 24,
-    "tide": "High tide ~n/a · Low tide ~4:58 AM · Sunrise 6:32 AM",
-    "waterTemp": 68
+    "high": 67,
+    "stormChance": 98,
+    "tide": "High tide ~6:02 PM · Low tide ~5:17 AM · Sunrise 6:32 AM",
+    "waterTemp": 67
   },
   "openMeteo": [
     {
@@ -84,14 +84,14 @@
       "label": "Today",
       "high": 67,
       "low": null,
-      "wind": "ESE 10 to 15 mph",
-      "windSpeed": 15,
-      "windDir": "ESE",
-      "storms": 98,
-      "headline": "Rain Showers",
-      "fishingScore": 4.6,
-      "aiCall": "Rain showers. Mostly cloudy. High near 67, with temperatures falling to around 64 in the afternoon. East southeast wind 10 to 15 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-      "emoji": "🌧️",
+      "wind": "E 20 mph",
+      "windSpeed": 20,
+      "windDir": "E",
+      "storms": 44,
+      "headline": "Chance Showers And Thunderstorms",
+      "fishingScore": 5.2,
+      "aiCall": "A chance of showers and thunderstorms. Cloudy. High near 67, with temperatures falling to around 64 in the afternoon. East wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 40%. New rainfall amounts between a quarter and half of an inch possible.",
+      "emoji": "⛈️",
       "tideEvents": [
         {
           "type": "H",
@@ -110,14 +110,14 @@
       "label": "Tomorrow",
       "high": 70,
       "low": null,
-      "wind": "SW 5 to 15 mph",
+      "wind": "SSW 10 to 15 mph",
       "windSpeed": 15,
-      "windDir": "SW",
-      "storms": 90,
-      "headline": "Rain Showers",
-      "fishingScore": 4.9,
-      "aiCall": "Rain showers before noon, then showers and thunderstorms. Mostly cloudy. High near 70, with temperatures falling to around 65 in the afternoon. Southwest wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 90%.",
-      "emoji": "🌧️",
+      "windDir": "SSW",
+      "storms": 74,
+      "headline": "Showers And Thunderstorms Likely",
+      "fishingScore": 5,
+      "aiCall": "Showers and thunderstorms likely. Cloudy. High near 70, with temperatures falling to around 66 in the afternoon. South southwest wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between three quarters and one inch possible.",
+      "emoji": "⛈️",
       "tideEvents": [
         {
           "type": "H",
@@ -139,10 +139,10 @@
       "wind": "NW 10 to 15 mph",
       "windSpeed": 15,
       "windDir": "NW",
-      "storms": 1,
+      "storms": 0,
       "headline": "Mostly Sunny",
       "fishingScore": 8.5,
-      "aiCall": "Mostly sunny, with a high near 52.",
+      "aiCall": "Mostly sunny, with a high near 52. Northwest wind 10 to 15 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -158,7 +158,7 @@
     }
   ],
   "dateISO": "2026-12-13",
-  "waterTemp": 67,
+  "waterTemp": 68,
   "pressure": {
     "hpa": 1020.1,
     "inHg": 30.12,
@@ -184,8 +184,8 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": false,
-      "reportCount": 4,
-      "lastReported": "2026-12-12"
+      "reportCount": 3,
+      "lastReported": "2026-07-28"
     },
     {
       "key": "black_drum",
@@ -198,8 +198,8 @@
       "key": "sheepshead",
       "label": "Sheepshead",
       "current": false,
-      "reportCount": 2,
-      "lastReported": "2026-12-12"
+      "reportCount": 1,
+      "lastReported": "2026-07-01"
     }
   ],
   "solunar": {
