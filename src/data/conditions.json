@@ -1,122 +1,96 @@
 {
-  "date": "Sunday, December 13, 2026",
+  "date": "Monday, December 14, 2026",
   "wind": {
-    "speed": 20,
-    "dir": "E",
-    "description": "E 20 mph"
+    "speed": 10,
+    "dir": "S",
+    "description": "S 5 to 10 mph"
   },
-  "weather": "Chance Showers And Thunderstorms · High 67°F",
-  "tide": "High tide ~6:02 PM · Low tide ~5:17 AM · Sunrise 6:32 AM",
+  "weather": "Showers And Thunderstorms · High 70°F",
+  "tide": "High tide ~6:28 PM · Low tide ~5:23 AM · Sunrise 6:33 AM",
   "tideEvents": [
     {
       "type": "H",
-      "time": "6:02 PM"
+      "time": "6:28 PM"
     },
     {
       "type": "L",
-      "time": "5:17 AM"
+      "time": "5:23 AM"
     }
   ],
-  "sunrise": "6:32 AM",
-  "sunset": "4:44 PM",
-  "stormWindow": "after 10AM",
-  "stormChance": 44,
-  "moonPhase": "Waxing Crescent (~27% illuminated) — moderate tidal push",
+  "sunrise": "6:33 AM",
+  "sunset": "4:45 PM",
+  "stormWindow": "before 7AM",
+  "stormChance": 93,
+  "moonPhase": "First Quarter (~37% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "12/13/2026, 5:43:29 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
-  "localBiteReport": "The most recent directly readable Choctawhatchee Bay inshore report (week of November 27–December 3, 2026, roughly two weeks old) comes from Capt. Blake Nelson of Last Cast Charters via Great Days Outdoors. Blake describes a split late-fall pattern: redfish, speckled trout, black drum, and pompano are stacking around deeper docks — particularly those sitting in 7–10 feet — and in the protected bayous surrounding the bay (Joe's Bayou, Indian Bayou, Rocky Bayou, Boggy Bayou, and others). Simultaneously, redfish are still willing to feed on extremely shallow flats when tides allow access, with NOAA real-time water-level data being Blake's preferred tool for finding fishable flats in winter. Water temperature at this location as of today is 67°F. The December 4–10 report from the same outlet covered surf pompano and offshore conditions but did not include a fresh Choctawhatchee Bay bay-specific segment, so the November 27–December 3 report remains the most current bay intel available.",
-  "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
-  "localBiteUpdated": "December 13, 2026",
+  "lastUpdated": "12/14/2026, 2:25:57 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "localBiteReport": "The most current available report (December 11–17, 2026, published this week) from Great Days Outdoors covers Destin and the Choctawhatchee Bay area directly. Flounder are actively transitioning from the Destin jetties and surrounding inshore waters toward nearshore wrecks and reefs, and a local Destin captain recently caught flounder around the jetties before shifting to sheepshead in the same trip. Sheepshead fishing around Destin is building into a strong bite at bridge pilings and structure, consistent with the peak winter pattern for this species. Speckled trout are being targeted with drop-shot rigs and live shrimp as water temperatures cool, with fish retreating to deeper bayous and channel edges. The prior week's report (November 27–December 3) also noted redfish continuing to feed in and around protected bayous — including Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou — as well as productive action on black drum and pompano around the Destin jetty and harbor. Water temperature at this location today is 68°F. Note: the most granular Choctawhatchee Bay-specific inshore content available this week does not include a dedicated redfish or black drum report for the bay interior; conditions described above reflect the Destin jetties/pass area and adjacent bay.",
+  "localBiteSource": "Great Days Outdoors – Northwest Florida Fishing Report (Dec 11–17, 2026 and Nov 27–Dec 3, 2026 editions) · Auto-refreshed via Claude API",
+  "localBiteUpdated": "December 14, 2026",
   "localBiteEvidence": [
+    {
+      "title": "Northwest Florida Fishing Report for December 11 – 17, 2026",
+      "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-december-11-17-2026/",
+      "reportDate": "2026-12-11"
+    },
     {
       "title": "Northwest Florida Fishing Report for November 27 – December 3, 2026",
       "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-november-27-december-3-2026/",
       "reportDate": "2026-11-27"
-    },
-    {
-      "title": "Northwest Florida Fishing Report for December 4 – 10, 2026",
-      "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-december-4-10-2026/",
-      "reportDate": "2026-12-04"
     }
   ],
   "previousDay": {
     "date": "Sunday, December 13, 2026",
     "wind": {
-      "dir": "ESE",
-      "speed": 15
+      "dir": "E",
+      "speed": 20
     },
     "high": 67,
-    "stormChance": 98,
+    "stormChance": 44,
     "tide": "High tide ~6:02 PM · Low tide ~5:17 AM · Sunrise 6:32 AM",
-    "waterTemp": 67
+    "waterTemp": 68
   },
   "openMeteo": [
     {
-      "high": 66,
-      "low": 53,
-      "stormChance": 90,
+      "high": 72,
+      "low": 63,
+      "stormChance": 73,
       "windSpeed": 16,
-      "windDir": "E",
-      "summary": "Heavy rain"
-    },
-    {
-      "high": 66,
-      "low": 62,
-      "stormChance": 86,
-      "windSpeed": 12,
       "windDir": "S",
-      "summary": "Rain"
+      "summary": "Light rain"
     },
     {
       "high": 63,
-      "low": 41,
-      "stormChance": 57,
-      "windSpeed": 12,
+      "low": 40,
+      "stormChance": 18,
+      "windSpeed": 13,
       "windDir": "NW",
-      "summary": "Light drizzle"
+      "summary": "Overcast"
+    },
+    {
+      "high": 56,
+      "low": 37,
+      "stormChance": 0,
+      "windSpeed": 5,
+      "windDir": "N",
+      "summary": "Clear"
     }
   ],
   "forecast": [
     {
-      "day": "Sun, Dec 13",
-      "dateISO": "2026-12-13",
-      "label": "Today",
-      "high": 67,
-      "low": null,
-      "wind": "E 20 mph",
-      "windSpeed": 20,
-      "windDir": "E",
-      "storms": 44,
-      "headline": "Chance Showers And Thunderstorms",
-      "fishingScore": 5.2,
-      "aiCall": "A chance of showers and thunderstorms. Cloudy. High near 67, with temperatures falling to around 64 in the afternoon. East wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 40%. New rainfall amounts between a quarter and half of an inch possible.",
-      "emoji": "⛈️",
-      "tideEvents": [
-        {
-          "type": "H",
-          "time": "6:02 PM"
-        },
-        {
-          "type": "L",
-          "time": "5:17 AM"
-        }
-      ],
-      "moonPhase": "Waxing Crescent (~27% illuminated) — moderate tidal push"
-    },
-    {
       "day": "Mon, Dec 14",
       "dateISO": "2026-12-14",
-      "label": "Tomorrow",
+      "label": "Today",
       "high": 70,
       "low": null,
-      "wind": "SSW 10 to 15 mph",
-      "windSpeed": 15,
-      "windDir": "SSW",
-      "storms": 74,
-      "headline": "Showers And Thunderstorms Likely",
-      "fishingScore": 5,
-      "aiCall": "Showers and thunderstorms likely. Cloudy. High near 70, with temperatures falling to around 66 in the afternoon. South southwest wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between three quarters and one inch possible.",
+      "wind": "S 5 to 10 mph",
+      "windSpeed": 10,
+      "windDir": "S",
+      "storms": 93,
+      "headline": "Showers And Thunderstorms",
+      "fishingScore": 4.8,
+      "aiCall": "Showers and thunderstorms likely before 7am, then a chance of showers and thunderstorms between 7am and 9am, then showers and thunderstorms. Mostly cloudy. High near 70, with temperatures falling to around 65 in the afternoon. South wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
       "emoji": "⛈️",
       "tideEvents": [
         {
@@ -133,16 +107,16 @@
     {
       "day": "Tue, Dec 15",
       "dateISO": "2026-12-15",
-      "label": "Tuesday",
+      "label": "Tomorrow",
       "high": 52,
       "low": null,
-      "wind": "NW 10 to 15 mph",
-      "windSpeed": 15,
+      "wind": "NW 5 to 10 mph",
+      "windSpeed": 10,
       "windDir": "NW",
       "storms": 0,
       "headline": "Mostly Sunny",
-      "fishingScore": 8.5,
-      "aiCall": "Mostly sunny, with a high near 52. Northwest wind 10 to 15 mph.",
+      "fishingScore": 9,
+      "aiCall": "Mostly sunny. High near 52, with temperatures falling to around 46 in the afternoon. Northwest wind 5 to 10 mph, with gusts as high as 25 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -155,15 +129,45 @@
         }
       ],
       "moonPhase": "First Quarter (~48% illuminated) — moderate tidal push"
+    },
+    {
+      "day": "Wed, Dec 16",
+      "dateISO": "2026-12-16",
+      "label": "Wednesday",
+      "high": 52,
+      "low": null,
+      "wind": "NNE 0 to 5 mph",
+      "windSpeed": 5,
+      "windDir": "NNE",
+      "storms": 0,
+      "headline": "Sunny",
+      "fishingScore": 9,
+      "aiCall": "Sunny, with a high near 52.",
+      "emoji": "☀️",
+      "tideEvents": [
+        {
+          "type": "H",
+          "time": "6:51 PM"
+        },
+        {
+          "type": "L",
+          "time": "4:56 AM"
+        },
+        {
+          "type": "H",
+          "time": "2:22 PM"
+        }
+      ],
+      "moonPhase": "First Quarter (~59% illuminated) — moderate tidal push"
     }
   ],
-  "dateISO": "2026-12-13",
+  "dateISO": "2026-12-14",
   "waterTemp": 68,
   "pressure": {
-    "hpa": 1020.1,
-    "inHg": 30.12,
+    "hpa": 1005.7,
+    "inHg": 29.7,
     "direction": "falling",
-    "changeHpa3h": -2.9
+    "changeHpa3h": -5.3
   },
   "speciesSignals": [
     {
@@ -171,60 +175,60 @@
       "label": "Speckled trout",
       "current": true,
       "reportCount": 9,
-      "lastReported": "2026-12-13"
+      "lastReported": "2026-12-14"
     },
     {
       "key": "redfish",
       "label": "Redfish",
       "current": true,
       "reportCount": 10,
-      "lastReported": "2026-12-13"
+      "lastReported": "2026-12-14"
     },
     {
       "key": "gulf_flounder",
       "label": "Flounder",
-      "current": false,
-      "reportCount": 3,
-      "lastReported": "2026-07-28"
+      "current": true,
+      "reportCount": 4,
+      "lastReported": "2026-12-14"
     },
     {
       "key": "black_drum",
       "label": "Black drum",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-12-13"
+      "lastReported": "2026-12-14"
     },
     {
       "key": "sheepshead",
       "label": "Sheepshead",
-      "current": false,
-      "reportCount": 1,
-      "lastReported": "2026-07-01"
+      "current": true,
+      "reportCount": 2,
+      "lastReported": "2026-12-14"
     }
   ],
   "solunar": {
     "majors": [
       {
         "type": "underfoot",
-        "peak": "3:00 AM",
-        "window": "2:00 AM–4:00 AM"
+        "peak": "3:45 AM",
+        "window": "2:45 AM–4:45 AM"
       },
       {
         "type": "overhead",
-        "peak": "3:25 PM",
-        "window": "2:25 PM–4:25 PM"
+        "peak": "4:10 PM",
+        "window": "3:10 PM–5:10 PM"
       }
     ],
     "minors": [
       {
         "type": "moonrise",
-        "peak": "10:00 AM",
-        "window": "9:30 AM–10:30 AM"
+        "peak": "10:35 AM",
+        "window": "10:05 AM–11:05 AM"
       },
       {
         "type": "moonset",
-        "peak": "8:55 PM",
-        "window": "8:25 PM–9:25 PM"
+        "peak": "9:50 PM",
+        "window": "9:20 PM–10:20 PM"
       }
     ]
   }
