@@ -2,11 +2,11 @@
   "date": "Monday, December 14, 2026",
   "wind": {
     "speed": 10,
-    "dir": "S",
-    "description": "S 5 to 10 mph"
+    "dir": "NW",
+    "description": "NW 5 to 10 mph"
   },
-  "weather": "Showers And Thunderstorms · High 70°F",
-  "tide": "High tide ~6:28 PM · Low tide ~5:23 AM · Sunrise 6:33 AM",
+  "weather": "Partly Sunny · High 52°F",
+  "tide": "High tide ~6:28 PM · Low tide ~5:23 AM · Sunrise 6:34 AM",
   "tideEvents": [
     {
       "type": "H",
@@ -17,14 +17,14 @@
       "time": "5:23 AM"
     }
   ],
-  "sunrise": "6:33 AM",
+  "sunrise": "6:34 AM",
   "sunset": "4:45 PM",
   "stormWindow": "before 7AM",
-  "stormChance": 93,
-  "moonPhase": "First Quarter (~37% illuminated) — moderate tidal push",
+  "stormChance": 0,
+  "moonPhase": "First Quarter (~48% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
-  "sky": "Cloudy",
-  "lastUpdated": "12/14/2026, 2:25:57 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "sky": "Bright sun",
+  "lastUpdated": "12/14/2026, 10:58:53 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current available report (December 11–17, 2026, published this week) from Great Days Outdoors covers Destin and the Choctawhatchee Bay area directly. Flounder are actively transitioning from the Destin jetties and surrounding inshore waters toward nearshore wrecks and reefs, and a local Destin captain recently caught flounder around the jetties before shifting to sheepshead in the same trip. Sheepshead fishing around Destin is building into a strong bite at bridge pilings and structure, consistent with the peak winter pattern for this species. Speckled trout are being targeted with drop-shot rigs and live shrimp as water temperatures cool, with fish retreating to deeper bayous and channel edges. The prior week's report (November 27–December 3) also noted redfish continuing to feed in and around protected bayous — including Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou — as well as productive action on black drum and pompano around the Destin jetty and harbor. Water temperature at this location today is 68°F. Note: the most granular Choctawhatchee Bay-specific inshore content available this week does not include a dedicated redfish or black drum report for the bay interior; conditions described above reflect the Destin jetties/pass area and adjacent bay.",
   "localBiteSource": "Great Days Outdoors – Northwest Florida Fishing Report (Dec 11–17, 2026 and Nov 27–Dec 3, 2026 editions) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 14, 2026",
@@ -41,82 +41,56 @@
     }
   ],
   "previousDay": {
-    "date": "Sunday, December 13, 2026",
+    "date": "Monday, December 14, 2026",
     "wind": {
-      "dir": "E",
-      "speed": 20
+      "dir": "S",
+      "speed": 10
     },
-    "high": 67,
-    "stormChance": 44,
-    "tide": "High tide ~6:02 PM · Low tide ~5:17 AM · Sunrise 6:32 AM",
+    "high": 70,
+    "stormChance": 93,
+    "tide": "High tide ~6:28 PM · Low tide ~5:23 AM · Sunrise 6:33 AM",
     "waterTemp": 68
   },
   "openMeteo": [
     {
-      "high": 72,
-      "low": 63,
-      "stormChance": 73,
-      "windSpeed": 16,
+      "high": 71,
+      "low": 64,
+      "stormChance": 85,
+      "windSpeed": 14,
       "windDir": "S",
-      "summary": "Light rain"
+      "summary": "Violent rain showers"
     },
     {
-      "high": 63,
-      "low": 40,
-      "stormChance": 18,
+      "high": 67,
+      "low": 41,
+      "stormChance": 45,
       "windSpeed": 13,
       "windDir": "NW",
       "summary": "Overcast"
     },
     {
-      "high": 56,
-      "low": 37,
+      "high": 52,
+      "low": 36,
       "stormChance": 0,
-      "windSpeed": 5,
-      "windDir": "N",
+      "windSpeed": 8,
+      "windDir": "NE",
       "summary": "Clear"
     }
   ],
   "forecast": [
     {
-      "day": "Mon, Dec 14",
-      "dateISO": "2026-12-14",
-      "label": "Today",
-      "high": 70,
-      "low": null,
-      "wind": "S 5 to 10 mph",
-      "windSpeed": 10,
-      "windDir": "S",
-      "storms": 93,
-      "headline": "Showers And Thunderstorms",
-      "fishingScore": 4.8,
-      "aiCall": "Showers and thunderstorms likely before 7am, then a chance of showers and thunderstorms between 7am and 9am, then showers and thunderstorms. Mostly cloudy. High near 70, with temperatures falling to around 65 in the afternoon. South wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
-      "emoji": "⛈️",
-      "tideEvents": [
-        {
-          "type": "H",
-          "time": "6:28 PM"
-        },
-        {
-          "type": "L",
-          "time": "5:23 AM"
-        }
-      ],
-      "moonPhase": "First Quarter (~37% illuminated) — moderate tidal push"
-    },
-    {
       "day": "Tue, Dec 15",
       "dateISO": "2026-12-15",
-      "label": "Tomorrow",
+      "label": "Today",
       "high": 52,
       "low": null,
       "wind": "NW 5 to 10 mph",
       "windSpeed": 10,
       "windDir": "NW",
       "storms": 0,
-      "headline": "Mostly Sunny",
+      "headline": "Partly Sunny",
       "fishingScore": 9,
-      "aiCall": "Mostly sunny. High near 52, with temperatures falling to around 46 in the afternoon. Northwest wind 5 to 10 mph, with gusts as high as 25 mph.",
+      "aiCall": "Partly sunny. High near 52, with temperatures falling to around 45 in the afternoon. Northwest wind 5 to 10 mph, with gusts as high as 20 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -133,7 +107,7 @@
     {
       "day": "Wed, Dec 16",
       "dateISO": "2026-12-16",
-      "label": "Wednesday",
+      "label": "Tomorrow",
       "high": 52,
       "low": null,
       "wind": "NNE 0 to 5 mph",
@@ -142,7 +116,7 @@
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 52.",
+      "aiCall": "Sunny. High near 52, with temperatures falling to around 47 in the afternoon. North northeast wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -159,15 +133,32 @@
         }
       ],
       "moonPhase": "First Quarter (~59% illuminated) — moderate tidal push"
+    },
+    {
+      "day": "Thu, Dec 17",
+      "dateISO": "2026-12-17",
+      "label": "Thursday",
+      "high": 61,
+      "low": null,
+      "wind": "S 5 to 10 mph",
+      "windSpeed": 10,
+      "windDir": "S",
+      "storms": 15,
+      "headline": "Sunny then Slight Chance Rain Showers",
+      "fishingScore": 8.4,
+      "aiCall": "A slight chance of rain showers after noon. Sunny, with a high near 61. Chance of precipitation is 20%.",
+      "emoji": "🌧️",
+      "tideEvents": [],
+      "moonPhase": "First Quarter (~69% illuminated) — moderate tidal push"
     }
   ],
   "dateISO": "2026-12-14",
   "waterTemp": 68,
   "pressure": {
-    "hpa": 1005.7,
-    "inHg": 29.7,
-    "direction": "falling",
-    "changeHpa3h": -5.3
+    "hpa": 1007.2,
+    "inHg": 29.74,
+    "direction": "steady",
+    "changeHpa3h": 0.4
   },
   "speciesSignals": [
     {
@@ -188,7 +179,7 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": true,
-      "reportCount": 4,
+      "reportCount": 5,
       "lastReported": "2026-12-14"
     },
     {
@@ -202,7 +193,7 @@
       "key": "sheepshead",
       "label": "Sheepshead",
       "current": true,
-      "reportCount": 2,
+      "reportCount": 3,
       "lastReported": "2026-12-14"
     }
   ],
