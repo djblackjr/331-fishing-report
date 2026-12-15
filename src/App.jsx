@@ -1289,8 +1289,19 @@ function BaitPicker() {
 // and it filters today's condition-based recommendations (from lureMatrix)
 // down to just the categories you own, instead of always showing the same
 // fixed list regardless of what you actually have with you.
+// Cold-water note shown above the lure list from December through February.
+// Keyed to the report's date (CONDITIONS.dateISO), same as isClosedSeason, so
+// it follows the data being shown rather than the phone's clock.
+const WINTER_LURE_NOTE = "Winter water: slow down. Trout and reds move into the deeper bayou holes and creek bends and won't chase. A slow-sinking shrimp imitation (D.O.A. Shrimp 3in or Vudu Shrimp, 1/8–1/4 oz) beats a cork now: let it sink, short twitch, count to five, repeat. Gulp! Shrimp still wins in stained water for its scent. Fish the warmest part of the afternoon.";
+
+function isWinterMonth(dateISO) {
+  const m = dateISO ? Number(dateISO.split("-")[1]) : new Date().getMonth() + 1;
+  return m === 12 || m === 1 || m === 2;
+}
+
 function LurePicker({ lureKey, lureList }) {
   const [selected, setSelected] = useState(["none"]);
+  const winter = isWinterMonth(CONDITIONS.dateISO);
 
   function toggle(id) {
     if (id === "none") { setSelected(["none"]); return; }
@@ -1325,6 +1336,12 @@ function LurePicker({ lureKey, lureList }) {
             );
           })}
         </div>
+
+        {winter && (
+          <div style={{ background: "#0d2918", border: "1px solid #4ade8033", borderRadius: 8, padding: "10px 14px", marginBottom: 10, fontSize: 16, color: "#d1f0e0", lineHeight: 1.65 }}>
+            ❄️ {WINTER_LURE_NOTE}
+          </div>
+        )}
 
         {/* Matches */}
         {matches.length > 0 ? matches.map((l, i) => (
