@@ -878,6 +878,27 @@ const LOCATIONS = [
     aiNote: "Buck Bayou is the smallest and least-documented of the three neighboring bayous (with Mack and Hewett) on the barrier-island (30-A) side of Choctawhatchee Bay near Topsail Hill Preserve State Park. Habitat and species mix should track its larger neighbors — marsh grass, some oyster structure, a modest interior — but there's less basis to speak confidently about it, hence the more conservative score and confidence numbers here. Best treated as a bonus stop on a Mack/Hewett Bayou trip rather than a standalone destination.",
     todaysCall: "Fish Buck Bayou as an add-on to a Mack/Hewett Bayou trip rather than the main destination — work the mouth and grass edges on the incoming tide. General wind, storm, and tide guidance for the north-shore bayous applies here too, but treat any species pattern here as a reasonable guess rather than a proven local pattern.",
   },
+  {
+    // Added 2026-12-15 from Danny's own report: reds and trout on the grass
+    // flats, incoming tide, "Fair" overall, reds more reliable than trout.
+    // Lures, wind and access aren't recorded yet. Fill them in from real
+    // trips, never by guessing (see CLAUDE.md).
+    id: "bunker",
+    label: "Bunker Cove",
+    emoji: "🌱",
+    lat: 30.3889939, lng: -86.1052036, // GNIS (Bunker Cove, Walton County); checked against Esri imagery 2026-12-15, in open water at the cove mouth. Same point as the Atlas's JB-CV-001
+    overallScore: 6.0,
+    bestTide: "incoming", // matches this location's own stops[0]/species notes
+    conditions: "Fair",
+    species: [
+      { name: "Redfish", confidence: 85, note: "Grass flats on the incoming tide" },
+      { name: "Speckled Trout", confidence: 70, note: "Grass flats on the incoming tide" },
+    ],
+    stops: [
+      { order: 1, name: "Grass Flats", tide: "Incoming tide", steps: [] },
+    ],
+    aiNote: "Bunker Cove is a marsh-lined cove south of Jolly Bay, near the Choctawhatchee River's South Mouth. Reds and trout work its grass flats on the incoming tide, with reds the more reliable of the two. Lures, wind and access details aren't recorded here yet; log what works in the Trip Log so they can be added.",
+  },
 ];
 
 // ── TRIP LOG ──────────────────────────────────────────────────────────────────
@@ -1482,9 +1503,11 @@ function LocationReport({ loc }) {
                   <div style={{ fontSize: 16, color: "#7ab898" }}>{stop.tide}</div>
                 </div>
               </div>
+              {stop.steps.length > 0 && (
               <ul style={{ margin: 0, padding: "0 0 0 34px", fontSize: 16, color: "#86c7a0", lineHeight: 2.0 }}>
                 {stop.steps.map((s, idx) => <li key={idx}>{typeof s === "function" ? s(C.wind) : s}</li>)}
               </ul>
+              )}
               {i < loc.stops.length - 1 && divider}
             </div>
             );

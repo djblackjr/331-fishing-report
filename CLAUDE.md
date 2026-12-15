@@ -45,5 +45,5 @@ Context for any Claude session working in this repo — local, cloud, or phone. 
 ## Open threads
 
 - All `docks` pins have now been pixel-verified against Esri imagery (Basin/Alaqua 2026-08, Four Mile Creek/Hogtown 2026-11-20). Every one of the 2026-08-13 "estimated by eye" pins had been 60–300 m off, mostly on land — see `docs/atlas.md` "Dock pin audit". Treat any future eyeballed point as wrong until checked.
-- Jolly Bay locations lack species/tide/lure/season data, so they can't become dashboard locations yet. Bunker Cove is a known-good flats spot per Danny.
+- Bunker Cove became a dashboard location 2026-12-15 (`id: "bunker"`, Atlas `JB-CV-001`) from Danny's own report: reds and trout on the grass flats, incoming tide, "Fair" overall, reds more reliable. Its single stop has no tactics, and lures, wind and access are still unknown, so fill those in from real trips only. The other Jolly Bay locations still lack species/tide/lure/season data and can't become dashboard locations yet.
 - No public boat ramp or kayak launch exists on Jolly Bay itself. This was checked by name search, GNIS, satellite imagery, and OSM tags, so don't re-research it. Only Danny's local knowledge or a field visit would change this.
