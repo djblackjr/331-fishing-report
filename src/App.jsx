@@ -942,6 +942,28 @@ const LOCATIONS = [
     ],
     aiNote: "North Grass Flat is a patchy grass flat about 150 m off Jolly Bay's north shoreline; the grass patches show clearly in satellite imagery. It's open to wind from the west around to the southeast, so any wind with a west-of-south component puts chop on it, while the shoreline blocks north and northeast winds. Reds and trout bite best on the incoming tide, with reds the more reliable of the two. Lures and access details aren't recorded here yet; log what works in the Trip Log so they can be added.",
   },
+  {
+    // Added 2026-12-15 from Danny's own report: redfish on the incoming
+    // tide, "Good" overall. Danny picked this point (the west tip of the
+    // long southern marsh island) from an imagery crop; the old Atlas pin
+    // sat ~640 m east in a channel. Wind exposure is the Atlas's aerial
+    // assessment. Lures and access aren't recorded yet. Fill them in from
+    // real trips, never by guessing (see CLAUDE.md).
+    id: "southpoint",
+    label: "South Point",
+    emoji: "🏝️",
+    lat: 30.421667, lng: -86.138382, // Atlas JB-PROP-006; checked against Esri imagery 2026-12-15, in open water ~15 m off the point's west tip
+    overallScore: 7.5,
+    bestTide: "incoming", // matches this location's own stops[0]/species notes
+    conditions: "Good",
+    species: [
+      { name: "Redfish", confidence: 85, note: "Off the point on the incoming tide" },
+    ],
+    stops: [
+      { order: 1, name: "South Point", tide: "Incoming tide", steps: [] },
+    ],
+    aiNote: "South Point is the west tip of the long marsh island on the south side of Jolly Bay. It's open to wind from the west, southwest and south, with only the marsh to the north and northeast for shelter. A broad, pale sandy shoal spreads to its south and southwest in satellite imagery. Reds are the target here, best on the incoming tide. Lures and access details aren't recorded here yet; log what works in the Trip Log so they can be added.",
+  },
 ];
 
 // ── TRIP LOG ──────────────────────────────────────────────────────────────────

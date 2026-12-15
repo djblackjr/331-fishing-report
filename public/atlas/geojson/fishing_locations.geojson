@@ -855,8 +855,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.130531,
-          30.422307
+          -86.138382,
+          30.421667
         ]
       },
       "properties": {
@@ -865,9 +865,16 @@
         "name": "South Point",
         "habitat": "point",
         "habitatLabel": "Point",
-        "species": [],
+        "species": [
+          {
+            "key": "redfish",
+            "label": "Redfish",
+            "confidence": 85,
+            "note": "Off the point on the incoming tide (user-reported 2026-12-15)"
+          }
+        ],
         "depthTypical": null,
-        "bestTide": null,
+        "bestTide": "Incoming tide",
         "bestWind": "Sits at a point tip with open bay to the west/southwest/south; marsh to the north/northeast is the only real shelter.",
         "exposedDirections": [
           "W",
@@ -880,9 +887,9 @@
         "accessType": null,
         "confidence": 66,
         "validationStatus": "visually_reviewed",
-        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/)",
-        "notes": "Evidence: Clearly visible point at the west end of a marsh island with adjacent color transition. | Uncertainty: Bottom type and water depth are unverified. | Wind exposure (aerial assessment, 2026-07-28): point tip with open bay to the west/southwest/south; marsh to the north/northeast is the only real shelter.",
-        "lastUpdated": "2026-07-29",
+        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/); moved 2026-12-15 to the point the user identified (pixel-verified against Esri imagery); species and tide user-reported 2026-12-15",
+        "notes": "Evidence: West tip of the long southern marsh island, with a pale sandy shoal to the south/southwest (Esri imagery, 2026-12-15). The original 2026-07-24 pin sat ~640 m east in a channel between two islands, not on any point; the user identified this point from an imagery crop. | Uncertainty: Bottom type and water depth are unverified. | Wind exposure (aerial assessment, 2026-07-28): point tip with open bay to the west/southwest/south; marsh to the north/northeast is the only real shelter.",
+        "lastUpdated": "2026-12-15 16:03:31",
         "catchCount": 0
       }
     },
