@@ -761,11 +761,24 @@
         "id": 1,
         "region": "jolly_bay",
         "name": "North Grass Flat",
-        "habitat": null,
-        "habitatLabel": null,
-        "species": [],
+        "habitat": "grass_flat",
+        "habitatLabel": "Grass Flat",
+        "species": [
+          {
+            "key": "redfish",
+            "label": "Redfish",
+            "confidence": 85,
+            "note": "On the grass flat on the incoming tide (user-reported 2026-12-15)"
+          },
+          {
+            "key": "speckled_trout",
+            "label": "Speckled Trout",
+            "confidence": 70,
+            "note": "On the grass flat on the incoming tide (user-reported 2026-12-15)"
+          }
+        ],
         "depthTypical": null,
-        "bestTide": null,
+        "bestTide": "Incoming tide",
         "bestWind": "Open bay to the west/southwest — exposed on any wind with real west-of-south component; the shoreline to the north/northeast blocks the rest.",
         "exposedDirections": [
           "W",
@@ -779,9 +792,9 @@
         "accessType": null,
         "confidence": 46,
         "validationStatus": "visually_reviewed",
-        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/)",
+        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/); species and tide user-reported 2026-12-15; coordinate re-checked against Esri imagery 2026-12-15",
         "notes": "Evidence: Aerial tonal transition beside the north shoreline; submerged grass is not resolved. | Uncertainty: Flat edge is visible, but vegetation and depth are unverified. | Wind exposure (aerial assessment, 2026-07-28): open bay to the west/southwest — exposed on any wind with a west-of-south component; shoreline to the north/northeast blocks the rest.",
-        "lastUpdated": "2026-07-29",
+        "lastUpdated": "2026-12-15 15:59:55",
         "catchCount": 0
       }
     },

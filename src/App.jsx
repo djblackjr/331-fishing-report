@@ -920,6 +920,28 @@ const LOCATIONS = [
     ],
     aiNote: "Duck Lake is an enclosed marsh lake just south of Jolly Bay. Satellite imagery shows pale, shallow flats along its northeast edge. Reds and trout bite best on the incoming tide, with reds the more reliable of the two. Lures, wind and access details aren't recorded here yet; log what works in the Trip Log so they can be added.",
   },
+  {
+    // Added 2026-12-15 from Danny's own report: reds and trout on the
+    // incoming tide, "Good" overall, reds more reliable than trout. Wind
+    // exposure is the Atlas's aerial assessment (JB-PROP-001). Lures and
+    // access aren't recorded yet. Fill them in from real trips, never by
+    // guessing (see CLAUDE.md).
+    id: "northgrass",
+    label: "North Grass Flat",
+    emoji: "🍃",
+    lat: 30.428283, lng: -86.128438, // Atlas JB-PROP-001; re-checked against Esri imagery 2026-12-15, in open water on the patchy grass flat ~150 m off Jolly Bay's north shore
+    overallScore: 7.5,
+    bestTide: "incoming", // matches this location's own stops[0]/species notes
+    conditions: "Good",
+    species: [
+      { name: "Redfish", confidence: 85, note: "On the grass flat on the incoming tide" },
+      { name: "Speckled Trout", confidence: 70, note: "On the grass flat on the incoming tide" },
+    ],
+    stops: [
+      { order: 1, name: "North Grass Flat", tide: "Incoming tide", steps: [] },
+    ],
+    aiNote: "North Grass Flat is a patchy grass flat about 150 m off Jolly Bay's north shoreline; the grass patches show clearly in satellite imagery. It's open to wind from the west around to the southeast, so any wind with a west-of-south component puts chop on it, while the shoreline blocks north and northeast winds. Reds and trout bite best on the incoming tide, with reds the more reliable of the two. Lures and access details aren't recorded here yet; log what works in the Trip Log so they can be added.",
+  },
 ];
 
 // ── TRIP LOG ──────────────────────────────────────────────────────────────────
