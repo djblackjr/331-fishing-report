@@ -3,17 +3,11 @@ name: Daily Conditions Refresh
 "on":
   schedule:
     # 08:13 UTC = ~3:13 AM Central. This is the same-day FALLBACK trigger.
-    # The primary trigger is now a Cloudflare Worker Cron Trigger (see
-    # cron-worker/index.js + wrangler.jsonc) firing at 07:00 UTC and calling
-    # this workflow's workflow_dispatch directly — chosen over the previous
-    # external cron-job.org ping specifically because Cloudflare's dashboard
-    # shows real invocation history, unlike cron-job.org, which silently
-    # stopped firing around 2026-10-08 (last workflow_dispatch from it: Oct
-    # 8 02:07 UTC) with nothing anywhere to flag that it had died. This
-    # native schedule kept firing every day throughout that whole gap —
-    # just landing ~4-10h late (12:00-17:48 UTC) rather than at 08:13 —
-    # which is exactly why it's kept as a backstop: if the Worker ever goes
-    # quiet the same way, the day's refresh still happens, just later.
+    # The primary trigger is a Claude Code scheduled task
+    # (331-fishing-report-refresh-backstop, see CLAUDE.md) that checks at
+    # 08:25 UTC and dispatches this workflow if no run has started today.
+    # GitHub's native schedule usually lands 4-10h late, but it has fired
+    # every day, so it stays as a backstop in case the scheduled task stops.
     - cron: '13 8 * * *'
   workflow_dispatch:
     inputs:
