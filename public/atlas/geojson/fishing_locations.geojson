@@ -503,8 +503,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.122828,
-          30.421703
+          -86.122928,
+          30.421811
         ]
       },
       "properties": {
@@ -527,9 +527,9 @@
         "accessType": null,
         "confidence": 63,
         "validationStatus": "visually_reviewed",
-        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/)",
-        "notes": "Evidence: Visible transition where the confined marsh channel opens toward broader bay water. | Uncertainty: Hydrodynamics and usable depth require tide/field review. | Wind exposure (aerial assessment, 2026-07-28): well protected overall, but wind running straight along the channel axis (east or west) can still build some chop. | Correction (2026-07-29): original point (30.421683,-86.123281) sat on the marsh island, not in water. Moved ~45m east into the visible channel confluence, verified against satellite imagery.",
-        "lastUpdated": "2026-07-29",
+        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/); re-checked against Esri imagery 2026-12-15",
+        "notes": "Evidence: Visible transition where the confined marsh channel opens toward broader bay water. | Uncertainty: Hydrodynamics and usable depth require tide/field review. | Wind exposure (aerial assessment, 2026-07-28): well protected overall, but wind running straight along the channel axis (east or west) can still build some chop. | Correction (2026-07-29): original point (30.421683,-86.123281) sat on the marsh island, not in water. Moved ~45m east into the visible channel confluence, verified against satellite imagery. | Correction (2026-12-15): point sat right on the east bank of the confluence; moved ~15 m into mid-channel, verified against fresh Esri imagery.",
+        "lastUpdated": "2026-12-15 16:06:22",
         "catchCount": 0
       }
     },
@@ -604,9 +604,9 @@
         "accessType": null,
         "confidence": 58,
         "validationStatus": "visually_reviewed",
-        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/)",
-        "notes": "Evidence: Distinct dark channel boundary against the adjacent marsh shallows. | Uncertainty: Channel edge is visible; an actual drop-off and depth require chart/sonar confirmation. | Wind exposure (aerial assessment, 2026-07-28): interior marsh channel on all sides — protected from wind chop regardless of direction.",
-        "lastUpdated": "2026-07-29",
+        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/); re-checked against Esri imagery 2026-12-15",
+        "notes": "Evidence: Distinct dark channel boundary against the adjacent marsh shallows. | Uncertainty: Channel edge is visible; an actual drop-off and depth require chart/sonar confirmation. | Wind exposure (aerial assessment, 2026-07-28): interior marsh channel on all sides — protected from wind chop regardless of direction. | Re-checked 2026-12-15 against fresh Esri imagery: in the channel, no change.",
+        "lastUpdated": "2026-12-15 16:06:22",
         "catchCount": 0
       }
     },
@@ -636,9 +636,9 @@
         "accessType": null,
         "confidence": 55,
         "validationStatus": "visually_reviewed",
-        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/)",
-        "notes": "Evidence: Pronounced outside bend is visible in the eastern marsh channel. | Uncertainty: The bend is mapped; greater depth is only a hypothesis until measured. | Wind exposure (aerial assessment, 2026-07-28): deep in the interior marsh channel — protected from wind chop regardless of direction. | Correction (2026-07-29): original point (30.424067,-86.1125) sat on the marsh point at the bend, not in water. Moved into the visible channel, verified against satellite imagery.",
-        "lastUpdated": "2026-07-29",
+        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/); re-checked against Esri imagery 2026-12-15",
+        "notes": "Evidence: Pronounced outside bend is visible in the eastern marsh channel. | Uncertainty: The bend is mapped; greater depth is only a hypothesis until measured. | Wind exposure (aerial assessment, 2026-07-28): deep in the interior marsh channel — protected from wind chop regardless of direction. | Correction (2026-07-29): original point (30.424067,-86.1125) sat on the marsh point at the bend, not in water. Moved into the visible channel, verified against satellite imagery. | Re-checked 2026-12-15 against fresh Esri imagery: in the channel at the bend, no change.",
+        "lastUpdated": "2026-12-15 16:06:22",
         "catchCount": 0
       }
     },
@@ -648,7 +648,7 @@
         "type": "Point",
         "coordinates": [
           -86.118799,
-          30.42881
+          30.42886
         ]
       },
       "properties": {
@@ -661,19 +661,16 @@
         "depthTypical": null,
         "bestTide": null,
         "bestWind": "Tucked at the marsh/bay corner — open water to the south/southwest, the residential shoreline blocks north and east.",
-        "exposedDirections": [
-          "SW",
-          "S"
-        ],
+        "exposedDirections": [],
         "bestSeason": null,
         "bestLures": [],
         "accessNotes": null,
         "accessType": null,
         "confidence": 70,
         "validationStatus": "visually_reviewed",
-        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/)",
-        "notes": "Evidence: Clearly visible narrow marsh drain entering the bay/channel system. | Uncertainty: Flow timing, depth, and navigability remain unverified. | Wind exposure (aerial assessment, 2026-07-28): tucked at the marsh/bay corner — open water to the south/southwest, shoreline blocks north and east. | Correction (2026-07-29): original point (30.428283,-86.118906) sat in solid marsh ~150m from the nearest channel, not in water. Moved into the visible tidal channel, verified against satellite imagery.",
-        "lastUpdated": "2026-07-29",
+        "source": "Aerial image review — Esri World Imagery export, reviewed 2026-07-24 (db/import/2026-07-24-jolly-bay-review/); re-checked against Esri imagery 2026-12-15",
+        "notes": "Evidence: Clearly visible narrow marsh drain entering the bay/channel system. | Uncertainty: Flow timing, depth, and navigability remain unverified. | Wind exposure (aerial assessment, 2026-07-28): tucked at the marsh/bay corner — open water to the south/southwest, shoreline blocks north and east. | Correction (2026-07-29): original point (30.428283,-86.118906) sat in solid marsh ~150m from the nearest channel, not in water. Moved into the visible tidal channel, verified against satellite imagery. | Correction (2026-12-15): the point is in a narrow (~15 m) east-west tidal creek about 250 m east of where it opens into the bay, with marsh on both banks, not at a marsh/bay corner. The S/SW open-water wind exposure above was wrong for this spot; exposure is now none (protected on all sides). Nudged ~5 m off the south bank into mid-creek. Verified against fresh Esri imagery.",
+        "lastUpdated": "2026-12-15 16:06:22",
         "catchCount": 0
       }
     },
