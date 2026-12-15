@@ -692,9 +692,22 @@
         "name": "Duck Lake",
         "habitat": "grass_flat",
         "habitatLabel": "Grass Flat",
-        "species": [],
+        "species": [
+          {
+            "key": "redfish",
+            "label": "Redfish",
+            "confidence": 85,
+            "note": "Best on the incoming tide (user-reported 2026-12-15)"
+          },
+          {
+            "key": "speckled_trout",
+            "label": "Speckled Trout",
+            "confidence": 70,
+            "note": "Best on the incoming tide (user-reported 2026-12-15)"
+          }
+        ],
         "depthTypical": null,
-        "bestTide": null,
+        "bestTide": "Incoming tide",
         "bestWind": null,
         "exposedDirections": [],
         "bestSeason": null,
@@ -703,9 +716,9 @@
         "accessType": null,
         "confidence": 52,
         "validationStatus": "visually_reviewed",
-        "source": "OpenStreetMap (node 369135204, natural=bay), reviewed 2026-07-30; user pointed to this area via a chart crop asking about river-mouth grass flats",
+        "source": "OpenStreetMap (node 369135204, natural=bay), reviewed 2026-07-30; user pointed to this area via a chart crop asking about river-mouth grass flats; species and tide user-reported 2026-12-15",
         "notes": "Evidence: named lake confirmed via OpenStreetMap; coordinate verified in open water against Esri World Imagery — an enclosed marsh lake with visible pale shoal/flat signatures along its northeast margin, consistent with grass-flat habitat. | Uncertainty: submerged grass coverage, exact depth, and species/tactic patterns are not independently verified — no field or aerial fishing-quality confirmation yet, just the visible habitat character.",
-        "lastUpdated": "2026-07-30",
+        "lastUpdated": "2026-12-15 15:57:28",
         "catchCount": 0
       }
     },

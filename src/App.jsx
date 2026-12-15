@@ -899,6 +899,27 @@ const LOCATIONS = [
     ],
     aiNote: "Bunker Cove is a marsh-lined cove south of Jolly Bay, near the Choctawhatchee River's South Mouth. Reds and trout work its grass flats on the incoming tide, with reds the more reliable of the two. Lures, wind and access details aren't recorded here yet; log what works in the Trip Log so they can be added.",
   },
+  {
+    // Added 2026-12-15 from Danny's own report: reds and trout on the
+    // incoming tide, "Fair" overall, reds more reliable than trout. Where
+    // in the lake they bite, lures, wind and access aren't recorded yet.
+    // Fill them in from real trips, never by guessing (see CLAUDE.md).
+    id: "ducklake",
+    label: "Duck Lake",
+    emoji: "🦆",
+    lat: 30.4099205, lng: -86.1185516, // OpenStreetMap (node 369135204); checked against Esri imagery 2026-07-30, in open water. Same point as the Atlas's JB-DL-001
+    overallScore: 6.0,
+    bestTide: "incoming", // matches this location's own stops[0]/species notes
+    conditions: "Fair",
+    species: [
+      { name: "Redfish", confidence: 85, note: "Best on the incoming tide" },
+      { name: "Speckled Trout", confidence: 70, note: "Best on the incoming tide" },
+    ],
+    stops: [
+      { order: 1, name: "Duck Lake", tide: "Incoming tide", steps: [] },
+    ],
+    aiNote: "Duck Lake is an enclosed marsh lake just south of Jolly Bay. Satellite imagery shows pale, shallow flats along its northeast edge. Reds and trout bite best on the incoming tide, with reds the more reliable of the two. Lures, wind and access details aren't recorded here yet; log what works in the Trip Log so they can be added.",
+  },
 ];
 
 // ── TRIP LOG ──────────────────────────────────────────────────────────────────
