@@ -1,38 +1,38 @@
 {
   "type": "FishingIntelligence",
   "region": "choctawhatchee_bay",
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "NW 5 to 10 mph",
-    "windDir": "NW",
-    "tide": "High tide ~6:28 PM · Low tide ~5:23 AM · Sunrise 6:34 AM",
+    "wind": "NE 0 to 5 mph",
+    "windDir": "NE",
+    "tide": "High tide ~6:47 PM · Low tide ~5:14 AM · Sunrise 6:34 AM",
     "tideEvents": [
       {
         "type": "H",
-        "time": "6:28 PM"
+        "time": "6:47 PM"
       },
       {
         "type": "L",
-        "time": "5:23 AM"
+        "time": "5:14 AM"
       }
     ],
-    "waterTemp": 68,
+    "waterTemp": 67,
     "sky": "Bright sun",
     "stormChance": 0,
     "pressure": {
-      "hpa": 1007.2,
-      "inHg": 29.74,
-      "direction": "steady",
-      "changeHpa3h": 0.4
+      "hpa": 1020,
+      "inHg": 30.12,
+      "direction": "rising",
+      "changeHpa3h": 2.3
     }
   },
   "currentReport": {
     "kind": "current_regional_report",
-    "date": "2026-12-14",
-    "displayDate": "December 14, 2026",
-    "summary": "The most current available report (December 11–17, 2026, published this week) from Great Days Outdoors covers Destin and the Choctawhatchee Bay area directly. Flounder are actively transitioning from the Destin jetties and surrounding inshore waters toward nearshore wrecks and reefs, and a local Destin captain recently caught flounder around the jetties before shifting to sheepshead in the same trip. Sheepshead fishing around Destin is building into a strong bite at bridge pilings and structure, consistent with the peak winter pattern for this species. Speckled trout are being targeted with drop-shot rigs and live shrimp as water temperatures cool, with fish retreating to deeper bayous and channel edges. The prior week's report (November 27–December 3) also noted redfish continuing to feed in and around protected bayous — including Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou — as well as productive action on black drum and pompano around the Destin jetty and harbor. Water temperature at this location today is 68°F. Note: the most granular Choctawhatchee Bay-specific inshore content available this week does not include a dedicated redfish or black drum report for the bay interior; conditions described above reflect the Destin jetties/pass area and adjacent bay.",
-    "attribution": "Great Days Outdoors – Northwest Florida Fishing Report (Dec 11–17, 2026 and Nov 27–Dec 3, 2026 editions) · Auto-refreshed via Claude API",
+    "date": "2026-12-15",
+    "displayDate": "December 15, 2026",
+    "summary": "The most current field reports available (Nov 27–Dec 10, covering roughly two weeks ago) paint a solid winter inshore picture for Choctawhatchee Bay with water temps at 67°F. Redfish, speckled trout, black drum, and pompano are concentrated around deeper docks, bridge pilings, and protected bayous — particularly Joe's Bayou, Indian Bayou, Mack Bayou, Rocky Bayou, and Boggy Bayou — as the late-fall/winter transition pushes fish off the open flats. Redfish are pulling double duty: some fish remain on extremely shallow flats (schools of tailing reds in as little as 10 inches of water have been reported), while larger fish are stacked tight to dock pilings and respond well to cut mullet on knocker rigs or Carolina rigs with circle hooks. Near the Destin jetties and harbor, flounder have been showing up around pompano jigs worked near structure, and fishing fiddler crabs and shrimp around the jetties has also produced black drum and permit. Sheepshead are picking up on structure through mid-December, and speckled trout should be a strong winter target from deeper channels, bayou drop-offs, and dock lights into the new year. No Half Hitch (halfhitch.com) report newer than November 16 was accessible at time of publication — that report is approximately one month old.",
+    "attribution": "greatdaysoutdoors.com (Northwest Florida Fishing Report, Capt. Blake Nelson / Last Cast Charters Choctawhatchee Bay inshore sections) · Auto-refreshed via Claude API",
     "sourceIds": [
       "report-aHR0cHM6Ly9ncmVhdG"
     ],
@@ -44,27 +44,27 @@
       "sheepshead"
     ],
     "conditions": {
-      "wind": "NW 5 to 10 mph",
-      "windDir": "NW",
-      "tide": "High tide ~6:28 PM · Low tide ~5:23 AM · Sunrise 6:34 AM",
+      "wind": "NE 0 to 5 mph",
+      "windDir": "NE",
+      "tide": "High tide ~6:47 PM · Low tide ~5:14 AM · Sunrise 6:34 AM",
       "tideEvents": [
         {
           "type": "H",
-          "time": "6:28 PM"
+          "time": "6:47 PM"
         },
         {
           "type": "L",
-          "time": "5:23 AM"
+          "time": "5:14 AM"
         }
       ],
-      "waterTemp": 68,
+      "waterTemp": 67,
       "sky": "Bright sun",
       "stormChance": 0,
       "pressure": {
-        "hpa": 1007.2,
-        "inHg": 29.74,
-        "direction": "steady",
-        "changeHpa3h": 0.4
+        "hpa": 1020,
+        "inHg": 30.12,
+        "direction": "rising",
+        "changeHpa3h": 2.3
       }
     }
   },
@@ -86,9 +86,9 @@
         "sheepshead"
       ],
       "conditions": {
-        "wind": "S 5 to 10 mph",
-        "windDir": "S",
-        "tide": "High tide ~6:28 PM · Low tide ~5:23 AM · Sunrise 6:33 AM",
+        "wind": "NW 5 to 10 mph",
+        "windDir": "NW",
+        "tide": "High tide ~6:28 PM · Low tide ~5:23 AM · Sunrise 6:34 AM",
         "tideEvents": [
           {
             "type": "H",
@@ -100,13 +100,13 @@
           }
         ],
         "waterTemp": 68,
-        "sky": "Cloudy",
-        "stormChance": 93,
+        "sky": "Bright sun",
+        "stormChance": 0,
         "pressure": {
-          "hpa": 1005.7,
-          "inHg": 29.7,
-          "direction": "falling",
-          "changeHpa3h": -5.3
+          "hpa": 1007.2,
+          "inHg": 29.74,
+          "direction": "steady",
+          "changeHpa3h": 0.4
         }
       }
     },
@@ -328,7 +328,7 @@
       "label": "Speckled trout",
       "current": true,
       "reportCount": 9,
-      "lastReported": "2026-12-14",
+      "lastReported": "2026-12-15",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -336,7 +336,7 @@
       "label": "Redfish",
       "current": true,
       "reportCount": 10,
-      "lastReported": "2026-12-14",
+      "lastReported": "2026-12-15",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -344,7 +344,7 @@
       "label": "Flounder",
       "current": true,
       "reportCount": 5,
-      "lastReported": "2026-12-14",
+      "lastReported": "2026-12-15",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -352,7 +352,7 @@
       "label": "Black drum",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-12-14",
+      "lastReported": "2026-12-15",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -360,7 +360,7 @@
       "label": "Sheepshead",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-12-14",
+      "lastReported": "2026-12-15",
       "evidenceLevel": "current_regional_report"
     }
   ],
