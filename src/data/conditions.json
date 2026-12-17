@@ -2,10 +2,10 @@
   "date": "Thursday, December 17, 2026",
   "wind": {
     "speed": 10,
-    "dir": "SSE",
-    "description": "SSE 5 to 10 mph"
+    "dir": "S",
+    "description": "S 5 to 10 mph"
   },
-  "weather": "Slight Chance Rain Showers then Mostly Sunny · High 64°F",
+  "weather": "Sunny · High 64°F",
   "tide": "High tide ~12:14 PM · Low tide ~4:08 AM · Sunrise 6:35 AM",
   "tideEvents": [
     {
@@ -20,11 +20,11 @@
   "sunrise": "6:35 AM",
   "sunset": "4:46 PM",
   "stormWindow": "before 9AM",
-  "stormChance": 18,
+  "stormChance": 5,
   "moonPhase": "First Quarter (~69% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
-  "sky": "Cloudy",
-  "lastUpdated": "12/17/2026, 2:25:50 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "sky": "Bright sun",
+  "lastUpdated": "12/17/2026, 9:01:18 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current on-the-water report for Choctawhatchee Bay is from the week of November 27–December 3 (about two weeks old as of today). Capt. Blake Nelson of Last Cast Charters described a classic late-fall split pattern: redfish, speckled trout, black drum, and pompano stacking up around deeper docks in bayous such as Joe's, Indian, Rocky, and Boggy Bayou, while redfish were also still tailing and feeding on the shallowest flats during low-water windows. Docks sitting in seven to ten feet of water were highlighted as particularly productive, and Blake recommended using real-time NOAA water level data rather than predicted tides to identify which flats were accessible. The December 4–10 Great Days Outdoors report shifted focus to the surf pompano run and offshore conditions, with no new Choctawhatchee Bay inshore contributor that week. Water temperature at this location today is 66°F, consistent with mid-December Panhandle bay conditions and likely pushing fish toward the warmest protected structure available.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 17, 2026",
@@ -41,38 +41,38 @@
     }
   ],
   "previousDay": {
-    "date": "Wednesday, December 16, 2026",
+    "date": "Thursday, December 17, 2026",
     "wind": {
-      "dir": "E",
-      "speed": 5
+      "dir": "SSE",
+      "speed": 10
     },
-    "high": 53,
-    "stormChance": 0,
-    "tide": "High tide ~6:51 PM · Low tide ~4:56 AM · Sunrise 6:34 AM",
+    "high": 64,
+    "stormChance": 18,
+    "tide": "High tide ~12:14 PM · Low tide ~4:08 AM · Sunrise 6:35 AM",
     "waterTemp": 66
   },
   "openMeteo": [
     {
       "high": 63,
-      "low": 37,
-      "stormChance": 7,
-      "windSpeed": 8,
+      "low": 38,
+      "stormChance": 9,
+      "windSpeed": 9,
       "windDir": "E",
-      "summary": "Light drizzle"
-    },
-    {
-      "high": 57,
-      "low": 41,
-      "stormChance": 0,
-      "windSpeed": 6,
-      "windDir": "N",
       "summary": "Overcast"
     },
     {
       "high": 59,
-      "low": 43,
-      "stormChance": 2,
-      "windSpeed": 10,
+      "low": 42,
+      "stormChance": 1,
+      "windSpeed": 7,
+      "windDir": "N",
+      "summary": "Overcast"
+    },
+    {
+      "high": 57,
+      "low": 41,
+      "stormChance": 1,
+      "windSpeed": 9,
       "windDir": "N",
       "summary": "Overcast"
     }
@@ -84,14 +84,14 @@
       "label": "Today",
       "high": 64,
       "low": null,
-      "wind": "SSE 5 to 10 mph",
+      "wind": "S 5 to 10 mph",
       "windSpeed": 10,
-      "windDir": "SSE",
-      "storms": 18,
-      "headline": "Slight Chance Rain Showers then Mostly Sunny",
-      "fishingScore": 8.3,
-      "aiCall": "A slight chance of rain showers between 8am and 9am. Mostly sunny. High near 64, with temperatures falling to around 60 in the afternoon. South southeast wind 5 to 10 mph. Chance of precipitation is 20%.",
-      "emoji": "🌧️",
+      "windDir": "S",
+      "storms": 5,
+      "headline": "Sunny",
+      "fishingScore": 8.8,
+      "aiCall": "Sunny. High near 64, with temperatures falling to around 60 in the afternoon. South wind 5 to 10 mph.",
+      "emoji": "☀️",
       "tideEvents": [
         {
           "type": "L",
@@ -142,7 +142,7 @@
       "storms": 1,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 56.",
+      "aiCall": "Sunny, with a high near 56. North wind 5 to 10 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -160,10 +160,10 @@
   "dateISO": "2026-12-17",
   "waterTemp": 66,
   "pressure": {
-    "hpa": 1024.8,
-    "inHg": 30.26,
-    "direction": "falling",
-    "changeHpa3h": -0.5
+    "hpa": 1024.9,
+    "inHg": 30.27,
+    "direction": "rising",
+    "changeHpa3h": 0.5
   },
   "speciesSignals": [
     {
@@ -184,8 +184,8 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": false,
-      "reportCount": 4,
-      "lastReported": "2026-12-16"
+      "reportCount": 3,
+      "lastReported": "2026-07-28"
     },
     {
       "key": "black_drum",
@@ -198,8 +198,8 @@
       "key": "sheepshead",
       "label": "Sheepshead",
       "current": false,
-      "reportCount": 2,
-      "lastReported": "2026-12-16"
+      "reportCount": 1,
+      "lastReported": "2026-07-01"
     }
   ],
   "solunar": {
