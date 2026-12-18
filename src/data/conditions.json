@@ -24,7 +24,7 @@
   "moonPhase": "Waxing Gibbous (~78% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "12/18/2026, 2:26:14 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/18/2026, 8:57:12 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current available report from this area (Great Days Outdoors, week of Dec 11–17, 2026) describes a developing winter sheepshead bite around Destin-area bridges, jetties, and harbors, with flounder actively migrating from the inshore passes and jetties toward nearshore structure — a pattern worth watching for bay anglers near East Pass. Speckled trout fishing is productive with water temperatures cooling, with drop-shot rigs and slower presentations increasingly effective. The prior week's report (Nov 27–Dec 3), sourced from Capt. Blake Nelson of Last Cast Charters fishing Choctawhatchee Bay directly, confirmed redfish were still feeding on extremely shallow flats alongside deeper bayous such as Joe's, Indian, Rocky, and Boggy Bayou where redfish, black drum, and speckled trout were concentrating around dock structure. Water temperature at this location is currently 66°F, which is consistent with the late-fall/early-winter cooldown driving fish toward deeper, more protected water.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (Joe Baya, Dec 11, 2026 and Nov 27, 2026 issues), featuring Capt. Blake Nelson of Last Cast Charters for Choctawhatchee Bay inshore · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 18, 2026",
@@ -41,14 +41,14 @@
     }
   ],
   "previousDay": {
-    "date": "Thursday, December 17, 2026",
+    "date": "Friday, December 18, 2026",
     "wind": {
-      "dir": "S",
-      "speed": 10
+      "dir": "NNE",
+      "speed": 5
     },
-    "high": 64,
-    "stormChance": 5,
-    "tide": "High tide ~12:14 PM · Low tide ~4:08 AM · Sunrise 6:35 AM",
+    "high": 63,
+    "stormChance": 0,
+    "tide": "High tide ~12:07 PM · Low tide ~10:11 PM · Sunrise 6:35 AM",
     "waterTemp": 66
   },
   "openMeteo": [
@@ -56,21 +56,21 @@
       "high": 62,
       "low": 46,
       "stormChance": 0,
-      "windSpeed": 8,
+      "windSpeed": 6,
       "windDir": "NE",
       "summary": "Fog"
     },
     {
-      "high": 51,
-      "low": 39,
+      "high": 52,
+      "low": 38,
       "stormChance": 0,
-      "windSpeed": 13,
+      "windSpeed": 12,
       "windDir": "N",
       "summary": "Overcast"
     },
     {
-      "high": 57,
-      "low": 41,
+      "high": 59,
+      "low": 35,
       "stormChance": 0,
       "windSpeed": 5,
       "windDir": "NE",
@@ -142,7 +142,7 @@
       "storms": 0,
       "headline": "Partly Sunny",
       "fishingScore": 9,
-      "aiCall": "Partly sunny, with a high near 57.",
+      "aiCall": "Partly sunny, with a high near 57. East wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -158,12 +158,12 @@
     }
   ],
   "dateISO": "2026-12-18",
-  "waterTemp": 66,
+  "waterTemp": 65,
   "pressure": {
-    "hpa": 1020.3,
-    "inHg": 30.13,
-    "direction": "falling",
-    "changeHpa3h": -1
+    "hpa": 1021,
+    "inHg": 30.15,
+    "direction": "rising",
+    "changeHpa3h": 1.4
   },
   "speciesSignals": [
     {
@@ -184,7 +184,7 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": true,
-      "reportCount": 4,
+      "reportCount": 5,
       "lastReported": "2026-12-18"
     },
     {
@@ -198,7 +198,7 @@
       "key": "sheepshead",
       "label": "Sheepshead",
       "current": true,
-      "reportCount": 2,
+      "reportCount": 3,
       "lastReported": "2026-12-18"
     }
   ],
