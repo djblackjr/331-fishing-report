@@ -5,7 +5,7 @@
     "dir": "E",
     "description": "E 0 to 5 mph"
   },
-  "weather": "Widespread Frost then Mostly Cloudy · High 56°F",
+  "weather": "Mostly Cloudy · High 56°F",
   "tide": "High tide ~12:59 PM · Low tide ~11:11 PM · Sunrise 6:36 AM",
   "tideEvents": [
     {
@@ -24,7 +24,7 @@
   "moonPhase": "Waxing Gibbous (~93% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "12/20/2026, 2:26:04 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/20/2026, 8:25:14 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "Reports from late November through early December indicate Choctawhatchee Bay is in a classic late-fall/early-winter pattern. Redfish, speckled trout, black drum, and sheepshead are the primary targets, with fish pulling away from open flats and concentrating around deeper docks, bridge structures, and protected bayous such as Rocky, Boggy, and Indian Bayou. Speckled trout are stacking in the deeper creeks and river systems feeding the north and east end of the bay, responding well to live shrimp and soft plastics. Redfish remain catchable on shallow flats on extreme low tides as well as tight to dock pilings in deeper water, where heavier tackle and circle hooks are recommended. Sheepshead are picking up around bridge pilings and jetties on fiddler crabs and live shrimp. The most recent reports drawn on here are approximately 2.5–3 weeks old (late November/early December); no current week reports with readable content were available at time of search. Water temp at this location: 65°F.",
   "localBiteSource": "greatdaysoutdoors.com (NW Florida Fishing Report Nov 27–Dec 3, 2026); destinfloridaboatcharters.com (December 2026 Destin Fishing Report) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 20, 2026",
@@ -41,38 +41,38 @@
     }
   ],
   "previousDay": {
-    "date": "Saturday, December 19, 2026",
+    "date": "Sunday, December 20, 2026",
     "wind": {
-      "dir": "N",
-      "speed": 10
+      "dir": "E",
+      "speed": 5
     },
-    "high": 57,
+    "high": 56,
     "stormChance": 0,
-    "tide": "High tide ~12:25 PM · Low tide ~10:27 PM · Sunrise 6:36 AM",
+    "tide": "High tide ~12:59 PM · Low tide ~11:11 PM · Sunrise 6:36 AM",
     "waterTemp": 65
   },
   "openMeteo": [
     {
-      "high": 55,
-      "low": 35,
-      "stormChance": 1,
-      "windSpeed": 7,
-      "windDir": "NE",
-      "summary": "Overcast"
-    },
-    {
-      "high": 64,
-      "low": 42,
+      "high": 56,
+      "low": 37,
       "stormChance": 1,
       "windSpeed": 5,
       "windDir": "E",
       "summary": "Overcast"
     },
     {
-      "high": 67,
-      "low": 52,
+      "high": 63,
+      "low": 42,
+      "stormChance": 1,
+      "windSpeed": 6,
+      "windDir": "E",
+      "summary": "Overcast"
+    },
+    {
+      "high": 65,
+      "low": 48,
       "stormChance": 94,
-      "windSpeed": 15,
+      "windSpeed": 14,
       "windDir": "E",
       "summary": "Heavy drizzle"
     }
@@ -88,9 +88,9 @@
       "windSpeed": 5,
       "windDir": "E",
       "storms": 0,
-      "headline": "Widespread Frost then Mostly Cloudy",
+      "headline": "Mostly Cloudy",
       "fishingScore": 9,
-      "aiCall": "Widespread frost before 8am. Mostly cloudy. High near 56, with temperatures falling to around 51 in the afternoon. East wind 0 to 5 mph.",
+      "aiCall": "Mostly cloudy. High near 56, with temperatures falling to around 51 in the afternoon. East wind 0 to 5 mph.",
       "emoji": "⛅",
       "tideEvents": [
         {
@@ -142,7 +142,7 @@
       "storms": 87,
       "headline": "Rain Showers",
       "fishingScore": 5,
-      "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. Chance of precipitation is 90%.",
+      "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. East southeast wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 90%.",
       "emoji": "🌧️",
       "tideEvents": [
         {
@@ -160,10 +160,10 @@
   "dateISO": "2026-12-20",
   "waterTemp": 65,
   "pressure": {
-    "hpa": 1020.6,
-    "inHg": 30.14,
-    "direction": "falling",
-    "changeHpa3h": -0.5
+    "hpa": 1023,
+    "inHg": 30.21,
+    "direction": "rising",
+    "changeHpa3h": 1.4
   },
   "speciesSignals": [
     {
@@ -184,8 +184,8 @@
       "key": "gulf_flounder",
       "label": "Flounder",
       "current": false,
-      "reportCount": 4,
-      "lastReported": "2026-12-19"
+      "reportCount": 3,
+      "lastReported": "2026-07-28"
     },
     {
       "key": "black_drum",
