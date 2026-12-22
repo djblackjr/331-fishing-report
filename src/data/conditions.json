@@ -3,7 +3,7 @@
   "wind": {
     "speed": 15,
     "dir": "ESE",
-    "description": "ESE 5 to 15 mph"
+    "description": "ESE 10 to 15 mph"
   },
   "weather": "Showers And Thunderstorms · High 68°F",
   "tide": "High tide ~2:43 PM · Low tide ~1:16 AM · Sunrise 6:37 AM",
@@ -24,7 +24,7 @@
   "moonPhase": "Full Moon (~100% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "12/22/2026, 2:25:58 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/22/2026, 9:49:04 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "Reports from mid-December 2026 indicate a classic late-fall/early-winter pattern across Choctawhatchee Bay. Speckled trout are gradually vacating the grass flats and moving into deeper bayous, canals, and creek mouths as water temperatures drop, with drop-shot rigs and soft plastics on light jigheads working well in those deeper zones. Sheepshead are building around bridges, dock pilings, and jetty structure — including around the Destin Bridge and East Pass — and are responding well to live shrimp and fiddler crabs; local guides describe the bite as already producing solid fish. Redfish remain active, with slot-sized fish holding in protected bayous such as Joe's, Indian, Mack, and Boggy Bayou, as well as around bridge structure on the bay. Flounder are in the middle of their December migration, and while inshore numbers are tapering into the off-season, they're still catchable around passes and bottom transitions. Black drum and sheepshead round out the typical winter bay mix. The most recent dedicated Choctawhatchee Bay-specific report (Great Days Outdoors, week of Dec 11–17) is about 11 days old as of today; conditions described are consistent with mid-December and likely still representative.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com); destinfloridaboatcharters.com December 2026 report · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 22, 2026",
@@ -46,40 +46,40 @@
     }
   ],
   "previousDay": {
-    "date": "Monday, December 21, 2026",
+    "date": "Tuesday, December 22, 2026",
     "wind": {
-      "dir": "E",
-      "speed": 5
+      "dir": "ESE",
+      "speed": 15
     },
-    "high": 65,
-    "stormChance": 0,
-    "tide": "High tide ~1:47 PM · Low tide ~12:10 AM · Sunrise 6:37 AM · Sunrise 6:37 AM",
-    "waterTemp": 65
+    "high": 68,
+    "stormChance": 77,
+    "tide": "High tide ~2:43 PM · Low tide ~1:16 AM · Sunrise 6:37 AM",
+    "waterTemp": 64
   },
   "openMeteo": [
     {
-      "high": 66,
-      "low": 44,
-      "stormChance": 76,
-      "windSpeed": 15,
+      "high": 68,
+      "low": 45,
+      "stormChance": 57,
+      "windSpeed": 13,
       "windDir": "E",
-      "summary": "Rain"
+      "summary": "Light drizzle"
     },
     {
-      "high": 74,
+      "high": 75,
       "low": 61,
-      "stormChance": 100,
-      "windSpeed": 24,
+      "stormChance": 93,
+      "windSpeed": 20,
       "windDir": "S",
-      "summary": "Violent rain showers"
+      "summary": "Heavy rain"
     },
     {
-      "high": 62,
+      "high": 61,
       "low": 37,
-      "stormChance": 87,
+      "stormChance": 93,
       "windSpeed": 12,
       "windDir": "NW",
-      "summary": "Drizzle"
+      "summary": "Light rain"
     }
   ],
   "forecast": [
@@ -89,13 +89,13 @@
       "label": "Today",
       "high": 68,
       "low": null,
-      "wind": "ESE 5 to 15 mph",
+      "wind": "ESE 10 to 15 mph",
       "windSpeed": 15,
       "windDir": "ESE",
       "storms": 77,
       "headline": "Showers And Thunderstorms",
       "fishingScore": 4.9,
-      "aiCall": "A chance of rain showers between 10am and noon, then showers and thunderstorms. Partly sunny. High near 68, with temperatures falling to around 64 in the afternoon. East southeast wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
+      "aiCall": "A chance of rain showers between 10am and noon, then showers and thunderstorms. Mostly cloudy. High near 68, with temperatures falling to around 64 in the afternoon. East southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
       "emoji": "⛈️",
       "tideEvents": [
         {
@@ -121,7 +121,7 @@
       "storms": 100,
       "headline": "Showers And Thunderstorms",
       "fishingScore": 3,
-      "aiCall": "Showers and thunderstorms before 11am, then a chance of showers and thunderstorms between 11am and noon, then showers and thunderstorms. Some of the storms could be severe. Mostly cloudy, with a high near 72. South southwest wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%.",
+      "aiCall": "Showers and thunderstorms before 11am, then a chance of showers and thunderstorms between 11am and noon, then showers and thunderstorms. Some of the storms could be severe. Mostly cloudy, with a high near 72. South southwest wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
       "emoji": "⛈️",
       "tideEvents": [
         {
@@ -147,7 +147,7 @@
       "storms": 66,
       "headline": "Rain Showers Likely",
       "fishingScore": 6.4,
-      "aiCall": "Rain showers likely. Mostly cloudy, with a high near 52. Chance of precipitation is 70%.",
+      "aiCall": "Rain showers likely. Mostly cloudy, with a high near 52. Northwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 70%.",
       "emoji": "🌧️",
       "tideEvents": [
         {
@@ -163,12 +163,12 @@
     }
   ],
   "dateISO": "2026-12-22",
-  "waterTemp": 64,
+  "waterTemp": 65,
   "pressure": {
-    "hpa": 1017.5,
-    "inHg": 30.05,
-    "direction": "falling",
-    "changeHpa3h": -1.6
+    "hpa": 1016.9,
+    "inHg": 30.03,
+    "direction": "steady",
+    "changeHpa3h": -0.1
   },
   "speciesSignals": [
     {
