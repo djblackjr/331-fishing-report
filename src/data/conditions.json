@@ -2,8 +2,8 @@
   "date": "Wednesday, December 23, 2026",
   "wind": {
     "speed": 20,
-    "dir": "S",
-    "description": "S 10 to 20 mph"
+    "dir": "SSW",
+    "description": "SSW 10 to 20 mph"
   },
   "weather": "Showers And Thunderstorms · High 74°F",
   "tide": "High tide ~3:43 PM · Low tide ~2:22 AM · Sunrise 6:38 AM",
@@ -24,7 +24,7 @@
   "moonPhase": "Full Moon (~100% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
   "sky": "Cloudy",
-  "lastUpdated": "12/23/2026, 2:26:00 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/23/2026, 9:44:50 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most recent reports covering Choctawhatchee Bay and the Destin/Freeport area are from the week of December 11, 2026 (about 12 days ago), and the November 27–December 3 week before that. Flounder have been migrating from the passes and jetties toward nearshore structure, with the December 1 season reopener putting them back on anglers' radar; this is considered a prime window for them around the East Pass jetties and bayou mouths. Sheepshead are building up around bridges, jetties, and harbors — the winter bite has been getting started around Destin and is expected to strengthen. Speckled trout are responding to the cooling water by moving into deeper grass edges, bayou heads, and protected channels, with drop-shot rigs on soft plastics working well. Redfish remain active on the shallow flats of the northern bay and in the river systems on the east end, while also showing up around deeper docks and protected bayous such as Joe's, Indian, Boggy, and Rocky Bayou. Water temperature at this station is 65°F.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 23, 2026",
@@ -41,39 +41,39 @@
     }
   ],
   "previousDay": {
-    "date": "Tuesday, December 22, 2026",
+    "date": "Wednesday, December 23, 2026",
     "wind": {
-      "dir": "ESE",
-      "speed": 15
+      "dir": "S",
+      "speed": 20
     },
-    "high": 68,
-    "stormChance": 77,
-    "tide": "High tide ~2:43 PM · Low tide ~1:16 AM · Sunrise 6:37 AM",
+    "high": 74,
+    "stormChance": 95,
+    "tide": "High tide ~3:43 PM · Low tide ~2:22 AM · Sunrise 6:38 AM",
     "waterTemp": 65
   },
   "openMeteo": [
     {
-      "high": 75,
+      "high": 74,
       "low": 62,
-      "stormChance": 77,
-      "windSpeed": 22,
-      "windDir": "S",
-      "summary": "Rain showers"
+      "stormChance": 83,
+      "windSpeed": 25,
+      "windDir": "SW",
+      "summary": "Violent rain showers"
     },
     {
       "high": 62,
-      "low": 36,
-      "stormChance": 75,
+      "low": 37,
+      "stormChance": 44,
       "windSpeed": 13,
       "windDir": "NW",
-      "summary": "Heavy drizzle"
+      "summary": "Light drizzle"
     },
     {
       "high": 53,
       "low": 32,
       "stormChance": 1,
       "windSpeed": 6,
-      "windDir": "N",
+      "windDir": "NW",
       "summary": "Clear"
     }
   ],
@@ -84,13 +84,13 @@
       "label": "Today",
       "high": 74,
       "low": null,
-      "wind": "S 10 to 20 mph",
+      "wind": "SSW 10 to 20 mph",
       "windSpeed": 20,
-      "windDir": "S",
+      "windDir": "SSW",
       "storms": 95,
       "headline": "Showers And Thunderstorms",
       "fishingScore": 3.2,
-      "aiCall": "Showers and thunderstorms before 2pm, then showers and thunderstorms likely between 2pm and 3pm, then showers and thunderstorms. Some of the storms could be severe. Mostly cloudy. High near 74, with temperatures falling to around 70 in the afternoon. South wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+      "aiCall": "Showers and thunderstorms before 2pm, then showers and thunderstorms likely between 2pm and 3pm, then showers and thunderstorms. Some of the storms could be severe. Mostly cloudy. High near 74, with temperatures falling to around 70 in the afternoon. South southwest wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
       "emoji": "⛈️",
       "tideEvents": [
         {
@@ -116,7 +116,7 @@
       "storms": 80,
       "headline": "Rain Showers",
       "fishingScore": 5.8,
-      "aiCall": "Rain showers before 4pm. Mostly cloudy. High near 49, with temperatures falling to around 41 in the afternoon. Northwest wind around 10 mph, with gusts as high as 20 mph. Chance of precipitation is 80%.",
+      "aiCall": "Rain showers before 4pm. Mostly cloudy. High near 49, with temperatures falling to around 41 in the afternoon. Northwest wind around 10 mph, with gusts as high as 20 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
       "emoji": "🌧️",
       "tideEvents": [
         {
@@ -142,7 +142,7 @@
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 51.",
+      "aiCall": "Sunny, with a high near 51. North wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -160,10 +160,10 @@
   "dateISO": "2026-12-23",
   "waterTemp": 65,
   "pressure": {
-    "hpa": 1008,
-    "inHg": 29.77,
-    "direction": "falling",
-    "changeHpa3h": -2.3
+    "hpa": 1006.5,
+    "inHg": 29.72,
+    "direction": "steady",
+    "changeHpa3h": 0.2
   },
   "speciesSignals": [
     {
@@ -191,8 +191,8 @@
       "key": "black_drum",
       "label": "Black drum",
       "current": false,
-      "reportCount": 2,
-      "lastReported": "2026-12-22"
+      "reportCount": 1,
+      "lastReported": "2026-06-22"
     },
     {
       "key": "sheepshead",
