@@ -21,10 +21,23 @@ const OUT_PATH = new URL("../src/data/conditions.json", import.meta.url);
 // recorded conditions for a past date instead of relying on manual guesses.
 const HISTORY_DIR = new URL("../public/history/", import.meta.url);
 
-async function getJson(url, opts = {}) {
-  const res = await fetch(url, { headers: { "User-Agent": USER_AGENT, ...opts.headers } });
-  if (!res.ok) throw new Error(`${url} -> ${res.status}`);
-  return res.json();
+// Retries transient upstream failures (5xx / 429 / network errors). NWS in
+// particular throws brief 503s — one failed the 2026-12-24 15:38 UTC run.
+async function getJson(url, opts = {}, attempts = 3) {
+  for (let i = 1; ; i++) {
+    let res;
+    try {
+      res = await fetch(url, { headers: { "User-Agent": USER_AGENT, ...opts.headers } });
+    } catch (err) {
+      if (i >= attempts) throw err;
+      await new Promise((r) => setTimeout(r, 5000 * i));
+      continue;
+    }
+    if (res.ok) return res.json();
+    const transient = res.status >= 500 || res.status === 429;
+    if (!transient || i >= attempts) throw new Error(`${url} -> ${res.status}`);
+    await new Promise((r) => setTimeout(r, 5000 * i));
+  }
 }
 
 // ── Weather: National Weather Service (api.weather.gov) ─────────────────────
