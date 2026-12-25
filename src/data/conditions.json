@@ -5,7 +5,7 @@
     "dir": "NNW",
     "description": "NNW 0 to 5 mph"
   },
-  "weather": "Patchy Frost then Sunny · High 48°F",
+  "weather": "Sunny · High 48°F",
   "tide": "High tide ~5:37 PM · Low tide ~4:11 AM · Sunrise 6:39 AM",
   "tideEvents": [
     {
@@ -24,61 +24,51 @@
   "moonPhase": "Waning Gibbous (~94% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "12/25/2026, 2:25:57 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
-  "localBiteReport": "The most recent readable reports for Choctawhatchee Bay are from the week of December 11–17, 2026 (about 1–2 weeks old), with a Half Hitch Destin report dated December 21 confirmed to exist but its full content not accessible. Through mid-December, the winter sheepshead bite around Destin and the bay was building early and producing quality fish, with calm foggy mornings and moderate tidal movement being the most favorable conditions. Speckled trout had retreated toward deeper structure and creek systems as water temperatures cooled, with drop-shot rigs and slow presentations key to finding them. Redfish remained active on a split pattern — larger fish holding tight to deep dock pilings and bayous (Joe's, Indian, Rocky, and Boggy bayou areas), while smaller reds continued to work extremely shallow flats where water levels allowed. Flounder season reopened December 1 and the inshore migration was underway, with anglers beginning to target them alongside sheepshead for multi-species winter trips. Water temperature on the bay as of December 24, 2026: 65°F.",
-  "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com); Half Hitch Destin Fishing Report (halfhitch.com) — most recent post dated 12-21-26 confirmed but full content not accessible · Auto-refreshed via Claude API",
-  "localBiteUpdated": "December 24, 2026",
+  "lastUpdated": "12/25/2026, 9:39:38 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "localBiteReport": "Reports from mid-December 2026 out of the Destin/Choctawhatchee Bay area show solid inshore action developing for the winter pattern, though the most detailed readable report is from the week of December 11–17. Sheepshead are beginning to stack up around Destin-area bridges, jetties, and harbor structures, with some notably large fish already being reported; the bite is expected to keep improving through the winter. Flounder have reopened (December 1) and are transitioning from the passes and jetties toward nearshore structure — a Carolina rig with live or cut bait worked along sandy bottom adjacent to the jetties has been the go-to setup. Speckled trout are retreating into deeper, cooler-protected water as bay temps drop to 64°F, with drop-shot rigs and soft plastics being the recommended approach in bayous and creek mouths. Redfish and black drum remain in the mix around dock pilings, deeper bayous, and protected coves on the bay's north and east end.",
+  "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
+  "localBiteUpdated": "December 25, 2026",
   "localBiteEvidence": [
     {
       "title": "Northwest Florida Fishing Report for December 11 – 17, 2026",
       "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-december-11-17-2026/",
       "reportDate": "2026-12-11"
-    },
-    {
-      "title": "Northwest Florida Fishing Report for November 27 – December 3, 2026",
-      "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-november-27-december-3-2026/",
-      "reportDate": "2026-11-27"
-    },
-    {
-      "title": "Destin Fishing Report 12-21-26",
-      "url": "https://halfhitch.com/blog/destin-fishing-report-12-21-26",
-      "reportDate": "2026-12-21"
     }
   ],
   "previousDay": {
-    "date": "Thursday, December 24, 2026",
+    "date": "Friday, December 25, 2026",
     "wind": {
       "dir": "NNW",
-      "speed": 15
+      "speed": 5
     },
     "high": 48,
-    "stormChance": 59,
-    "tide": "High tide ~4:42 PM · Low tide ~3:21 AM · Sunrise 6:38 AM",
-    "waterTemp": 65
+    "stormChance": 0,
+    "tide": "High tide ~5:37 PM · Low tide ~4:11 AM · Sunrise 6:39 AM",
+    "waterTemp": 64
   },
   "openMeteo": [
     {
-      "high": 48,
-      "low": 32,
+      "high": 47,
+      "low": 31,
       "stormChance": 0,
-      "windSpeed": 7,
+      "windSpeed": 6,
       "windDir": "N",
       "summary": "Clear"
     },
     {
       "high": 52,
-      "low": 33,
-      "stormChance": 1,
+      "low": 32,
+      "stormChance": 2,
       "windSpeed": 7,
       "windDir": "E",
       "summary": "Overcast"
     },
     {
-      "high": 66,
-      "low": 45,
-      "stormChance": 57,
-      "windSpeed": 11,
-      "windDir": "NW",
+      "high": 65,
+      "low": 42,
+      "stormChance": 44,
+      "windSpeed": 12,
+      "windDir": "N",
       "summary": "Light drizzle"
     }
   ],
@@ -93,9 +83,9 @@
       "windSpeed": 5,
       "windDir": "NNW",
       "storms": 0,
-      "headline": "Patchy Frost then Sunny",
+      "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Patchy frost before 8am. Sunny. High near 48, with temperatures falling to around 43 in the afternoon. North northwest wind 0 to 5 mph.",
+      "aiCall": "Sunny. High near 48, with temperatures falling to around 43 in the afternoon. North northwest wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -143,7 +133,7 @@
       "storms": 62,
       "headline": "Rain Showers Likely then Sunny",
       "fishingScore": 6.5,
-      "aiCall": "Rain showers likely before noon. Sunny, with a high near 62. Chance of precipitation is 60%.",
+      "aiCall": "Rain showers likely before noon. Sunny, with a high near 62. West northwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 60%.",
       "emoji": "🌧️",
       "tideEvents": [
         {
@@ -161,10 +151,10 @@
   "dateISO": "2026-12-25",
   "waterTemp": 64,
   "pressure": {
-    "hpa": 1026.7,
-    "inHg": 30.32,
+    "hpa": 1030.8,
+    "inHg": 30.44,
     "direction": "rising",
-    "changeHpa3h": 2.2
+    "changeHpa3h": 1.3
   },
   "speciesSignals": [
     {
@@ -191,9 +181,9 @@
     {
       "key": "black_drum",
       "label": "Black drum",
-      "current": false,
-      "reportCount": 1,
-      "lastReported": "2026-06-22"
+      "current": true,
+      "reportCount": 2,
+      "lastReported": "2026-12-25"
     },
     {
       "key": "sheepshead",
