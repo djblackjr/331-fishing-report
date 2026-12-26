@@ -5,7 +5,7 @@
     "dir": "E",
     "description": "E 0 to 5 mph"
   },
-  "weather": "Areas Of Frost then Sunny · High 56°F",
+  "weather": "Patchy Frost then Mostly Sunny · High 56°F",
   "tide": "High tide ~n/a · Low tide ~4:53 AM · Sunrise 6:39 AM",
   "tideEvents": [
     {
@@ -20,7 +20,7 @@
   "moonPhase": "Waning Gibbous (~87% illuminated) — strong tidal push (spring tide)",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "12/26/2026, 2:26:00 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/26/2026, 8:51:41 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most recent readable reports for Choctawhatchee Bay and the Destin area are from the week of December 11–17, 2026 — about two weeks old as of today. The sheepshead bite around Destin's jetties and bridge structure was picking up noticeably, with one Destin charter putting clients on 16 sheepshead in roughly two hours; calm, foggy mornings with moderate tidal movement were noted as the best conditions. Flounder were described as transitioning away from the passes and toward nearshore structure, while speckled trout were responding well to drop-shot rigs and soft plastics as water temperatures cooled (water temp on this reading is 63°F). An earlier report from the Nov 27–Dec 3 window, covering Choctawhatchee Bay specifically, noted redfish still feeding in the shallow bayous — including Joe's, Indian, Boggy, and Rocky Bayou — alongside black drum and speckled trout concentrating around deeper docks and protected bayou mouths as the late-fall transition continued.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 26, 2026",
@@ -37,38 +37,38 @@
     }
   ],
   "previousDay": {
-    "date": "Friday, December 25, 2026",
+    "date": "Saturday, December 26, 2026",
     "wind": {
-      "dir": "NNW",
+      "dir": "E",
       "speed": 5
     },
-    "high": 48,
+    "high": 56,
     "stormChance": 0,
-    "tide": "High tide ~5:37 PM · Low tide ~4:11 AM · Sunrise 6:39 AM",
-    "waterTemp": 64
+    "tide": "High tide ~n/a · Low tide ~4:53 AM · Sunrise 6:39 AM",
+    "waterTemp": 63
   },
   "openMeteo": [
     {
-      "high": 50,
+      "high": 51,
       "low": 32,
-      "stormChance": 1,
+      "stormChance": 2,
       "windSpeed": 6,
-      "windDir": "E",
+      "windDir": "NE",
       "summary": "Overcast"
     },
     {
-      "high": 62,
-      "low": 41,
-      "stormChance": 66,
-      "windSpeed": 11,
-      "windDir": "N",
-      "summary": "Heavy rain"
+      "high": 61,
+      "low": 43,
+      "stormChance": 49,
+      "windSpeed": 12,
+      "windDir": "NW",
+      "summary": "Light rain"
     },
     {
-      "high": 57,
-      "low": 42,
-      "stormChance": 0,
-      "windSpeed": 8,
+      "high": 58,
+      "low": 40,
+      "stormChance": 3,
+      "windSpeed": 10,
       "windDir": "NW",
       "summary": "Overcast"
     }
@@ -84,9 +84,9 @@
       "windSpeed": 5,
       "windDir": "E",
       "storms": 0,
-      "headline": "Areas Of Frost then Sunny",
+      "headline": "Patchy Frost then Mostly Sunny",
       "fishingScore": 9,
-      "aiCall": "Areas of frost before 9am. Sunny. High near 56, with temperatures falling to around 51 in the afternoon. East wind 0 to 5 mph.",
+      "aiCall": "Patchy frost before 9am. Mostly sunny. High near 56, with temperatures falling to around 51 in the afternoon. East wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -108,7 +108,7 @@
       "storms": 75,
       "headline": "Rain Showers",
       "fishingScore": 5.5,
-      "aiCall": "Rain showers between 7am and 1pm. Mostly sunny. High near 63, with temperatures falling to around 57 in the afternoon. West wind 5 to 15 mph. Chance of precipitation is 80%.",
+      "aiCall": "Rain showers between 7am and 1pm. Mostly sunny. High near 63, with temperatures falling to around 57 in the afternoon. West wind 5 to 15 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
       "emoji": "🌧️",
       "tideEvents": [
         {
@@ -134,7 +134,7 @@
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 58.",
+      "aiCall": "Sunny, with a high near 58. North wind around 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -152,10 +152,10 @@
   "dateISO": "2026-12-26",
   "waterTemp": 63,
   "pressure": {
-    "hpa": 1030.6,
-    "inHg": 30.43,
-    "direction": "falling",
-    "changeHpa3h": -0.8
+    "hpa": 1031.2,
+    "inHg": 30.45,
+    "direction": "rising",
+    "changeHpa3h": 0.7
   },
   "speciesSignals": [
     {
