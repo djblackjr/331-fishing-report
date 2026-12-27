@@ -19,12 +19,12 @@
     ],
     "waterTemp": 63,
     "sky": "Cloudy",
-    "stormChance": 95,
+    "stormChance": 86,
     "pressure": {
-      "hpa": 1023.5,
-      "inHg": 30.22,
-      "direction": "falling",
-      "changeHpa3h": -3
+      "hpa": 1019.7,
+      "inHg": 30.11,
+      "direction": "steady",
+      "changeHpa3h": 0.3
     }
   },
   "currentReport": {
@@ -60,23 +60,24 @@
       ],
       "waterTemp": 63,
       "sky": "Cloudy",
-      "stormChance": 95,
+      "stormChance": 86,
       "pressure": {
-        "hpa": 1023.5,
-        "inHg": 30.22,
-        "direction": "falling",
-        "changeHpa3h": -3
+        "hpa": 1019.7,
+        "inHg": 30.11,
+        "direction": "steady",
+        "changeHpa3h": 0.3
       }
     }
   },
   "archivedReports": [
     {
       "kind": "archived_app_snapshot",
-      "date": "2026-12-26",
-      "displayDate": "December 26, 2026",
-      "summary": "The most recent readable reports for Choctawhatchee Bay and the Destin area are from the week of December 11–17, 2026 — about two weeks old as of today. The sheepshead bite around Destin's jetties and bridge structure was picking up noticeably, with one Destin charter putting clients on 16 sheepshead in roughly two hours; calm, foggy mornings with moderate tidal movement were noted as the best conditions. Flounder were described as transitioning away from the passes and toward nearshore structure, while speckled trout were responding well to drop-shot rigs and soft plastics as water temperatures cooled (water temp on this reading is 63°F). An earlier report from the Nov 27–Dec 3 window, covering Choctawhatchee Bay specifically, noted redfish still feeding in the shallow bayous — including Joe's, Indian, Boggy, and Rocky Bayou — alongside black drum and speckled trout concentrating around deeper docks and protected bayou mouths as the late-fall transition continued.",
-      "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
+      "date": "2026-12-27",
+      "displayDate": "December 27, 2026",
+      "summary": "Inshore action on Choctawhatchee Bay this week is centered on redfish and flounder, with the best bite reported near bay bridges and mangrove shorelines as of December 26. Water temperature is 63°F, which is pushing most species—speckled trout, black drum, and redfish—into deeper, more protected water: the bayous feeding the north and east end of the bay (Joe's Bayou, Indian Bayou, Rocky Bayou, and others) are holding fish well. Reports from late November through early December noted redfish continuing to work extremely shallow flats on low tides, while speckled trout, black drum, and pompano were stacking up around deeper docks and protected bayous. Sheepshead and black drum are also expected at bridge structures on live shrimp and fiddler crabs at this time of year. These reports are approximately one to four weeks old; a truly same-week bay-specific report was not fully accessible for this period.",
+      "attribution": "icharterbooking.com (Dec 26, 2026 inshore snapshot); greatdaysoutdoors.com via Capt. Blake Nelson / Last Cast Charters (Nov 27–Dec 3, 2026 report) · Auto-refreshed via Claude API",
       "sourceIds": [
+        "report-aHR0cHM6Ly9pY2hhcn",
         "report-aHR0cHM6Ly9ncmVhdG"
       ],
       "species": [
@@ -87,23 +88,27 @@
         "sheepshead"
       ],
       "conditions": {
-        "wind": "E 0 to 5 mph",
-        "windDir": "E",
-        "tide": "High tide ~n/a · Low tide ~4:53 AM · Sunrise 6:39 AM",
+        "wind": "NW 5 to 10 mph",
+        "windDir": "NW",
+        "tide": "High tide ~6:25 PM · Low tide ~5:25 AM · Sunrise 6:40 AM",
         "tideEvents": [
           {
+            "type": "H",
+            "time": "6:25 PM"
+          },
+          {
             "type": "L",
-            "time": "4:53 AM"
+            "time": "5:25 AM"
           }
         ],
         "waterTemp": 63,
-        "sky": "Bright sun",
-        "stormChance": 0,
+        "sky": "Cloudy",
+        "stormChance": 95,
         "pressure": {
-          "hpa": 1031.2,
-          "inHg": 30.45,
-          "direction": "rising",
-          "changeHpa3h": 0.7
+          "hpa": 1023.5,
+          "inHg": 30.22,
+          "direction": "falling",
+          "changeHpa3h": -3
         }
       }
     },
