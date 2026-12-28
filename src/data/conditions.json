@@ -1,9 +1,9 @@
 {
   "date": "Monday, December 28, 2026",
   "wind": {
-    "speed": 10,
+    "speed": 5,
     "dir": "NNW",
-    "description": "NNW 5 to 10 mph"
+    "description": "NNW 5 mph"
   },
   "weather": "Mostly Sunny · High 56°F",
   "tide": "High tide ~7:09 PM · Low tide ~5:41 AM · Sunrise 6:40 AM",
@@ -24,7 +24,7 @@
   "moonPhase": "Waning Gibbous (~70% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "12/28/2026, 2:26:01 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/28/2026, 12:56:02 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current available reports for Choctawhatchee Bay are from mid-December 2026 (roughly 1–2 weeks old as of today). Inshore species are following a classic late-fall/winter pattern: redfish, speckled trout, black drum, and pompano are concentrated around deeper docks and protected bayous — including Joe's, Indian, Boggy, and Rocky Bayou — while some reds continue to work shallow flats on warmer afternoons. Sheepshead are actively staging around the Destin Bridge, harbor pilings, and East Pass jetties and are expected to build through winter; a Destin-area charter captain noted some notably large fish already coming in during mid-December. Flounder have largely migrated out of the bay for their offshore winter spawn, so bay flounder action is slow. With water temperatures measured at 63°F, fish are keying on structure and moving water — tides matter more than ever, and calm post-front afternoons tend to outperform breezy mornings.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com); destinfloridaboatcharters.com December 2026 report · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 28, 2026",
@@ -46,19 +46,19 @@
     }
   ],
   "previousDay": {
-    "date": "Sunday, December 27, 2026",
+    "date": "Monday, December 28, 2026",
     "wind": {
-      "dir": "NW",
+      "dir": "NNW",
       "speed": 10
     },
-    "high": 62,
-    "stormChance": 86,
-    "tide": "High tide ~6:25 PM · Low tide ~5:25 AM · Sunrise 6:40 AM",
+    "high": 56,
+    "stormChance": 0,
+    "tide": "High tide ~7:09 PM · Low tide ~5:41 AM · Sunrise 6:40 AM",
     "waterTemp": 63
   },
   "openMeteo": [
     {
-      "high": 54,
+      "high": 55,
       "low": 44,
       "stormChance": 0,
       "windSpeed": 9,
@@ -66,8 +66,8 @@
       "summary": "Overcast"
     },
     {
-      "high": 52,
-      "low": 41,
+      "high": 53,
+      "low": 40,
       "stormChance": 0,
       "windSpeed": 10,
       "windDir": "NW",
@@ -75,10 +75,10 @@
     },
     {
       "high": 58,
-      "low": 40,
+      "low": 39,
       "stormChance": 0,
       "windSpeed": 6,
-      "windDir": "N",
+      "windDir": "NE",
       "summary": "Overcast"
     }
   ],
@@ -89,13 +89,13 @@
       "label": "Today",
       "high": 56,
       "low": null,
-      "wind": "NNW 5 to 10 mph",
-      "windSpeed": 10,
+      "wind": "NNW 5 mph",
+      "windSpeed": 5,
       "windDir": "NNW",
       "storms": 0,
       "headline": "Mostly Sunny",
       "fishingScore": 9,
-      "aiCall": "Mostly sunny. High near 56, with temperatures falling to around 51 in the afternoon. North northwest wind 5 to 10 mph.",
+      "aiCall": "Mostly sunny. High near 56, with temperatures falling to around 50 in the afternoon. North northwest wind around 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -119,9 +119,9 @@
       "windSpeed": 10,
       "windDir": "NW",
       "storms": 0,
-      "headline": "Sunny",
+      "headline": "Patchy Frost then Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny. High near 56, with temperatures falling to around 51 in the afternoon. Northwest wind 5 to 10 mph.",
+      "aiCall": "Patchy frost and patchy fog before 8am. Sunny. High near 56, with temperatures falling to around 50 in the afternoon. Northwest wind 5 to 10 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -149,9 +149,9 @@
       "windSpeed": 5,
       "windDir": "NNE",
       "storms": 0,
-      "headline": "Patchy Frost then Sunny",
+      "headline": "Mostly Sunny",
       "fishingScore": 9,
-      "aiCall": "Patchy frost before 7am. Sunny, with a high near 56.",
+      "aiCall": "Mostly sunny, with a high near 56. North northeast wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -169,10 +169,10 @@
   "dateISO": "2026-12-28",
   "waterTemp": 63,
   "pressure": {
-    "hpa": 1019.6,
-    "inHg": 30.11,
+    "hpa": 1020.1,
+    "inHg": 30.12,
     "direction": "falling",
-    "changeHpa3h": -1
+    "changeHpa3h": -1.5
   },
   "speciesSignals": [
     {

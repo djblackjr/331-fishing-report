@@ -4,7 +4,7 @@
   "generatedAt": "2026-12-28",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "NNW 5 to 10 mph",
+    "wind": "NNW 5 mph",
     "windDir": "NNW",
     "tide": "High tide ~7:09 PM · Low tide ~5:41 AM · Sunrise 6:40 AM",
     "tideEvents": [
@@ -21,10 +21,10 @@
     "sky": "Bright sun",
     "stormChance": 0,
     "pressure": {
-      "hpa": 1019.6,
-      "inHg": 30.11,
+      "hpa": 1020.1,
+      "inHg": 30.12,
       "direction": "falling",
-      "changeHpa3h": -1
+      "changeHpa3h": -1.5
     }
   },
   "currentReport": {
@@ -45,7 +45,7 @@
       "sheepshead"
     ],
     "conditions": {
-      "wind": "NNW 5 to 10 mph",
+      "wind": "NNW 5 mph",
       "windDir": "NNW",
       "tide": "High tide ~7:09 PM · Low tide ~5:41 AM · Sunrise 6:40 AM",
       "tideEvents": [
@@ -62,23 +62,23 @@
       "sky": "Bright sun",
       "stormChance": 0,
       "pressure": {
-        "hpa": 1019.6,
-        "inHg": 30.11,
+        "hpa": 1020.1,
+        "inHg": 30.12,
         "direction": "falling",
-        "changeHpa3h": -1
+        "changeHpa3h": -1.5
       }
     }
   },
   "archivedReports": [
     {
       "kind": "archived_app_snapshot",
-      "date": "2026-12-27",
-      "displayDate": "December 27, 2026",
-      "summary": "Inshore action on Choctawhatchee Bay this week is centered on redfish and flounder, with the best bite reported near bay bridges and mangrove shorelines as of December 26. Water temperature is 63°F, which is pushing most species—speckled trout, black drum, and redfish—into deeper, more protected water: the bayous feeding the north and east end of the bay (Joe's Bayou, Indian Bayou, Rocky Bayou, and others) are holding fish well. Reports from late November through early December noted redfish continuing to work extremely shallow flats on low tides, while speckled trout, black drum, and pompano were stacking up around deeper docks and protected bayous. Sheepshead and black drum are also expected at bridge structures on live shrimp and fiddler crabs at this time of year. These reports are approximately one to four weeks old; a truly same-week bay-specific report was not fully accessible for this period.",
-      "attribution": "icharterbooking.com (Dec 26, 2026 inshore snapshot); greatdaysoutdoors.com via Capt. Blake Nelson / Last Cast Charters (Nov 27–Dec 3, 2026 report) · Auto-refreshed via Claude API",
+      "date": "2026-12-28",
+      "displayDate": "December 28, 2026",
+      "summary": "The most current available reports for Choctawhatchee Bay are from mid-December 2026 (roughly 1–2 weeks old as of today). Inshore species are following a classic late-fall/winter pattern: redfish, speckled trout, black drum, and pompano are concentrated around deeper docks and protected bayous — including Joe's, Indian, Boggy, and Rocky Bayou — while some reds continue to work shallow flats on warmer afternoons. Sheepshead are actively staging around the Destin Bridge, harbor pilings, and East Pass jetties and are expected to build through winter; a Destin-area charter captain noted some notably large fish already coming in during mid-December. Flounder have largely migrated out of the bay for their offshore winter spawn, so bay flounder action is slow. With water temperatures measured at 63°F, fish are keying on structure and moving water — tides matter more than ever, and calm post-front afternoons tend to outperform breezy mornings.",
+      "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com); destinfloridaboatcharters.com December 2026 report · Auto-refreshed via Claude API",
       "sourceIds": [
-        "report-aHR0cHM6Ly9pY2hhcn",
-        "report-aHR0cHM6Ly9ncmVhdG"
+        "report-aHR0cHM6Ly9ncmVhdG",
+        "report-aHR0cHM6Ly9kZXN0aW"
       ],
       "species": [
         "spotted_seatrout",
@@ -88,27 +88,27 @@
         "sheepshead"
       ],
       "conditions": {
-        "wind": "NW 5 to 10 mph",
-        "windDir": "NW",
-        "tide": "High tide ~6:25 PM · Low tide ~5:25 AM · Sunrise 6:40 AM",
+        "wind": "NNW 5 to 10 mph",
+        "windDir": "NNW",
+        "tide": "High tide ~7:09 PM · Low tide ~5:41 AM · Sunrise 6:40 AM",
         "tideEvents": [
           {
             "type": "H",
-            "time": "6:25 PM"
+            "time": "7:09 PM"
           },
           {
             "type": "L",
-            "time": "5:25 AM"
+            "time": "5:41 AM"
           }
         ],
         "waterTemp": 63,
-        "sky": "Cloudy",
-        "stormChance": 86,
+        "sky": "Bright sun",
+        "stormChance": 0,
         "pressure": {
-          "hpa": 1019.7,
+          "hpa": 1019.6,
           "inHg": 30.11,
-          "direction": "steady",
-          "changeHpa3h": 0.3
+          "direction": "falling",
+          "changeHpa3h": -1
         }
       }
     },
@@ -472,10 +472,10 @@
   "sources": [
     {
       "id": "report-aHR0cHM6Ly9ncmVhdG",
-      "label": "Northwest Florida Fishing Report for November 27 – December 3, 2026",
-      "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-november-27-december-3-2026/",
+      "label": "Northwest Florida Fishing Report for December 11 – 17, 2026",
+      "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-december-11-17-2026/",
       "kind": "regional_report",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-12-11",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
@@ -507,14 +507,6 @@
       "url": "https://halfhitch.com/blog/destin-fishing-report-7-13-26",
       "kind": "regional_report",
       "reportDate": "2026-07-13",
-      "note": "Exact source page preserved by the daily bite-report research."
-    },
-    {
-      "id": "report-aHR0cHM6Ly9pY2hhcn",
-      "label": "Destin Fishing Guide, Reports & Charters – Today's Fishing Snapshot",
-      "url": "https://icharterbooking.com/fishing/florida/destin",
-      "kind": "regional_report",
-      "reportDate": "2026-12-26",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
