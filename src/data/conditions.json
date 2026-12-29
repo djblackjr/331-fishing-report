@@ -5,7 +5,7 @@
     "dir": "NW",
     "description": "NW 5 to 10 mph"
   },
-  "weather": "Patchy Frost then Sunny · High 58°F",
+  "weather": "Sunny · High 58°F",
   "tide": "High tide ~7:46 PM · Low tide ~5:12 AM · Sunrise 6:40 AM",
   "tideEvents": [
     {
@@ -28,7 +28,7 @@
   "moonPhase": "Last Quarter (~60% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "12/29/2026, 2:25:47 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/29/2026, 10:28:56 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most current reports for Choctawhatchee Bay (the most recent with detailed inshore content is from the week of December 11–17, 2026, with Half Hitch confirming a December 21 post exists but its content was not accessible) paint a consistent late-fall/early-winter picture. Sheepshead are building in numbers around bridges, jetties, dock pilings, and the Destin Bridge area, with calm mornings and moderate tidal movement cited as the best conditions for them. Flounder are transitioning out of passes and toward nearshore structure, with the December flounder season now open. Speckled trout are retreating to deeper creek mouths, bayous, and the river systems feeding the north and east end of the bay — drop-shot rigs and live shrimp are the go-to presentations as water cools to 63°F. Redfish remain active on both shallow grass flats (for stealth-approach sight fishing) and around deeper dock structures and bayous, with live shrimp and blue crab working well. Black drum are also showing alongside redfish in those same dock and bridge haunts. Note: the most detailed available source is 12–17 days old as of today; Half Hitch's December 21 post was confirmed published but its body content could not be read.",
   "localBiteSource": "greatdaysoutdoors.com (Northwest Florida Fishing Report, Dec 11–17, 2026); halfhitch.com (Destin Fishing Report 12-21-26 confirmed published, body not accessible); destinfloridaboatcharters.com (Destin Fishing Report December 2026, Dec 2, 2026) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 29, 2026",
@@ -55,36 +55,36 @@
     }
   ],
   "previousDay": {
-    "date": "Monday, December 28, 2026",
+    "date": "Tuesday, December 29, 2026",
     "wind": {
-      "dir": "NNW",
-      "speed": 5
+      "dir": "NW",
+      "speed": 10
     },
-    "high": 56,
+    "high": 58,
     "stormChance": 0,
-    "tide": "High tide ~7:09 PM · Low tide ~5:41 AM · Sunrise 6:40 AM",
+    "tide": "High tide ~7:46 PM · Low tide ~5:12 AM · Sunrise 6:40 AM",
     "waterTemp": 63
   },
   "openMeteo": [
     {
-      "high": 54,
-      "low": 37,
+      "high": 55,
+      "low": 35,
       "stormChance": 0,
       "windSpeed": 9,
       "windDir": "N",
       "summary": "Overcast"
     },
     {
-      "high": 53,
-      "low": 39,
+      "high": 52,
+      "low": 38,
       "stormChance": 0,
-      "windSpeed": 7,
-      "windDir": "NE",
+      "windSpeed": 6,
+      "windDir": "N",
       "summary": "Overcast"
     },
     {
       "high": 59,
-      "low": 39,
+      "low": 38,
       "stormChance": 0,
       "windSpeed": 6,
       "windDir": "NE",
@@ -102,9 +102,9 @@
       "windSpeed": 10,
       "windDir": "NW",
       "storms": 0,
-      "headline": "Patchy Frost then Sunny",
+      "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Patchy frost before 8am. Sunny. High near 58, with temperatures falling to around 51 in the afternoon. Northwest wind 5 to 10 mph.",
+      "aiCall": "Sunny. High near 58, with temperatures falling to around 51 in the afternoon. Northwest wind 5 to 10 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -160,7 +160,7 @@
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 57.",
+      "aiCall": "Sunny, with a high near 57. Northeast wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -178,10 +178,10 @@
   "dateISO": "2026-12-29",
   "waterTemp": 63,
   "pressure": {
-    "hpa": 1019.4,
-    "inHg": 30.1,
-    "direction": "steady",
-    "changeHpa3h": 0
+    "hpa": 1021.3,
+    "inHg": 30.16,
+    "direction": "rising",
+    "changeHpa3h": 1.3
   },
   "speciesSignals": [
     {
