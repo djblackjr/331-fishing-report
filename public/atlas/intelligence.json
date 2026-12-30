@@ -1,47 +1,40 @@
 {
   "type": "FishingIntelligence",
   "region": "choctawhatchee_bay",
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "NW 5 to 10 mph",
-    "windDir": "NW",
-    "tide": "High tide ~7:46 PM · Low tide ~5:12 AM · Sunrise 6:40 AM",
+    "wind": "NNE 0 to 5 mph",
+    "windDir": "NNE",
+    "tide": "High tide ~11:24 AM · Low tide ~3:19 AM · Sunrise 6:40 AM",
     "tideEvents": [
       {
-        "type": "H",
-        "time": "7:46 PM"
-      },
-      {
         "type": "L",
-        "time": "5:12 AM"
+        "time": "3:19 AM"
       },
       {
         "type": "H",
-        "time": "1:45 PM"
+        "time": "11:24 AM"
       }
     ],
-    "waterTemp": 63,
+    "waterTemp": 62,
     "sky": "Bright sun",
     "stormChance": 0,
     "pressure": {
-      "hpa": 1021.3,
-      "inHg": 30.16,
-      "direction": "rising",
-      "changeHpa3h": 1.3
+      "hpa": 1021.7,
+      "inHg": 30.17,
+      "direction": "steady",
+      "changeHpa3h": 0.4
     }
   },
   "currentReport": {
     "kind": "current_regional_report",
-    "date": "2026-12-29",
-    "displayDate": "December 29, 2026",
-    "summary": "The most current reports for Choctawhatchee Bay (the most recent with detailed inshore content is from the week of December 11–17, 2026, with Half Hitch confirming a December 21 post exists but its content was not accessible) paint a consistent late-fall/early-winter picture. Sheepshead are building in numbers around bridges, jetties, dock pilings, and the Destin Bridge area, with calm mornings and moderate tidal movement cited as the best conditions for them. Flounder are transitioning out of passes and toward nearshore structure, with the December flounder season now open. Speckled trout are retreating to deeper creek mouths, bayous, and the river systems feeding the north and east end of the bay — drop-shot rigs and live shrimp are the go-to presentations as water cools to 63°F. Redfish remain active on both shallow grass flats (for stealth-approach sight fishing) and around deeper dock structures and bayous, with live shrimp and blue crab working well. Black drum are also showing alongside redfish in those same dock and bridge haunts. Note: the most detailed available source is 12–17 days old as of today; Half Hitch's December 21 post was confirmed published but its body content could not be read.",
-    "attribution": "greatdaysoutdoors.com (Northwest Florida Fishing Report, Dec 11–17, 2026); halfhitch.com (Destin Fishing Report 12-21-26 confirmed published, body not accessible); destinfloridaboatcharters.com (Destin Fishing Report December 2026, Dec 2, 2026) · Auto-refreshed via Claude API",
+    "date": "2026-12-30",
+    "displayDate": "December 30, 2026",
+    "summary": "The most recent readable reports for Choctawhatchee Bay are approximately two weeks old. The Dec 11–17 Northwest Florida Fishing Report (Great Days Outdoors) covered a December flounder migration, with flounder transitioning from the passes and jetties toward nearshore structure, alongside a developing winter sheepshead bite around bridges, jetties, and harbors. Speckled trout were the other key inshore target, with drop-shot rigs recommended as water temperatures cooled. The earlier Nov 27–Dec 3 report from the same outlet noted redfish, speckled trout, and black drum gathering around deeper docks and protected bayous — including Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou — consistent with classic late-fall/winter patterns. Water temperature at this location is 62°F as of today.",
+    "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
     "sourceIds": [
-      "halfhitch-destin",
-      "report-aHR0cHM6Ly9ncmVhdG",
-      "report-aHR0cHM6Ly9oYWxmaG",
-      "report-aHR0cHM6Ly9kZXN0aW"
+      "report-aHR0cHM6Ly9ncmVhdG"
     ],
     "species": [
       "spotted_seatrout",
@@ -51,31 +44,27 @@
       "sheepshead"
     ],
     "conditions": {
-      "wind": "NW 5 to 10 mph",
-      "windDir": "NW",
-      "tide": "High tide ~7:46 PM · Low tide ~5:12 AM · Sunrise 6:40 AM",
+      "wind": "NNE 0 to 5 mph",
+      "windDir": "NNE",
+      "tide": "High tide ~11:24 AM · Low tide ~3:19 AM · Sunrise 6:40 AM",
       "tideEvents": [
         {
-          "type": "H",
-          "time": "7:46 PM"
-        },
-        {
           "type": "L",
-          "time": "5:12 AM"
+          "time": "3:19 AM"
         },
         {
           "type": "H",
-          "time": "1:45 PM"
+          "time": "11:24 AM"
         }
       ],
-      "waterTemp": 63,
+      "waterTemp": 62,
       "sky": "Bright sun",
       "stormChance": 0,
       "pressure": {
-        "hpa": 1021.3,
-        "inHg": 30.16,
-        "direction": "rising",
-        "changeHpa3h": 1.3
+        "hpa": 1021.7,
+        "inHg": 30.17,
+        "direction": "steady",
+        "changeHpa3h": 0.4
       }
     }
   },
@@ -121,10 +110,10 @@
         "sky": "Bright sun",
         "stormChance": 0,
         "pressure": {
-          "hpa": 1019.4,
-          "inHg": 30.1,
-          "direction": "steady",
-          "changeHpa3h": 0
+          "hpa": 1021.3,
+          "inHg": 30.16,
+          "direction": "rising",
+          "changeHpa3h": 1.3
         }
       }
     },
@@ -346,7 +335,7 @@
       "label": "Speckled trout",
       "current": true,
       "reportCount": 9,
-      "lastReported": "2026-12-29",
+      "lastReported": "2026-12-30",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -354,7 +343,7 @@
       "label": "Redfish",
       "current": true,
       "reportCount": 10,
-      "lastReported": "2026-12-29",
+      "lastReported": "2026-12-30",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -362,7 +351,7 @@
       "label": "Flounder",
       "current": true,
       "reportCount": 5,
-      "lastReported": "2026-12-29",
+      "lastReported": "2026-12-30",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -370,7 +359,7 @@
       "label": "Black drum",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-12-29",
+      "lastReported": "2026-12-30",
       "evidenceLevel": "current_regional_report"
     },
     {
@@ -378,7 +367,7 @@
       "label": "Sheepshead",
       "current": true,
       "reportCount": 3,
-      "lastReported": "2026-12-29",
+      "lastReported": "2026-12-30",
       "evidenceLevel": "current_regional_report"
     }
   ],
@@ -495,6 +484,21 @@
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
+      "id": "report-aHR0cHM6Ly9jYXB0YW",
+      "label": "Choctawhatchee Bay Fishing Reports (August 2026)",
+      "url": "https://captainexperiences.com/fishing-reports/locations/regions/choctawhatchee-bay",
+      "kind": "regional_report",
+      "reportDate": "2026-08-06",
+      "note": "Exact source page preserved by the daily bite-report research."
+    },
+    {
+      "id": "fishingbooker-bay",
+      "label": "FishingBooker — Choctawhatchee Bay reports",
+      "url": "https://fishingbooker.com/reports/destination/us/choctawhatchee-bay",
+      "kind": "regional_report",
+      "note": "Dated charter and angler reports for Choctawhatchee Bay."
+    },
+    {
       "id": "report-aHR0cHM6Ly9oYWxmaG",
       "label": "Destin Fishing Report 12-21-26",
       "url": "https://halfhitch.com/blog/destin-fishing-report-12-21-26",
@@ -509,21 +513,6 @@
       "kind": "regional_report",
       "reportDate": "2026-12-02",
       "note": "Exact source page preserved by the daily bite-report research."
-    },
-    {
-      "id": "report-aHR0cHM6Ly9jYXB0YW",
-      "label": "Choctawhatchee Bay Fishing Reports (August 2026)",
-      "url": "https://captainexperiences.com/fishing-reports/locations/regions/choctawhatchee-bay",
-      "kind": "regional_report",
-      "reportDate": "2026-08-06",
-      "note": "Exact source page preserved by the daily bite-report research."
-    },
-    {
-      "id": "fishingbooker-bay",
-      "label": "FishingBooker — Choctawhatchee Bay reports",
-      "url": "https://fishingbooker.com/reports/destination/us/choctawhatchee-bay",
-      "kind": "regional_report",
-      "note": "Dated charter and angler reports for Choctawhatchee Bay."
     },
     {
       "id": "captain-experiences-destin",
