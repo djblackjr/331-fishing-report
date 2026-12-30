@@ -24,7 +24,7 @@
   "moonPhase": "Last Quarter (~50% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "12/30/2026, 2:26:09 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "12/30/2026, 10:00:22 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most recent readable reports for Choctawhatchee Bay are approximately two weeks old. The Dec 11–17 Northwest Florida Fishing Report (Great Days Outdoors) covered a December flounder migration, with flounder transitioning from the passes and jetties toward nearshore structure, alongside a developing winter sheepshead bite around bridges, jetties, and harbors. Speckled trout were the other key inshore target, with drop-shot rigs recommended as water temperatures cooled. The earlier Nov 27–Dec 3 report from the same outlet noted redfish, speckled trout, and black drum gathering around deeper docks and protected bayous — including Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou — consistent with classic late-fall/winter patterns. Water temperature at this location is 62°F as of today.",
   "localBiteSource": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
   "localBiteUpdated": "December 30, 2026",
@@ -41,15 +41,15 @@
     }
   ],
   "previousDay": {
-    "date": "Tuesday, December 29, 2026",
+    "date": "Wednesday, December 30, 2026",
     "wind": {
-      "dir": "NW",
-      "speed": 10
+      "dir": "NNE",
+      "speed": 5
     },
     "high": 58,
     "stormChance": 0,
-    "tide": "High tide ~7:46 PM · Low tide ~5:12 AM · Sunrise 6:40 AM",
-    "waterTemp": 63
+    "tide": "High tide ~11:24 AM · Low tide ~3:19 AM · Sunrise 6:40 AM",
+    "waterTemp": 62
   },
   "openMeteo": [
     {
@@ -142,7 +142,7 @@
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny, with a high near 62.",
+      "aiCall": "Sunny, with a high near 62. Southeast wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
