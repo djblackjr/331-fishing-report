@@ -21,10 +21,10 @@
     "sky": "Bright sun",
     "stormChance": 0,
     "pressure": {
-      "hpa": 1023.5,
-      "inHg": 30.22,
-      "direction": "steady",
-      "changeHpa3h": 0.2
+      "hpa": 1025.2,
+      "inHg": 30.27,
+      "direction": "rising",
+      "changeHpa3h": 0.5
     }
   },
   "currentReport": {
@@ -63,22 +63,24 @@
       "sky": "Bright sun",
       "stormChance": 0,
       "pressure": {
-        "hpa": 1023.5,
-        "inHg": 30.22,
-        "direction": "steady",
-        "changeHpa3h": 0.2
+        "hpa": 1025.2,
+        "inHg": 30.27,
+        "direction": "rising",
+        "changeHpa3h": 0.5
       }
     }
   },
   "archivedReports": [
     {
       "kind": "archived_app_snapshot",
-      "date": "2026-12-30",
-      "displayDate": "December 30, 2026",
-      "summary": "The most recent readable reports for Choctawhatchee Bay are approximately two weeks old. The Dec 11–17 Northwest Florida Fishing Report (Great Days Outdoors) covered a December flounder migration, with flounder transitioning from the passes and jetties toward nearshore structure, alongside a developing winter sheepshead bite around bridges, jetties, and harbors. Speckled trout were the other key inshore target, with drop-shot rigs recommended as water temperatures cooled. The earlier Nov 27–Dec 3 report from the same outlet noted redfish, speckled trout, and black drum gathering around deeper docks and protected bayous — including Joe's Bayou, Indian Bayou, Rocky Bayou, and Boggy Bayou — consistent with classic late-fall/winter patterns. Water temperature at this location is 62°F as of today.",
-      "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com) · Auto-refreshed via Claude API",
+      "date": "2026-12-31",
+      "displayDate": "December 31, 2026",
+      "summary": "The most recent accessible reports for Choctawhatchee Bay are from the week of December 11–17, 2026 (Great Days Outdoors / Northwest Florida Fishing Report), with the Half Hitch Destin report dated December 21, 2026 confirmed as posted but its full bay fishing content not retrievable in this search. With water temps at 62°F, speckled trout have vacated the open grass flats and are stacking in deeper bayous, canals, and creek mouths on the north and east ends of the bay — drop-shot rigs and slow-worked live shrimp are the go-to presentations. The winter sheepshead bite is developing and picking up around bridge pilings, dock structures, and the Destin jetties, with live shrimp and fiddler crabs on light jig heads the standard approach. Redfish are still catchable, with fish holding along channel edges, deeper grass potholes, and in protected bayous including Boggy, Rocky, and Indian Bayou — a mix of soft plastics and cut mullet on Carolina rigs has been effective after cold fronts. Flounder are in a seasonal offshore migration right now, so bay flounder action is diminished; black drum remain a solid target around bridge structure and deeper dock pilings on cut mullet or blue crab. These reports are approximately 2–3 weeks old as of today (Dec 31, 2026) — no same-week dated bay report was retrievable.",
+      "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com); Half Hitch Destin Fishing Reports (halfhitch.com/blog) · Auto-refreshed via Claude API",
       "sourceIds": [
-        "report-aHR0cHM6Ly9ncmVhdG"
+        "halfhitch-destin",
+        "report-aHR0cHM6Ly9ncmVhdG",
+        "report-aHR0cHM6Ly9oYWxmaG"
       ],
       "species": [
         "spotted_seatrout",
@@ -88,13 +90,13 @@
         "sheepshead"
       ],
       "conditions": {
-        "wind": "NNE 0 to 5 mph",
-        "windDir": "NNE",
-        "tide": "High tide ~11:24 AM · Low tide ~3:19 AM · Sunrise 6:40 AM",
+        "wind": "NE 0 to 5 mph",
+        "windDir": "NE",
+        "tide": "High tide ~11:24 AM · Low tide ~9:41 PM · Sunrise 6:41 AM",
         "tideEvents": [
           {
             "type": "L",
-            "time": "3:19 AM"
+            "time": "9:41 PM"
           },
           {
             "type": "H",
@@ -105,10 +107,10 @@
         "sky": "Bright sun",
         "stormChance": 0,
         "pressure": {
-          "hpa": 1021.7,
-          "inHg": 30.17,
+          "hpa": 1023.5,
+          "inHg": 30.22,
           "direction": "steady",
-          "changeHpa3h": 0.4
+          "changeHpa3h": 0.2
         }
       }
     },
@@ -480,10 +482,10 @@
     },
     {
       "id": "report-aHR0cHM6Ly9oYWxmaG",
-      "label": "Destin Fishing Report 7-13-26",
-      "url": "https://halfhitch.com/blog/destin-fishing-report-7-13-26",
+      "label": "Destin Fishing Report 12-21-26",
+      "url": "https://halfhitch.com/blog/category/fishing-reports",
       "kind": "regional_report",
-      "reportDate": "2026-07-13",
+      "reportDate": "2026-12-21",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
