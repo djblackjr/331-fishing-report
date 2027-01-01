@@ -4,9 +4,9 @@
   "generatedAt": "2027-01-01",
   "scopeNote": "Regional reports support timing and species activity only. They do not prove a catch, depth, bottom type, or safe navigation at a mapped Jolly Bay feature.",
   "currentConditions": {
-    "wind": "ESE 0 to 5 mph",
-    "windDir": "ESE",
-    "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM",
+    "wind": "SE 0 to 5 mph",
+    "windDir": "SE",
+    "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM · Sunrise 6:41 AM",
     "tideEvents": [
       {
         "type": "L",
@@ -21,10 +21,10 @@
     "sky": "Bright sun",
     "stormChance": 0,
     "pressure": {
-      "hpa": 1023.8,
-      "inHg": 30.23,
-      "direction": "falling",
-      "changeHpa3h": -1.2
+      "hpa": 1025.1,
+      "inHg": 30.27,
+      "direction": "steady",
+      "changeHpa3h": 0.2
     }
   },
   "currentReport": {
@@ -45,9 +45,9 @@
       "sheepshead"
     ],
     "conditions": {
-      "wind": "ESE 0 to 5 mph",
-      "windDir": "ESE",
-      "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM",
+      "wind": "SE 0 to 5 mph",
+      "windDir": "SE",
+      "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM · Sunrise 6:41 AM",
       "tideEvents": [
         {
           "type": "L",
@@ -62,23 +62,22 @@
       "sky": "Bright sun",
       "stormChance": 0,
       "pressure": {
-        "hpa": 1023.8,
-        "inHg": 30.23,
-        "direction": "falling",
-        "changeHpa3h": -1.2
+        "hpa": 1025.1,
+        "inHg": 30.27,
+        "direction": "steady",
+        "changeHpa3h": 0.2
       }
     }
   },
   "archivedReports": [
     {
       "kind": "archived_app_snapshot",
-      "date": "2026-12-31",
-      "displayDate": "December 31, 2026",
-      "summary": "The most recent accessible reports for Choctawhatchee Bay are from the week of December 11–17, 2026 (Great Days Outdoors / Northwest Florida Fishing Report), with the Half Hitch Destin report dated December 21, 2026 confirmed as posted but its full bay fishing content not retrievable in this search. With water temps at 62°F, speckled trout have vacated the open grass flats and are stacking in deeper bayous, canals, and creek mouths on the north and east ends of the bay — drop-shot rigs and slow-worked live shrimp are the go-to presentations. The winter sheepshead bite is developing and picking up around bridge pilings, dock structures, and the Destin jetties, with live shrimp and fiddler crabs on light jig heads the standard approach. Redfish are still catchable, with fish holding along channel edges, deeper grass potholes, and in protected bayous including Boggy, Rocky, and Indian Bayou — a mix of soft plastics and cut mullet on Carolina rigs has been effective after cold fronts. Flounder are in a seasonal offshore migration right now, so bay flounder action is diminished; black drum remain a solid target around bridge structure and deeper dock pilings on cut mullet or blue crab. These reports are approximately 2–3 weeks old as of today (Dec 31, 2026) — no same-week dated bay report was retrievable.",
-      "attribution": "Great Days Outdoors / Northwest Florida Fishing Report (greatdaysoutdoors.com); Half Hitch Destin Fishing Reports (halfhitch.com/blog) · Auto-refreshed via Claude API",
+      "date": "2027-01-01",
+      "displayDate": "January 1, 2027",
+      "summary": "The most recent available Half Hitch Destin reports are from late December 2026 (12-21-26 and 12-29-26), approximately 1–2 weeks old as of January 1, 2027 — full report text was not publicly accessible, but the Half Hitch December seasonal forecast highlights flounder, speckled trout, redfish, and black drum as the key inshore targets this time of year. Based on the comparable January 2026 Half Hitch bay report, sheepshead and redfish have been the most consistent producers around the Destin Bridge, jetties, and dock pilings on live shrimp and fiddler crabs, while speckled trout stack up in the deeper creeks, bayous, and river mouths on the north and east end of Choctawhatchee Bay. Water temperature as of January 1, 2027 is 62°F, which typically pushes trout into the warmer, deeper water holes and concentrates sheepshead tightly on structure. No current (this-week) open-water catch reports with species-specific detail were found from any of the checked local sources.",
+      "attribution": "Half Hitch Tackle (halfhitch.com) — December 2026 Destin fishing reports and December seasonal forecast · Auto-refreshed via Claude API",
       "sourceIds": [
         "halfhitch-destin",
-        "report-aHR0cHM6Ly9ncmVhdG",
         "report-aHR0cHM6Ly9oYWxmaG"
       ],
       "species": [
@@ -89,27 +88,27 @@
         "sheepshead"
       ],
       "conditions": {
-        "wind": "NE 0 to 5 mph",
-        "windDir": "NE",
-        "tide": "High tide ~11:24 AM · Low tide ~9:41 PM · Sunrise 6:41 AM",
+        "wind": "ESE 0 to 5 mph",
+        "windDir": "ESE",
+        "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM",
         "tideEvents": [
           {
             "type": "L",
-            "time": "9:41 PM"
+            "time": "10:12 PM"
           },
           {
             "type": "H",
-            "time": "11:24 AM"
+            "time": "11:51 AM"
           }
         ],
         "waterTemp": 62,
         "sky": "Bright sun",
         "stormChance": 0,
         "pressure": {
-          "hpa": 1025.2,
-          "inHg": 30.27,
-          "direction": "rising",
-          "changeHpa3h": 0.5
+          "hpa": 1023.8,
+          "inHg": 30.23,
+          "direction": "falling",
+          "changeHpa3h": -1.2
         }
       }
     },
@@ -473,10 +472,10 @@
   "sources": [
     {
       "id": "report-aHR0cHM6Ly9oYWxmaG",
-      "label": "Destin Fishing Report 12-21-26",
-      "url": "https://halfhitch.com/blog/category/fishing-reports",
+      "label": "Destin Fishing Report 1-12-26",
+      "url": "https://halfhitch.com/blog/destin-fishing-report-1-12-26",
       "kind": "regional_report",
-      "reportDate": "2026-12-21",
+      "reportDate": "2026-01-12",
       "note": "Exact source page preserved by the daily bite-report research."
     },
     {
@@ -493,14 +492,6 @@
       "url": "https://fishingbooker.com/reports/destination/us/choctawhatchee-bay",
       "kind": "regional_report",
       "note": "Dated charter and angler reports for Choctawhatchee Bay."
-    },
-    {
-      "id": "report-aHR0cHM6Ly9ncmVhdG",
-      "label": "Northwest Florida Fishing Report for November 27 – December 3, 2026",
-      "url": "https://greatdaysoutdoors.com/northwest-florida-fishing-report-for-november-27-december-3-2026/",
-      "kind": "regional_report",
-      "reportDate": "2026-11-27",
-      "note": "Exact source page preserved by the daily bite-report research."
     },
     {
       "id": "captain-experiences-destin",

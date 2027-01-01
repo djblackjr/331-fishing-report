@@ -2,11 +2,11 @@
   "date": "Friday, January 1, 2027",
   "wind": {
     "speed": 5,
-    "dir": "ESE",
-    "description": "ESE 0 to 5 mph"
+    "dir": "SE",
+    "description": "SE 0 to 5 mph"
   },
-  "weather": "Widespread Frost then Sunny · High 62°F",
-  "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM",
+  "weather": "Sunny · High 62°F",
+  "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM · Sunrise 6:41 AM",
   "tideEvents": [
     {
       "type": "L",
@@ -24,7 +24,7 @@
   "moonPhase": "Last Quarter (~33% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "1/1/2027, 2:26:01 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "1/1/2027, 10:36:46 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most recent available Half Hitch Destin reports are from late December 2026 (12-21-26 and 12-29-26), approximately 1–2 weeks old as of January 1, 2027 — full report text was not publicly accessible, but the Half Hitch December seasonal forecast highlights flounder, speckled trout, redfish, and black drum as the key inshore targets this time of year. Based on the comparable January 2026 Half Hitch bay report, sheepshead and redfish have been the most consistent producers around the Destin Bridge, jetties, and dock pilings on live shrimp and fiddler crabs, while speckled trout stack up in the deeper creeks, bayous, and river mouths on the north and east end of Choctawhatchee Bay. Water temperature as of January 1, 2027 is 62°F, which typically pushes trout into the warmer, deeper water holes and concentrates sheepshead tightly on structure. No current (this-week) open-water catch reports with species-specific detail were found from any of the checked local sources.",
   "localBiteSource": "Half Hitch Tackle (halfhitch.com) — December 2026 Destin fishing reports and December seasonal forecast · Auto-refreshed via Claude API",
   "localBiteUpdated": "January 1, 2027",
@@ -51,19 +51,19 @@
     }
   ],
   "previousDay": {
-    "date": "Thursday, December 31, 2026",
+    "date": "Friday, January 1, 2027",
     "wind": {
-      "dir": "NE",
+      "dir": "ESE",
       "speed": 5
     },
-    "high": 60,
+    "high": 62,
     "stormChance": 0,
-    "tide": "High tide ~11:24 AM · Low tide ~9:41 PM · Sunrise 6:41 AM",
+    "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM",
     "waterTemp": 62
   },
   "openMeteo": [
     {
-      "high": 60,
+      "high": 61,
       "low": 34,
       "stormChance": 0,
       "windSpeed": 5,
@@ -72,16 +72,16 @@
     },
     {
       "high": 66,
-      "low": 42,
+      "low": 43,
       "stormChance": 0,
       "windSpeed": 5,
-      "windDir": "SE",
-      "summary": "Mostly clear"
+      "windDir": "E",
+      "summary": "Overcast"
     },
     {
       "high": 69,
-      "low": 51,
-      "stormChance": 13,
+      "low": 50,
+      "stormChance": 10,
       "windSpeed": 8,
       "windDir": "E",
       "summary": "Overcast"
@@ -94,24 +94,15 @@
       "label": "Today",
       "high": 62,
       "low": null,
-      "wind": "ESE 0 to 5 mph",
+      "wind": "SE 0 to 5 mph",
       "windSpeed": 5,
-      "windDir": "ESE",
+      "windDir": "SE",
       "storms": 0,
-      "headline": "Widespread Frost then Sunny",
+      "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Widespread frost and patchy fog before 8am. Sunny. High near 62, with temperatures falling to around 54 in the afternoon. East southeast wind 0 to 5 mph.",
+      "aiCall": "Sunny. High near 62, with temperatures falling to around 54 in the afternoon. Southeast wind 0 to 5 mph.",
       "emoji": "☀️",
-      "tideEvents": [
-        {
-          "type": "L",
-          "time": "10:12 PM"
-        },
-        {
-          "type": "H",
-          "time": "11:51 AM"
-        }
-      ],
+      "tideEvents": [],
       "moonPhase": "Last Quarter (~33% illuminated) — moderate tidal push"
     },
     {
@@ -128,16 +119,7 @@
       "fishingScore": 9,
       "aiCall": "Patchy fog before 9am. Sunny. High near 68, with temperatures falling to around 61 in the afternoon. Southeast wind 0 to 5 mph.",
       "emoji": "☀️",
-      "tideEvents": [
-        {
-          "type": "L",
-          "time": "10:54 PM"
-        },
-        {
-          "type": "H",
-          "time": "12:29 PM"
-        }
-      ],
+      "tideEvents": [],
       "moonPhase": "Waning Crescent (~23% illuminated) — moderate tidal push"
     },
     {
@@ -152,28 +134,19 @@
       "storms": 7,
       "headline": "Mostly Sunny",
       "fishingScore": 8.7,
-      "aiCall": "Mostly sunny, with a high near 67.",
+      "aiCall": "Mostly sunny, with a high near 67. East southeast wind 5 to 10 mph.",
       "emoji": "☀️",
-      "tideEvents": [
-        {
-          "type": "L",
-          "time": "11:41 PM"
-        },
-        {
-          "type": "H",
-          "time": "1:12 PM"
-        }
-      ],
+      "tideEvents": [],
       "moonPhase": "Waning Crescent (~15% illuminated) — strong tidal push (spring tide)"
     }
   ],
   "dateISO": "2027-01-01",
   "waterTemp": 62,
   "pressure": {
-    "hpa": 1023.8,
-    "inHg": 30.23,
-    "direction": "falling",
-    "changeHpa3h": -1.2
+    "hpa": 1025.1,
+    "inHg": 30.27,
+    "direction": "steady",
+    "changeHpa3h": 0.2
   },
   "speciesSignals": [
     {
