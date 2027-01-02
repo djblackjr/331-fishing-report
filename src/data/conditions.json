@@ -2,8 +2,8 @@
   "date": "Saturday, January 2, 2027",
   "wind": {
     "speed": 5,
-    "dir": "S",
-    "description": "S 0 to 5 mph"
+    "dir": "SSW",
+    "description": "SSW 0 to 5 mph"
   },
   "weather": "Sunny · High 67°F",
   "tide": "High tide ~12:29 PM · Low tide ~10:54 PM · Sunrise 6:41 AM",
@@ -24,7 +24,7 @@
   "moonPhase": "Waning Crescent (~23% illuminated) — moderate tidal push",
   "waterClarity": "Slightly stained",
   "sky": "Bright sun",
-  "lastUpdated": "1/2/2027, 2:25:57 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
+  "lastUpdated": "1/2/2027, 9:16:03 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) · Auto-refreshed",
   "localBiteReport": "The most recent available reports for Choctawhatchee Bay are from mid-to-late December 2026, roughly two to three weeks old. Redfish and speckled trout are the standout inshore species, with guide reports from Santa Rosa Beach describing excellent fishing for both on the bay's grass flats and backcountry. As cooler water set in through December, fish shifted toward deeper docks, protected bayous (Joe's, Rocky, Boggy, Mack, and Buck Bayou), and bridge structure — with black drum and pompano joining redfish and trout in those spots. A developing sheepshead bite was noted around docks, jetties, and bridges by mid-December, and flounder were reported transitioning toward nearshore structure along the passes. Water temperature for this report is 62°F (same-day measured). Live shrimp fished on knocker rigs or Carolina rigs near dock pilings and drop-shot rigs for winter trout were highlighted as top winter approaches.",
   "localBiteSource": "captainexperiences.com (Destin/Santa Rosa Beach December 2026 guide reports); fishingbooker.com (Santa Rosa Beach December 2026 catch report #91737); greatdaysoutdoors.com (Northwest Florida Fishing Report, Dec 11–17 and Nov 27–Dec 3, 2026) · Auto-refreshed via Claude API",
   "localBiteUpdated": "January 2, 2027",
@@ -51,37 +51,37 @@
     }
   ],
   "previousDay": {
-    "date": "Friday, January 1, 2027",
+    "date": "Saturday, January 2, 2027",
     "wind": {
-      "dir": "SE",
+      "dir": "S",
       "speed": 5
     },
-    "high": 62,
+    "high": 67,
     "stormChance": 0,
-    "tide": "High tide ~11:51 AM · Low tide ~10:12 PM · Sunrise 6:41 AM · Sunrise 6:41 AM",
+    "tide": "High tide ~12:29 PM · Low tide ~10:54 PM · Sunrise 6:41 AM",
     "waterTemp": 62
   },
   "openMeteo": [
     {
-      "high": 66,
-      "low": 43,
+      "high": 65,
+      "low": 42,
       "stormChance": 1,
-      "windSpeed": 6,
-      "windDir": "S",
-      "summary": "Fog"
+      "windSpeed": 7,
+      "windDir": "SW",
+      "summary": "Partly cloudy"
     },
     {
-      "high": 62,
-      "low": 50,
-      "stormChance": 2,
-      "windSpeed": 10,
+      "high": 65,
+      "low": 49,
+      "stormChance": 1,
+      "windSpeed": 9,
       "windDir": "E",
-      "summary": "Fog"
+      "summary": "Light rain"
     },
     {
-      "high": 62,
+      "high": 64,
       "low": 48,
-      "stormChance": 9,
+      "stormChance": 18,
       "windSpeed": 12,
       "windDir": "E",
       "summary": "Overcast"
@@ -94,13 +94,13 @@
       "label": "Today",
       "high": 67,
       "low": null,
-      "wind": "S 0 to 5 mph",
+      "wind": "SSW 0 to 5 mph",
       "windSpeed": 5,
-      "windDir": "S",
+      "windDir": "SSW",
       "storms": 0,
       "headline": "Sunny",
       "fishingScore": 9,
-      "aiCall": "Sunny. High near 67, with temperatures falling to around 61 in the afternoon. South wind 0 to 5 mph.",
+      "aiCall": "Sunny. High near 67, with temperatures falling to around 61 in the afternoon. South southwest wind 0 to 5 mph.",
       "emoji": "☀️",
       "tideEvents": [
         {
@@ -152,7 +152,7 @@
       "storms": 7,
       "headline": "Mostly Cloudy",
       "fishingScore": 8.7,
-      "aiCall": "Mostly cloudy, with a high near 62.",
+      "aiCall": "Mostly cloudy, with a high near 62. East wind 5 to 10 mph.",
       "emoji": "⛅",
       "tideEvents": [
         {
@@ -170,10 +170,10 @@
   "dateISO": "2027-01-02",
   "waterTemp": 62,
   "pressure": {
-    "hpa": 1021.1,
-    "inHg": 30.15,
-    "direction": "falling",
-    "changeHpa3h": -2.3
+    "hpa": 1022,
+    "inHg": 30.18,
+    "direction": "steady",
+    "changeHpa3h": -0.2
   },
   "speciesSignals": [
     {
